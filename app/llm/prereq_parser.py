@@ -54,6 +54,9 @@ Rules:
 - If the sentence repeats itself (separated by ";"), read it once.
 - If you are unsure how to group and/or, still answer but set "uncertain": true.
 - If there is no course requirement at all, use {"other": "..."}.
+- Corequisites ("coreq", "corequisite", "concurrently") are NOT prerequisites.
+  Leave them out of the tree and add them to "conditions",
+  e.g. "corequisite: MATH 14000".
 
 Examples:
 Sentence: "STAT 31100."
@@ -87,6 +90,22 @@ def course_ids_in_text(text):
         elif bare and last_dept:
             ids.add(normalize_course_id(f"{last_dept} {bare}"))
     return ids
+
+
+def clean_text(text):
+    """Fix scraping artifacts before the LLM sees the sentence.
+    - The catalog often repeats the rule: "A and B.; A and B. Only open to ..."
+      -> keep one copy.
+    - "CSCI 12700 or equivalent, and; MATH ..." -> the ";" after "and" made the
+      model split the rule in the wrong place, so drop it.
+    - "or equivalent" can't be checked and the model kept turning it into a
+      fake course ("OR EQUIVALENT"), so remove it.
+    """
+    first, sep, rest = text.partition(".; ")
+    if sep and rest.startswith(first):
+        text = rest
+    text = re.sub(r"\s*\bor (?:its )?equivalent\b", "", text, flags=re.IGNORECASE)
+    return re.sub(r"\band;\s*", "and ", text).strip()
 
 
 def call_ollama(text):
@@ -141,6 +160,7 @@ def parse_prereq(text, llm=call_ollama):
        {"status": "ok", "tree": ..., "conditions": [...], "uncertain": bool}
     or {"status": "rejected", "reason": "...", "raw": "..."}.
     `llm` can be swapped for a fake in tests."""
+    text = clean_text(text)
     raw = llm(text)
     try:
         answer = json.loads(raw)

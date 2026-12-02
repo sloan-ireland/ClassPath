@@ -4,7 +4,7 @@ so these run without Ollama."""
 import copy
 import json
 
-from app.llm.prereq_parser import canonical, course_ids_in_text, parse_prereq
+from app.llm.prereq_parser import canonical, clean_text, course_ids_in_text, parse_prereq
 from csp_solver import CANT_TELL, check_prereq, eligibility, load_courses, solve
 from scripts.parse_prereqs import is_structured, iter_courses
 
@@ -37,6 +37,15 @@ def test_rejects_bad_shapes_and_non_json():
                 {"conditions": []},                               # no requirement
                 "Sure! Here is the JSON you asked for"]:          # not JSON
         assert parse_prereq("STAT 31100.", llm=fake_llm(bad))["status"] == "rejected"
+
+
+def test_clean_text_fixes_scraping_artifacts():
+    raw = ("CSCI 12700 or equivalent, and; MATH 12400, or MATH 12500.; "
+           "CSCI 12700 or equivalent, and; MATH 12400, or MATH 12500. Only open to Daedalus.")
+    assert clean_text(raw) == ("CSCI 12700, and MATH 12400, or MATH 12500. "
+                               "Only open to Daedalus.")
+    # a meaningful "; or" is left alone
+    assert clean_text("MATH 12550 with a B-; or MATH 12400") == "MATH 12550 with a B-; or MATH 12400"
 
 
 def test_bare_number_belongs_to_previous_department():
