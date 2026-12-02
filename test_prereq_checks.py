@@ -69,9 +69,7 @@ def test_course_hidden_in_other_is_rejected():    # MATH 10150
     assert r["status"] == "rejected"
 
 
-def test_duplicate_and_malformed_ids_are_rejected():   # MATH 15000, MATH 37000
-    assert ask("MATH 12550 or MATH 12400.",
-               {"any": ["MATH 12550", "MATH 12400", "MATH 12550"]})["status"] == "rejected"
+def test_malformed_ids_are_rejected():            # MATH 37000 (catalog typo "MATH 2600")
     r = ask("Prereqs: MATH 15600, MATH 2600 and MATH 27500.",
             {"all": ["MATH 15600", "MATH 2600", "MATH 27500"]})
     assert r["status"] == "rejected" and "malformed" in r["reason"]
@@ -110,3 +108,43 @@ def test_mixed_and_or_without_brackets_is_uncertain():
     r = ask("STAT 21200 and STAT 21300 or STAT 21350.",
             {"all": ["STAT 21200", {"any": ["STAT 21300", "STAT 21350"]}]})
     assert r["status"] == "ok" and r["uncertain"] is True
+
+
+# --- repairs: harmless slips the code fixes instead of rejecting ----------------
+
+def test_bare_string_path_becomes_other():        # MATH 12600
+    r = ask("MATH 12400 or MATH 12500 or appropriate score on placement exam.",
+            {"any": ["MATH 12400", "MATH 12500", "appropriate score on placement exam"]})
+    assert r["status"] == "ok"
+    assert {"other": "appropriate score on placement exam"} in r["tree"]["any"]
+
+
+def test_two_courses_in_one_string_are_split():   # MATH 31100
+    r = ask("Prereqs: MATH 15600 and MATH 26000.", "MATH 15600 and MATH 26000")
+    assert r["status"] == "ok" and r["tree"] == {"all": ["MATH 15600", "MATH 26000"]}
+
+
+def test_same_course_twice_in_one_group_is_kept_once():   # MATH 15000, MATH 15200
+    r = ask("MATH 12550 with a grade of B- or better; or MATH 12400 or MATH 12550 "
+            "with a grade of C or better.", {"any": ["MATH 12550", "MATH 12400", "MATH 12550"]})
+    assert r["status"] == "ok" and r["tree"] == {"any": ["MATH 12550", "MATH 12400"]}
+
+
+def test_rejected_answer_gets_one_retry_with_the_reason():  # STAT 21200
+    text = "MATH 12400 or MATH 12550, or STAT 11300."
+    answers = iter([{"requirement": {"any": ["MATH 12400", "MATH 12550"]}},
+                    {"requirement": {"any": ["MATH 12400", "MATH 12550", "STAT 11300"]}}])
+    prompts = []
+
+    def llm(prompt):
+        prompts.append(prompt)
+        return json.dumps(next(answers))
+
+    r = parse_prereq(text, llm=llm)
+    assert r["status"] == "ok" and r["attempts"] == 2
+    assert "STAT 11300" in prompts[1] and "rejected" in prompts[1]
+
+
+def test_retries_stop_and_reject():
+    r = parse_prereq("STAT 31100.", llm=lambda _p: json.dumps({"requirement": "MATH 25000"}))
+    assert r["status"] == "rejected" and r["attempts"] == 2

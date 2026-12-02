@@ -165,6 +165,20 @@ def validate(tree, allowed_ids):
     """Check the tree's shape and that it only uses courses from the sentence.
     Returns a cleaned copy (IDs normalized) or raises InvalidTree."""
     if isinstance(tree, str):
+        ids = [c for c, _, _ in ordered_ids(tree)]
+        if not ids:
+            # The model wrote a non-course path as a bare string
+            # ("appropriate score on placement exam") instead of {"other": ...}.
+            # Wrap it; logic_problems() still checks it really is in the sentence.
+            return {"other": tree.strip()}
+        if len(ids) > 1:
+            # "MATH 15600 and MATH 26000" squeezed into one string: split it,
+            # but only when it uses a single connective.
+            has_and = re.search(r"\band\b", tree, re.IGNORECASE)
+            has_or = re.search(r"\bor\b", tree, re.IGNORECASE)
+            if bool(has_and) == bool(has_or):
+                raise InvalidTree(f"several courses in one string: {tree!r}")
+            return {"all" if has_and else "any": [validate(c, allowed_ids) for c in ids]}
         cid = normalize_course_id(tree)
         if cid not in allowed_ids:
             raise InvalidTree(f"invented course {cid!r} (not in the sentence)")
@@ -179,7 +193,12 @@ def validate(tree, allowed_ids):
     if key in ("all", "any"):
         if not isinstance(value, list) or not value:
             raise InvalidTree(f"'{key}' needs a non-empty list")
-        return {key: [validate(item, allowed_ids) for item in value]}
+        items = []
+        for item in value:
+            item = validate(item, allowed_ids)
+            if item not in items:   # "MATH 12550 with a B- ... or MATH 12550 with a C"
+                items.append(item)  # names the same course twice: keep it once
+        return {key: items}
     raise InvalidTree(f"unknown key {key!r}")
 
 
@@ -325,13 +344,28 @@ def logic_problems(tree, text):
     return problems
 
 
-def parse_prereq(text, llm=call_ollama):
+def parse_prereq(text, llm=call_ollama, retries=1):
     """Convert one sentence. Always returns a dict:
        {"status": "ok", "tree": ..., "conditions": [...], "uncertain": bool}
     or {"status": "rejected", "reason": "...", "raw": "..."}.
+    If an answer is rejected, the model gets the reason and `retries` more
+    tries; the same checks apply to every try. `attempts` says how many it took.
     `llm` can be swapped for a fake in tests."""
     text = clean_text(text)
-    raw = llm(text)
+    prompt = text
+    for attempt in range(1, retries + 2):
+        result = _parse_once(text, llm(prompt))
+        result["attempts"] = attempt
+        if result["status"] == "ok":
+            return result
+        prompt = (f"{text}\n\nYour previous answer was rejected because: "
+                  f"{result['reason']}. Answer again for the same sentence "
+                  f"and fix that mistake.")
+    return result
+
+
+def _parse_once(text, raw):
+    """Check one raw LLM answer for a cleaned sentence."""
     try:
         answer = json.loads(raw)
     except json.JSONDecodeError:
