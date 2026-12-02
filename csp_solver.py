@@ -35,7 +35,27 @@ def load_courses(term, data_dir="course_data"):
             continue
         for course in data["courses"]:
             courses[normalize_course_id(course["course_id"])] = course
+    attach_llm_prereqs(courses, term, data_dir)
     return courses
+
+
+LLM_PREREQS_FILE = "parsed/prereqs_llm.json"   # inside data_dir; made by scripts/parse_prereqs.py
+
+
+def attach_llm_prereqs(courses, term, data_dir="course_data"):
+    """If the LLM converter has been run, attach its checklists to courses
+    whose prerequisites are text only. Courses that already have a real
+    checklist are never touched."""
+    path = f"{data_dir}/{LLM_PREREQS_FILE}"
+    try:
+        with open(path) as f:
+            parsed = json.load(f).get(term, {})
+    except FileNotFoundError:
+        return
+    for cid, result in parsed.items():
+        course = courses.get(normalize_course_id(cid))
+        if course is not None and result.get("status") == "ok":
+            course["llm_prerequisites"] = result
 
 
 # ---------------------------------------------------------------------------
@@ -74,42 +94,73 @@ def blocks_overlap(blocks_a, blocks_b):
 # ---------------------------------------------------------------------------
 # 3. Prerequisites
 
+CANT_TELL = None   # third answer: depends on something not in our data
+
+
 def check_prereq(expr, completed):
-    """Check a structured prereq tree against the student's completed courses.
+    """Check a prereq tree against the student's completed courses.
+    Returns True (meets it), False (definitely doesn't) or CANT_TELL.
 
     expr can be:
-      'CSCI 12700'                  -> done if the student took it
+      'CSCI 12700'                  -> True if the student took it
       {'all': [...]}                -> every item must be satisfied (AND)
       {'any': [...]}                -> at least one item must be satisfied (OR)
+      {'other': 'placement exam'}   -> not a course; we can't check it -> CANT_TELL
     Items inside can themselves be nested trees, so we call ourselves (recursion).
     """
     if isinstance(expr, str):
         return normalize_course_id(expr) in completed
-    # all = you need every item
+    if "other" in expr:
+        return CANT_TELL
+    # all = you need every item. One definite "no" sinks it; otherwise any
+    # "can't tell" makes the whole thing "can't tell".
     if "all" in expr:
-        return all(check_prereq(item, completed) for item in expr["all"])
-    # any = you need at least one item
+        results = [check_prereq(item, completed) for item in expr["all"]]
+        if False in results:
+            return False
+        return CANT_TELL if CANT_TELL in results else True
+    # any = you need at least one item. One definite "yes" is enough; otherwise
+    # any "can't tell" means the student MIGHT still qualify.
     if "any" in expr:
-        return any(check_prereq(item, completed) for item in expr["any"])
+        results = [check_prereq(item, completed) for item in expr["any"]]
+        if True in results:
+            return True
+        return CANT_TELL if CANT_TELL in results else False
     return True
 
 
 def eligibility(course, completed):
     """Return (status, message) where status is one of:
-       'ok'       -> structured prereqs, all satisfied
-       'blocked'  -> structured prereqs, NOT satisfied
-       'unknown'  -> we can't verify (null prereqs, or text-only that the LLM
-                     step hasn't parsed yet). We allow it but attach a warning.
+       'ok'       -> prereqs satisfied
+       'blocked'  -> prereqs definitely NOT satisfied
+       'unknown'  -> we can't verify (null prereqs, text we couldn't convert,
+                     or a non-course path like a placement exam). Allowed,
+                     but with a warning.
+    Checklists converted by the LLM are used only when the data has no real
+    checklist; their messages say so, and their grade conditions become warnings.
     """
     prereq = course.get("prerequisites")
     if prereq is None:
         return "unknown", "prerequisites not confirmed in data"
+
+    source = ""
+    tree = prereq
     if "all" not in prereq and "any" not in prereq:
-        return "unknown", f"text-only prereq needs parsing: {prereq.get('text', '')[:80]}"
-    if check_prereq(prereq, completed):
-        return "ok", ""
+        llm = course.get("llm_prerequisites")
+        if not llm:
+            return "unknown", f"text-only prereq needs parsing: {prereq.get('text', '')[:80]}"
+        tree, source = llm["tree"], " (prereqs read by LLM)"
+
+    result = check_prereq(tree, completed)
     shown = prereq.get("text") or json.dumps({k: v for k, v in prereq.items() if k != "text"})
-    return "blocked", f"missing prereqs: {shown[:80]}"
+    if result is False:
+        return "blocked", f"missing prereqs{source}: {shown[:80]}"
+    if result is CANT_TELL:
+        return "unknown", f"may qualify another way{source}: {shown[:80]}"
+    notes = (course.get("llm_prerequisites") or {}).get("conditions", []) if source else []
+    if source:
+        return "ok_llm", "prereqs read by LLM" + (f"; also needs: {'; '.join(notes)}" if notes else "")
+    return "ok", ""
 
 
 # ---------------------------------------------------------------------------
@@ -252,7 +303,7 @@ def solve(courses, required, optional=(), completed=(), min_credits=12,
             report["blocked"][cid] = msg
             continue
         opts = build_domain(cid, courses[cid], allow_unknown_times)
-        if status == "unknown":
+        if status in ("unknown", "ok_llm"):
             report["warnings"][cid] = msg
             for o in opts:
                 o.warnings.append(f"{cid}: {msg}")
