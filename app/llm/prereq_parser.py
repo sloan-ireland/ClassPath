@@ -14,7 +14,9 @@ The checklist ("tree") uses the same shape as course_data/*.json:
                           these, so they count as "can't tell".
 
 Safety rule: the LLM is never trusted blindly. Every answer goes through
-validate(); if it fails, the course stays "unverified" (text only).
+validate() (right shape, no invented courses) and logic_problems() (no dropped
+courses, "or" not read as AND, no invented paths...). If either fails, the
+course stays "unverified" (text only).
 """
 
 import json
@@ -57,6 +59,17 @@ Rules:
 - Corequisites ("coreq", "corequisite", "concurrently") are NOT prerequisites.
   Leave them out of the tree and add them to "conditions",
   e.g. "corequisite: MATH 14000".
+- Enrollment restrictions are NOT prerequisites: "Only open to ...",
+  "Not open to students who have taken ...", "Not credited ...",
+  "Early College Initiative", honors programs, majors. Put them in
+  "conditions", never in the tree.
+- A list joined by "or" stays an "any" group even when a grade follows it:
+  "MATH 12400, MATH 12500, or MATH 12550 with a C or better" is
+  {"any": ["MATH 12400", "MATH 12500", "MATH 12550"]}.
+- Every course in the sentence's requirement must appear in the tree.
+- "other" is ALWAYS an object like {"other": "placement exam"}, never the bare
+  string "other". Only use it for paths the sentence actually names; never add
+  "permission of the instructor" unless the sentence says it.
 
 Examples:
 Sentence: "STAT 31100."
@@ -65,6 +78,15 @@ Sentence: "STAT 31100."
 Sentence: "(MATH 15000 with a C or better) or MATH 15100."
 {"requirement": {"any": ["MATH 15000", "MATH 15100"]},
  "conditions": ["C or better in MATH 15000"], "uncertain": false}
+
+Sentence: "STAT 21200 and STAT 21300 or STAT 21350."
+{"requirement": {"all": ["STAT 21200", {"any": ["STAT 21300", "STAT 21350"]}]},
+ "conditions": [], "uncertain": true}
+
+Sentence: "MATH 12400 or MATH 12550 with a C or better, AND coreq MATH 14000; or appropriate score on placement exam. Only open to Macaulay students."
+{"requirement": {"any": ["MATH 12400", "MATH 12550", {"other": "placement exam"}]},
+ "conditions": ["C or better", "corequisite: MATH 14000", "Only open to Macaulay students"],
+ "uncertain": false}
 
 Sentence: "CSCI 13500 and CSCI 15000, or permission of the instructor."
 {"requirement": {"any": [{"all": ["CSCI 13500", "CSCI 15000"]},
@@ -95,17 +117,23 @@ def course_ids_in_text(text):
 def clean_text(text):
     """Fix scraping artifacts before the LLM sees the sentence.
     - The catalog often repeats the rule: "A and B.; A and B. Only open to ..."
-      -> keep one copy.
+      (sometimes 3-4 times) -> keep one copy (the last, with its restriction).
     - "CSCI 12700 or equivalent, and; MATH ..." -> the ";" after "and" made the
       model split the rule in the wrong place, so drop it.
     - "or equivalent" can't be checked and the model kept turning it into a
       fake course ("OR EQUIVALENT"), so remove it.
+    - "MATH 10100/MATH 101EN" means either one, but the model read "/" as AND,
+      so spell it out as "or".
+    - "or or" (catalog typo) -> "or".
     """
-    first, sep, rest = text.partition(".; ")
-    if sep and rest.startswith(first):
-        text = rest
+    first, sep, _ = text.partition(".; ")
+    if sep and text.count(first + ".") > 1:
+        text = text[text.rindex(first + "."):]
     text = re.sub(r"\s*\bor (?:its )?equivalent\b", "", text, flags=re.IGNORECASE)
-    return re.sub(r"\band;\s*", "and ", text).strip()
+    text = re.sub(r"\band;\s*", "and ", text)
+    text = re.sub(r"(\b[A-Za-z]{2,5}[\s-]?\d{3,5}[A-Za-z]*)\s*/\s*(?=[A-Za-z]{2,5}[\s-]?\d)", r"\1 or ", text)
+    text = re.sub(r"\bor\s+or\b", "or", text, flags=re.IGNORECASE)
+    return text.strip()
 
 
 def call_ollama(text):
@@ -155,6 +183,148 @@ def validate(tree, allowed_ids):
     raise InvalidTree(f"unknown key {key!r}")
 
 
+# ---------------------------------------------------------------------------
+# Logic checks: catch answers that are well-formed but read the sentence wrong.
+# validate() only proves the tree has the right SHAPE; these compare it with
+# what the sentence actually says.
+
+WELL_FORMED_ID = re.compile(r"^[A-Z]{2,5} (?:\d{5}[A-Z]*|\d{3}[A-Z]+)$")
+RESTRICTION = re.compile(
+    r"only open|not open|not credited|early college|macaulay|honors|cohort|"
+    r"\bmajors?\b|\bprogram\b|or better|\bgrade\b", re.IGNORECASE)
+
+
+def logic_text(text):
+    """The part of the sentence that is actually the prerequisite rule:
+    restrictions, corequisites and grade requirements removed."""
+    t = re.sub(r"\b(?:not open|not credited|only open)\b[^.;]*", " ", text, flags=re.IGNORECASE)
+    t = re.sub(r",?\s*\band\s+co-?req(?:uisite)?s?\b[^.;,]*", " ", t, flags=re.IGNORECASE)
+    t = re.sub(r"\bco-?req(?:uisite)?s?\b[^.;,]*", " ", t, flags=re.IGNORECASE)
+    t = re.sub(r",?\s*(?:all|both)?\s*with (?:a )?(?:grade of )?[A-F][+\-?]?\s*or better"
+               r"(?: in (?:each|all|both) courses?)?", " ", t, flags=re.IGNORECASE)
+    # "(MATH 15000 with a C or better) or MATH 15100": brackets around a single
+    # course don't group anything, so drop them.
+    return re.sub(r"\(([^()]*)\)",
+                  lambda m: m.group(1) if len(ordered_ids(m.group(1))) <= 1 else m.group(0), t)
+
+
+def ordered_ids(text):
+    """Course IDs in reading order with their positions: [(id, start, end)]."""
+    out, last_dept = [], None
+    for m in COURSE_ID_RE.finditer(text):
+        dept, num, bare = m.groups()
+        if dept and dept.upper() in NOT_DEPTS:
+            dept, bare = "", num if len(num) == 5 and num.isdigit() else ""
+        if dept:
+            last_dept = dept.upper()
+            out.append((normalize_course_id(f"{dept} {num}"), m.start(), m.end()))
+        elif bare and last_dept:
+            out.append((normalize_course_id(f"{last_dept} {bare}"), m.start(), m.end()))
+    return out
+
+
+def adjacent_pairs(text):
+    """Neighbouring courses joined only by 'or' (or_pairs) or only by 'and'
+    (and_pairs). 'A or B' means A and B can never sit together in an AND group."""
+    ids = ordered_ids(text)
+    or_pairs, and_pairs = set(), set()
+    for (a, _, end), (b, start, _) in zip(ids, ids[1:]):
+        between = text[end:start]
+        if re.search(r"[().;]", between):
+            continue
+        has_or = re.search(r"\bor\b", between, re.IGNORECASE)
+        has_and = re.search(r"\band\b", between, re.IGNORECASE)
+        if has_or and not has_and:
+            or_pairs.add(frozenset((a, b)))
+        elif has_and and not has_or:
+            and_pairs.add(frozenset((a, b)))
+    return or_pairs, and_pairs
+
+
+def is_ambiguous(text):
+    """'A and B or C' with no parentheses: two readings are possible."""
+    t = re.sub(r"\([^)]*\)", " ", logic_text(text))
+    return bool(re.search(r"\band\b", t, re.IGNORECASE) and re.search(r"\bor\b", t, re.IGNORECASE))
+
+
+def move_restrictions(tree, conditions):
+    """Pull 'other' nodes that are really restrictions or grades out of the
+    tree and into conditions. Returns the simplified tree (or None)."""
+    if isinstance(tree, str):
+        return tree
+    (key, value), = tree.items()
+    if key == "other":
+        if RESTRICTION.search(value):
+            conditions.append(value)
+            return None
+        return tree
+    kept = [t for t in (move_restrictions(item, conditions) for item in value) if t is not None]
+    if not kept:
+        return None
+    return kept[0] if len(kept) == 1 else {key: kept}
+
+
+def tree_courses(tree):
+    if isinstance(tree, str):
+        return [tree]
+    (key, value), = tree.items()
+    return [] if key == "other" else [c for item in value for c in tree_courses(item)]
+
+
+def groups(tree):
+    """Every all/any group in the tree, with the courses directly inside it."""
+    if isinstance(tree, str) or "other" in tree:
+        return []
+    (key, value), = tree.items()
+    direct = {item for item in value if isinstance(item, str)}
+    return [(key, direct)] + [g for item in value for g in groups(item)]
+
+
+def others(tree):
+    if isinstance(tree, str):
+        return []
+    (key, value), = tree.items()
+    return [value] if key == "other" else [o for item in value for o in others(item)]
+
+
+def logic_problems(tree, text):
+    """Reasons the tree disagrees with the sentence (empty list = looks right)."""
+    problems = []
+    courses = tree_courses(tree)
+    rule = logic_text(text)
+
+    bad_ids = sorted({c for c in courses if not WELL_FORMED_ID.match(c)})
+    if bad_ids:
+        problems.append(f"malformed course ID {bad_ids} (catalog typo?)")
+    dupes = sorted({c for c in courses if courses.count(c) > 1})
+    if dupes:
+        problems.append(f"course listed twice {dupes}")
+
+    needed = {c for c, _, _ in ordered_ids(rule) if WELL_FORMED_ID.match(c)}
+    missing = sorted(needed - set(courses))
+    if missing:
+        problems.append(f"dropped course {missing}")
+
+    for desc in others(tree):
+        if any(c in needed for c, _, _ in ordered_ids(desc)):
+            problems.append(f"course hidden inside 'other': {desc!r}")
+        words = [w for w in re.findall(r"[A-Za-z]{5,}", desc)]
+        if words and not any(re.search(rf"\b{re.escape(w)}", text, re.IGNORECASE) for w in words):
+            problems.append(f"invented path {desc!r} (not in the sentence)")
+
+    or_pairs, and_pairs = adjacent_pairs(rule)
+    for key, direct in groups(tree):
+        if key == "all":
+            for pair in or_pairs:
+                if pair <= direct:
+                    problems.append(f"'or' read as AND: {sorted(pair)}")
+        else:
+            for pair in and_pairs:
+                if pair <= direct:
+                    problems.append(f"'and' read as OR: {sorted(pair)}")
+    return problems
+
+
 def parse_prereq(text, llm=call_ollama):
     """Convert one sentence. Always returns a dict:
        {"status": "ok", "tree": ..., "conditions": [...], "uncertain": bool}
@@ -173,8 +343,18 @@ def parse_prereq(text, llm=call_ollama):
     except InvalidTree as error:
         return {"status": "rejected", "reason": str(error), "raw": raw}
     conditions = [c for c in answer.get("conditions", []) if isinstance(c, str)]
+    tree = move_restrictions(tree, conditions)
+    if tree is None:
+        return {"status": "rejected", "reason": "no course requirement left after "
+                "removing restrictions", "raw": raw}
+    problems = logic_problems(tree, text)
+    if problems:
+        return {"status": "rejected", "reason": "; ".join(problems), "raw": raw}
+    # The model almost never admits doubt, so the code decides: "A and B or C"
+    # with no parentheses has two readings, and the tree is only a best guess.
+    uncertain = bool(answer.get("uncertain", False)) or is_ambiguous(text)
     return {"status": "ok", "tree": tree, "conditions": conditions,
-            "uncertain": bool(answer.get("uncertain", False))}
+            "uncertain": uncertain}
 
 
 # ---------------------------------------------------------------------------
