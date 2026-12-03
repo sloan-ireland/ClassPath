@@ -10,8 +10,9 @@ schedules are checked and scored HERE, by code that does not trust the planner:
 
 Run from the ClassPath folder (no Ollama or Supabase needed):
 
-  python3 -m scripts.eval_planners            # table in the terminal
+  python3 -m scripts.eval_planners            # table in the terminal (Supabase data)
   python3 -m scripts.eval_planners --save     # also writes results/eval_planners.{md,json}
+  python3 -m scripts.eval_planners --source json   # offline, course_data/*.json
 
 Adding the RL planner (Sloan): write a function with the same shape as
 `csp_planner` below and add it to PLANNERS. It must return
@@ -23,11 +24,13 @@ Anything else in the output is ignored, so the RL planner can't grade itself.
 import argparse
 import itertools
 import json
+import os
 import time
 from pathlib import Path
 
-from app.schemas import PlanningRequest
+from app import scheduler
 from app.scheduler import get_courses
+from app.schemas import PlanningRequest
 from csp_solver import (DEFAULT_PREFS, Option, blocks_overlap, eligibility,
                         normalize_course_id, score_schedule, section_blocks, solve)
 
@@ -240,15 +243,19 @@ def to_markdown(rows, summary):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--save", action="store_true", help="write results/eval_planners.{md,json}")
+    ap.add_argument("--source", choices=["supabase", "json"], default="supabase",
+                    help="course data to evaluate on (default: supabase, like the app)")
     args = ap.parse_args()
+    os.environ["COURSE_SOURCE"] = args.source
 
     rows = evaluate()
     summary = summarize(rows)
-    md = to_markdown(rows, summary)
+    used = sorted(set(scheduler.data_source.values()))
+    md = f"Course data: {', '.join(used)}\n\n" + to_markdown(rows, summary)
     print(md)
     if args.save:
         RESULTS_DIR.mkdir(exist_ok=True)
         (RESULTS_DIR / "eval_planners.md").write_text(md + "\n")
         (RESULTS_DIR / "eval_planners.json").write_text(
-            json.dumps({"summary": summary, "rows": rows}, indent=2) + "\n")
+            json.dumps({"data_source": used, "summary": summary, "rows": rows}, indent=2) + "\n")
         print(f"\nSaved to {RESULTS_DIR}/eval_planners.md and .json")

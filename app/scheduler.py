@@ -1,12 +1,15 @@
 """Step 3 of /schedule: turn a PlanningRequest (from the LLM step) into
 ranked schedules using the CSP + heuristic search solver.
 
-Course data comes from course_data/*.json for now. Those files keep the
-structured all/any prerequisites and the section types (lecture/recitation)
-the solver needs. Swap `get_courses` for a Supabase loader once the database
-has the same fields.
+Course data comes from Supabase (app/course_source.py), converted to the
+same shape the solver used with the JSON files. Set COURSE_SOURCE=json to use
+course_data/*.json instead; the tests do this so they run without network or
+Supabase keys. If Supabase can't be reached, we fall back to the JSON files
+and say so in the report.
 """
 
+import json
+import os
 from functools import lru_cache
 from pathlib import Path
 
@@ -15,16 +18,38 @@ from csp_solver import load_courses, solve
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "course_data"
 
+# Which data each term actually came from ("supabase" or "json"), for the report.
+data_source: dict[str, str] = {}
+
+
+def _source() -> str:
+    return os.getenv("COURSE_SOURCE", "supabase").lower()
+
 
 @lru_cache(maxsize=None)
 def get_courses(term: str) -> dict:
     """Load one term's courses once and reuse them across requests."""
+    if _source() == "supabase":
+        try:
+            from app.course_source import load_from_supabase
+            courses = load_from_supabase(term)
+            data_source[term] = "supabase"
+            return courses
+        except Exception as error:
+            print(f"Supabase unavailable ({error}); using course_data/*.json")
+    data_source[term] = "json"
     return load_courses(term, data_dir=str(DATA_DIR))
 
 
-def available_terms() -> set[str]:
-    import json
-    return {json.loads(p.read_text())["term"] for p in DATA_DIR.glob("*.json")}
+@lru_cache(maxsize=None)
+def available_terms() -> frozenset[str]:
+    if _source() == "supabase":
+        try:
+            from app.course_source import terms_in_supabase
+            return frozenset(terms_in_supabase())
+        except Exception as error:
+            print(f"Supabase unavailable ({error}); using course_data/*.json")
+    return frozenset(json.loads(p.read_text())["term"] for p in DATA_DIR.glob("*.json"))
 
 
 def build_schedules(request: PlanningRequest, top_k: int = 3) -> dict:
@@ -54,4 +79,5 @@ def build_schedules(request: PlanningRequest, top_k: int = 3) -> dict:
         prefs=prefs,
         top_k=top_k,
     )
+    report["data_source"] = data_source.get(request.term)
     return {"schedules": schedules, "report": report}
