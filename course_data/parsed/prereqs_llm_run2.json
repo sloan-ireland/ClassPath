@@ -1,0 +1,867 @@
+{
+  "2026-fall": {
+    "MATH 10150": {
+      "conditions": [
+        "C or better",
+        "Not credited for students who have previously passed any course number at or above MATH 12400"
+      ],
+      "status": "ok",
+      "text": "MATH 10100 or MATH 101EN with a grade of C or better. Not credited for students who have previously passed any course number at or above MATH 12400.",
+      "tree": {
+        "any": [
+          "MATH 10100",
+          "MATH 101EN"
+        ]
+      },
+      "uncertain": false
+    },
+    "MATH 10400": {
+      "raw": "{\n  \"requirement\": {\n    \"any\": [\n      {\n        \"all\": [\n          \"MATH 5000\",\n          {\n            \"any\": [\n              \"MATH 10100\",\n              \"MATH 101EN\"\n            ]\n          }\n        ]\n      },\n      {\n        \"any\": [\n          \"MATH 11000\",\n          {\n            \"other\": \"appropriate Hunter Math Placement scores\"\n          }\n        ]\n      },\n      {\n        \"other\": \"Math Accuplacer Test (61 - 120)\"\n      }\n    ]\n  },\n  \"conditions\": [\n    \"C or better in MATH 10100 or MATH 101EN\",\n    \"corequisite: MATH 14000\",\n    \"Only open to Childhood Education BA, Macaulay Honors College Childhood Education majors\"\n  ],\n  \"uncertain\": false\n}",
+      "reason": "malformed course ID ['MATH 5000'] (catalog typo?)",
+      "status": "rejected",
+      "text": "Prereq: MATH 5000, MATH 10100/MATH 101EN with a C or better or MATH 11000 or appropriate Hunter Math Placement scores or Math Accuplacer Test (61 - 120). Only open to Childhood Education BA, Macaulay Honors College Childhood Education majors."
+    },
+    "MATH 10500": {
+      "conditions": [
+        "C or better in MATH 10400",
+        "Only open to Childhood Education 1-6 Quest BA and Macaulay Honors College Childhood Education 1-6 Quest BA majors"
+      ],
+      "status": "ok",
+      "text": "MATH 10400 with a C or better. Only open to Childhood Education 1-6 Quest BA and Macaulay Honors College Childhood Education 1-6 Quest BA majors.",
+      "tree": "MATH 10400",
+      "uncertain": false
+    },
+    "MATH 12400": {
+      "conditions": [
+        "C or better in MATH 10100",
+        "C or better in MATH 101EN",
+        "Not open to students who have taken MATH 12500",
+        "Not open to students who have taken MATH 12550"
+      ],
+      "status": "ok",
+      "text": "MATH 10100/MATH 101EN with a grade of C or better or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500 or MATH 12550.",
+      "tree": {
+        "any": [
+          "MATH 10100",
+          "MATH 101EN",
+          {
+            "other": "appropriate score on the Hunter Math Placement Exam"
+          }
+        ]
+      },
+      "uncertain": false
+    },
+    "MATH 12550": {
+      "raw": "{\n  \"requirement\": {\n    \"any\": [\n      {\n        \"any\": [\n          \"MATH 10100\",\n          \"MATH 101EN\"\n        ]\n      },\n      {\n        \"any\": [\n          \"MATH 10150\",\n          \"MATH 101EN\"\n        ]\n      },\n      {\n        \"other\": \"appropriate score on the Hunter Math Placement Exam\"\n      }\n    ]\n  },\n  \"conditions\": [\n    \"B- or better in MATH 10100 or MATH 101EN\",\n    \"C or better in MATH 10150\",\n    \"Not open to students who have taken MATH 12500\",\n    \"Early College Initiative\"\n  ],\n  \"uncertain\": false\n}",
+      "reason": "course listed twice ['MATH 101EN']",
+      "status": "rejected",
+      "text": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500.; Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500. Early College Initiative"
+    },
+    "MATH 12600": {
+      "raw": "{\n  \"requirement\": {\n    \"any\": [\n      \"MATH 12400\",\n      \"MATH 12500\",\n      \"MATH 12550\",\n      \"appropriate score on placement exam\"\n    ]\n  },\n  \"conditions\": [],\n  \"uncertain\": false\n}",
+      "reason": "invented course 'APPROPRIATE SCORE ON PLACEMENT EXAM' (not in the sentence)",
+      "status": "rejected",
+      "text": "MATH 12400 or MATH 12500 or MATH 12550 or appropriate score on placement exam."
+    },
+    "MATH 14000": {
+      "conditions": [
+        "Not credited to students who have previous credit for MATH 15600"
+      ],
+      "status": "ok",
+      "text": "MATH 12400 or MATH 12500 or MATH 12550 or appropriate score on the Hunter Math Placement Exam. Not credited to students who have previous credit for MATH 15600.",
+      "tree": {
+        "any": [
+          "MATH 12400",
+          "MATH 12500",
+          "MATH 12550",
+          {
+            "other": "appropriate score on the Hunter Math Placement Exam"
+          }
+        ]
+      },
+      "uncertain": false
+    },
+    "MATH 15000": {
+      "raw": "{\n  \"requirement\": {\n    \"any\": [\n      {\n        \"all\": [\n          \"MATH 12550\",\n          {\n            \"any\": [\n              \"MATH 12400\",\n              \"MATH 12500\",\n              \"MATH 12550\"\n            ]\n          }\n        ]\n      },\n      {\n        \"other\": \"Hunter Math Placement Exam\"\n      }\n    ]\n  },\n  \"conditions\": [\n    \"B or better in MATH 12550\",\n    \"C or better in MATH 12400 or MATH 12500 or MATH 12550\",\n    \"corequisite: MATH 14000\",\n    \"Only open to Macaulay Honors College Students\"\n  ],\n  \"uncertain\": false\n}",
+      "reason": "course listed twice ['MATH 12550']",
+      "status": "rejected",
+      "text": "Prereq: MATH 12550 with a grade of B? or better or MATH 12400, MATH 12500, or MATH 12550, with a grade of C or better, AND coreq MATH 14000; or appropriate score on Hunter Math Placement Exam.; Prereq: MATH 12550 with a grade of B? or better or MATH 12400, MATH 12500, or MATH 12550, with a grade of C or better, AND coreq MATH 14000; or appropriate score on Hunter Math Placement Exam. Only open to students in the College Now program.; Prereq: MATH 12550 with a grade of B? or better or MATH 12400, MATH 12500, or MATH 12550, with a grade of C or better, AND coreq MATH 14000; or appropriate score on Hunter Math Placement Exam. Early College Initiative; Prereq: MATH 12550 with a grade of B? or better or MATH 12400, MATH 12500, or MATH 12550, with a grade of C or better, AND coreq MATH 14000; or appropriate score on Hunter Math Placement Exam. Only open to Macaulay Honors College Students"
+    },
+    "MATH 15200": {
+      "raw": "{\n  \"requirement\": {\n    \"any\": [\n      {\n        \"all\": [\n          \"MATH 12550\",\n          {\n            \"any\": [\n              \"MATH 12400\",\n              \"MATH 12500\",\n              \"MATH 12550\"\n            ]\n          }\n        ]\n      },\n      {\n        \"other\": \"appropriate score on Hunter Math Placement Exam\"\n      }\n    ]\n  },\n  \"conditions\": [\n    \"B- or better in MATH 12550\",\n    \"C or better in MATH 12400 or MATH 12500 or MATH 12550\",\n    \"corequisite: MATH 14000\",\n    \"Not open to students who have taken MATH 15000\"\n  ],\n  \"uncertain\": false\n}",
+      "reason": "course listed twice ['MATH 12550']",
+      "status": "rejected",
+      "text": "Prereq: MATH 12550 with a grade of B- or better; or MATH 12400 or MATH 12500 or MATH 12550 with a grade of C or better, AND coreq MATH 14000; or appropriate score on Hunter Math Placement Exam. Not open to students who have taken MATH 15000."
+    },
+    "MATH 15400": {
+      "conditions": [],
+      "status": "ok",
+      "text": "MATH 15000.",
+      "tree": "MATH 15000",
+      "uncertain": false
+    },
+    "MATH 15500": {
+      "conditions": [
+        "C or better in MATH 15000"
+      ],
+      "status": "ok",
+      "text": "(MATH 15000 with a C or better) or MATH 15100.",
+      "tree": {
+        "any": [
+          "MATH 15000",
+          "MATH 15100"
+        ]
+      },
+      "uncertain": false
+    },
+    "MATH 15600": {
+      "conditions": [
+        "Prerequisite or"
+      ],
+      "status": "ok",
+      "text": "MATH 15000. Prerequisite or",
+      "tree": "MATH 15000",
+      "uncertain": true
+    },
+    "MATH 16000": {
+      "raw": "{\n  \"requirement\": {\n    \"any\": [\n      \"MATH 12400\",\n      \"MATH 12500\",\n      \"MATH 12550\",\n      \"appropriate score on placement exam\"\n    ]\n  },\n  \"conditions\": [],\n  \"uncertain\": false\n}",
+      "reason": "invented course 'APPROPRIATE SCORE ON PLACEMENT EXAM' (not in the sentence)",
+      "status": "rejected",
+      "text": "MATH 12400 or MATH 12500 or MATH 12550 or appropriate score on placement exam."
+    },
+    "MATH 25000": {
+      "conditions": [],
+      "status": "ok",
+      "text": "MATH 15500.",
+      "tree": "MATH 15500",
+      "uncertain": false
+    },
+    "MATH 25400": {
+      "conditions": [],
+      "status": "ok",
+      "text": "MATH 25000.",
+      "tree": "MATH 25000",
+      "uncertain": false
+    },
+    "MATH 25500": {
+      "conditions": [],
+      "status": "ok",
+      "text": "MATH 25000.",
+      "tree": "MATH 25000",
+      "uncertain": false
+    },
+    "MATH 26000": {
+      "conditions": [],
+      "status": "ok",
+      "text": "MATH 15500.",
+      "tree": "MATH 15500",
+      "uncertain": false
+    },
+    "MATH 27500": {
+      "conditions": [],
+      "status": "ok",
+      "text": "MATH 15600.",
+      "tree": "MATH 15600",
+      "uncertain": false
+    },
+    "MATH 30100": {
+      "conditions": [],
+      "status": "ok",
+      "text": "MATH 25400.",
+      "tree": "MATH 25400",
+      "uncertain": false
+    },
+    "MATH 31100": {
+      "raw": "{\n  \"requirement\": \"MATH 15600 and MATH 26000\",\n  \"conditions\": [],\n  \"uncertain\": false\n}",
+      "reason": "invented course 'MATH 15600 AND MATH 26000' (not in the sentence)",
+      "status": "rejected",
+      "text": "Prereqs: MATH 15600 and MATH 26000."
+    },
+    "MATH 33100": {
+      "raw": "{\n  \"requirement\": \"MATH 15600 and MATH 26000\",\n  \"conditions\": [],\n  \"uncertain\": false\n}",
+      "reason": "invented course 'MATH 15600 AND MATH 26000' (not in the sentence)",
+      "status": "rejected",
+      "text": "Prereqs: MATH 15600 and MATH 26000."
+    },
+    "MATH 35100": {
+      "conditions": [],
+      "status": "ok",
+      "text": "Prereqs: MATH 15600, MATH 25000 and MATH 26000.",
+      "tree": {
+        "all": [
+          "MATH 15600",
+          "MATH 25000",
+          "MATH 26000"
+        ]
+      },
+      "uncertain": false
+    },
+    "MATH 37200": {
+      "conditions": [],
+      "status": "ok",
+      "text": "CSCI 15000 or PHILO 27500 or MATH 27500 or CSCI 27500",
+      "tree": {
+        "any": [
+          "CSCI 15000",
+          "PHILO 27500",
+          "MATH 27500",
+          "CSCI 27500"
+        ]
+      },
+      "uncertain": false
+    },
+    "MATH 38500": {
+      "conditions": [],
+      "status": "ok",
+      "text": "Prereqs: MATH 15600, MATH 25000 and MATH 26000.",
+      "tree": {
+        "all": [
+          "MATH 15600",
+          "MATH 25000",
+          "MATH 26000"
+        ]
+      },
+      "uncertain": false
+    },
+    "STAT 11300": {
+      "conditions": [
+        "C or better in MATH 10100"
+      ],
+      "status": "ok",
+      "text": "MATH 10100 with a C or better or appropriate Hunter Math Placement score or Accuplacer Test (Math 6) 61 - 120. Prerequisite or",
+      "tree": {
+        "any": [
+          "MATH 10100",
+          {
+            "other": "appropriate Hunter Math Placement score"
+          },
+          {
+            "other": "Accuplacer Test (Math 6) 61 - 120"
+          }
+        ]
+      },
+      "uncertain": false
+    },
+    "STAT 21200": {
+      "raw": "{\n  \"requirement\": {\n    \"any\": [\n      \"MATH 12400\",\n      \"MATH 12500\",\n      \"MATH 12550\",\n      {\n        \"other\": \"appropriate score on Hunter Math Placement Exam\"\n      }\n    ]\n  },\n  \"conditions\": [],\n  \"uncertain\": false\n}",
+      "reason": "dropped course ['STAT 11300']",
+      "status": "rejected",
+      "text": "MATH 12400 or MATH 12500 or or MATH 12550, or STAT 11300 or appropriate score on Hunter Math Placement Exam."
+    },
+    "STAT 21300": {
+      "conditions": [
+        "Only open to Macaulay Honors College Students"
+      ],
+      "status": "ok",
+      "text": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam.; MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam. Only open to Macaulay Honors College Students",
+      "tree": {
+        "any": [
+          "MATH 12400",
+          "MATH 12500",
+          "MATH 12550",
+          {
+            "other": "appropriate score on Hunter Math Placement Exam"
+          }
+        ]
+      },
+      "uncertain": false
+    },
+    "STAT 21350": {
+      "raw": "{\n  \"requirement\": {\n    \"any\": [\n      \"MATH 12400\",\n      \"MATH 12500\",\n      \"MATH 12550\",\n      \"appropriate score on placement exam\"\n    ]\n  },\n  \"conditions\": [],\n  \"uncertain\": false\n}",
+      "reason": "invented course 'APPROPRIATE SCORE ON PLACEMENT EXAM' (not in the sentence)",
+      "status": "rejected",
+      "text": "MATH 12400 or MATH 12500 or MATH 12550 or appropriate score on placement exam."
+    },
+    "STAT 21400": {
+      "raw": "{\n  \"requirement\": {\n    \"any\": [\n      \"STAT 21300\",\n      \"STAT 21350\",\n      \"MATH 12400\",\n      \"MATH 12500\",\n      \"MATH 12550\",\n      \"STAT 11300\"\n    ]\n  },\n  \"conditions\": [\n    \"C or better in each course\"\n  ],\n  \"uncertain\": false\n}",
+      "reason": "'and' read as OR: ['MATH 12550', 'STAT 11300']",
+      "status": "rejected",
+      "text": "STAT 21300 or STAT 21350 or MATH 12400 or MATH 12500 or MATH 12550 and STAT 11300 with grade of C or better in each course."
+    },
+    "STAT 22000": {
+      "conditions": [],
+      "status": "ok",
+      "text": "STAT 21200 and STAT 21300 or STAT 21350.",
+      "tree": {
+        "all": [
+          "STAT 21200",
+          {
+            "any": [
+              "STAT 21300",
+              "STAT 21350"
+            ]
+          }
+        ]
+      },
+      "uncertain": true
+    },
+    "STAT 29554": {
+      "conditions": [
+        "additional prereqs depend on specific course offered"
+      ],
+      "status": "ok",
+      "text": "(STAT 21300 or STAT 21350 or STAT 11300) and MATH 12400 or MATH 12500 or MATH 12550; additional prereqs depend on specific course offered.",
+      "tree": {
+        "all": [
+          {
+            "any": [
+              "STAT 21300",
+              "STAT 21350",
+              "STAT 11300"
+            ]
+          },
+          {
+            "any": [
+              "MATH 12400",
+              "MATH 12500",
+              "MATH 12550"
+            ]
+          }
+        ]
+      },
+      "uncertain": true
+    },
+    "STAT 31100": {
+      "conditions": [],
+      "status": "ok",
+      "text": "MATH 25000.",
+      "tree": "MATH 25000",
+      "uncertain": false
+    },
+    "STAT 31900": {
+      "conditions": [],
+      "status": "ok",
+      "text": "MATH 15500 or STAT 21200 or STAT 21300 or STAT 21350 or STAT 21400 or STAT 31100.",
+      "tree": {
+        "any": [
+          "MATH 15500",
+          "STAT 21200",
+          "STAT 21300",
+          "STAT 21350",
+          "STAT 21400",
+          "STAT 31100"
+        ]
+      },
+      "uncertain": false
+    }
+  },
+  "2027-spring": {
+    "CSCI 23500": {
+      "conditions": [
+        "C or better",
+        "Only open to Daedalus Computer Science Honors Cohort"
+      ],
+      "status": "ok",
+      "text": "CSCI 13500 and CSCI 15000 and MATH 15000, all with a C or better.; CSCI 13500 and CSCI 15000 and MATH 15000, all with a C or better. Only open to Daedalus Computer Science Honors Cohort.",
+      "tree": {
+        "all": [
+          "CSCI 13500",
+          "CSCI 15000",
+          "MATH 15000"
+        ]
+      },
+      "uncertain": false
+    },
+    "CSCI 35700": {
+      "conditions": [],
+      "status": "ok",
+      "text": "CSCI 12700 and STAT 21300 or STAT 21400 or PSYCH 24800, and CSCI 22700 or CSCI 23500.",
+      "tree": {
+        "all": [
+          "CSCI 12700",
+          {
+            "any": [
+              "STAT 21300",
+              "STAT 21400",
+              "PSYCH 24800"
+            ]
+          },
+          {
+            "any": [
+              "CSCI 22700",
+              "CSCI 23500"
+            ]
+          }
+        ]
+      },
+      "uncertain": true
+    },
+    "CSCI 36500": {
+      "conditions": [
+        "C or better in CSCI 26500"
+      ],
+      "status": "ok",
+      "text": "CSCI 26500 with a C or better. Math, Reading and Writing Proficient.",
+      "tree": {
+        "all": [
+          "CSCI 26500",
+          {
+            "other": "Math, Reading and Writing Proficient"
+          }
+        ]
+      },
+      "uncertain": false
+    },
+    "CSCI 37100": {
+      "conditions": [],
+      "status": "ok",
+      "text": "PHILO 27500 or MATH 27500 or CSCI 27500",
+      "tree": {
+        "any": [
+          "PHILO 27500",
+          "MATH 27500",
+          "CSCI 27500"
+        ]
+      },
+      "uncertain": false
+    },
+    "CSCI 39528": {
+      "conditions": [],
+      "status": "ok",
+      "text": "Prereq: CSCI 12700 and (MATH 15000 or MATH 16000).",
+      "tree": {
+        "all": [
+          "CSCI 12700",
+          {
+            "any": [
+              "MATH 15000",
+              "MATH 16000"
+            ]
+          }
+        ]
+      },
+      "uncertain": false
+    },
+    "CSCI 39534": {
+      "conditions": [],
+      "status": "ok",
+      "text": "Prereqs: CSCI 23500, CSCI-26000 and MATH 15000.",
+      "tree": {
+        "all": [
+          "CSCI 23500",
+          "CSCI 26000",
+          "MATH 15000"
+        ]
+      },
+      "uncertain": false
+    },
+    "CSCI 39575": {
+      "conditions": [],
+      "status": "ok",
+      "text": "CSCI 23500 and MATH 15000.",
+      "tree": {
+        "all": [
+          "CSCI 23500",
+          "MATH 15000"
+        ]
+      },
+      "uncertain": false
+    },
+    "CSCI 46000": {
+      "conditions": [
+        "C or better in CSCI 26500",
+        "C or better in CSCI 33500"
+      ],
+      "status": "ok",
+      "text": "CSCI 26500 and CSCI 33500, both with a C or better.",
+      "tree": {
+        "all": [
+          "CSCI 26500",
+          "CSCI 33500"
+        ]
+      },
+      "uncertain": false
+    },
+    "CSCI 49348": {
+      "conditions": [],
+      "status": "ok",
+      "text": "CSCI 23500 and MATH 15000.",
+      "tree": {
+        "all": [
+          "CSCI 23500",
+          "MATH 15000"
+        ]
+      },
+      "uncertain": false
+    },
+    "CSCI 49354": {
+      "conditions": [],
+      "status": "ok",
+      "text": "CSCI 33500",
+      "tree": "CSCI 33500",
+      "uncertain": false
+    },
+    "CSCI 49355": {
+      "conditions": [],
+      "status": "ok",
+      "text": "CSCI 33500",
+      "tree": "CSCI 33500",
+      "uncertain": false
+    },
+    "CSCI 49365": {
+      "conditions": [
+        "C or better"
+      ],
+      "status": "ok",
+      "text": "Csci 235 and Math 160 with a grade of C or better",
+      "tree": {
+        "all": [
+          "CSCI 23500",
+          "MATH 16000"
+        ]
+      },
+      "uncertain": false
+    },
+    "CSCI 49369": {
+      "conditions": [
+        "C or better"
+      ],
+      "status": "ok",
+      "text": "CSCI 33500 and MATH 15000 and MATH 16000 and (STAT 11300 or STAT 21300), all with a C or better.",
+      "tree": {
+        "all": [
+          "CSCI 33500",
+          "MATH 15000",
+          "MATH 16000",
+          {
+            "any": [
+              "STAT 11300",
+              "STAT 21300"
+            ]
+          }
+        ]
+      },
+      "uncertain": false
+    },
+    "CSCI 49383": {
+      "conditions": [],
+      "status": "ok",
+      "text": "CSCI 33500",
+      "tree": "CSCI 33500",
+      "uncertain": false
+    },
+    "CSCI 49386": {
+      "conditions": [],
+      "status": "ok",
+      "text": "CSCI 33500",
+      "tree": "CSCI 33500",
+      "uncertain": false
+    },
+    "MATH 10150": {
+      "conditions": [
+        "C or better",
+        "Not credited for students who have previously passed any course number at or above MATH 12400"
+      ],
+      "status": "ok",
+      "text": "MATH 10100 or MATH 101EN with a grade of C or better. Not credited for students who have previously passed any course number at or above MATH 12400.",
+      "tree": {
+        "any": [
+          "MATH 10100",
+          "MATH 101EN"
+        ]
+      },
+      "uncertain": false
+    },
+    "MATH 10400": {
+      "raw": "{\n  \"requirement\": {\n    \"any\": [\n      {\n        \"all\": [\n          \"MATH 5000\",\n          {\n            \"any\": [\n              \"MATH 10100\",\n              \"MATH 101EN\"\n            ]\n          }\n        ]\n      },\n      {\n        \"any\": [\n          \"MATH 11000\",\n          {\n            \"other\": \"appropriate Hunter Math Placement scores\"\n          }\n        ]\n      },\n      {\n        \"other\": \"Math Accuplacer Test (61 - 120)\"\n      }\n    ]\n  },\n  \"conditions\": [\n    \"C or better in MATH 10100 or MATH 101EN\",\n    \"corequisite: MATH 14000\",\n    \"Only open to Childhood Education BA, Macaulay Honors College Childhood Education majors\"\n  ],\n  \"uncertain\": false\n}",
+      "reason": "malformed course ID ['MATH 5000'] (catalog typo?)",
+      "status": "rejected",
+      "text": "Prereq: MATH 5000, MATH 10100/MATH 101EN with a C or better or MATH 11000 or appropriate Hunter Math Placement scores or Math Accuplacer Test (61 - 120). Only open to Childhood Education BA, Macaulay Honors College Childhood Education majors."
+    },
+    "MATH 10500": {
+      "conditions": [
+        "C or better in MATH 10400",
+        "Only open to Childhood Education 1-6 Quest BA and Macaulay Honors College Childhood Education 1-6 Quest BA majors"
+      ],
+      "status": "ok",
+      "text": "MATH 10400 with a C or better. Only open to Childhood Education 1-6 Quest BA and Macaulay Honors College Childhood Education 1-6 Quest BA majors.",
+      "tree": "MATH 10400",
+      "uncertain": false
+    },
+    "MATH 12400": {
+      "conditions": [
+        "C or better in MATH 10100",
+        "C or better in MATH 101EN",
+        "Not open to students who have taken MATH 12500",
+        "Not open to students who have taken MATH 12550"
+      ],
+      "status": "ok",
+      "text": "MATH 10100/MATH 101EN with a grade of C or better or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500 or MATH 12550.",
+      "tree": {
+        "any": [
+          "MATH 10100",
+          "MATH 101EN",
+          {
+            "other": "appropriate score on the Hunter Math Placement Exam"
+          }
+        ]
+      },
+      "uncertain": false
+    },
+    "MATH 12550": {
+      "raw": "{\n  \"requirement\": {\n    \"any\": [\n      {\n        \"any\": [\n          \"MATH 10100\",\n          \"MATH 101EN\"\n        ]\n      },\n      {\n        \"any\": [\n          \"MATH 10150\",\n          \"MATH 101EN\"\n        ]\n      },\n      {\n        \"other\": \"appropriate score on the Hunter Math Placement Exam\"\n      }\n    ]\n  },\n  \"conditions\": [\n    \"B- or better in MATH 10100 or MATH 101EN\",\n    \"C or better in MATH 10150\",\n    \"Not open to students who have taken MATH 12500\",\n    \"Early College Initiative\"\n  ],\n  \"uncertain\": false\n}",
+      "reason": "course listed twice ['MATH 101EN']",
+      "status": "rejected",
+      "text": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500.; Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500. Early College Initiative"
+    },
+    "MATH 12600": {
+      "raw": "{\n  \"requirement\": {\n    \"any\": [\n      \"MATH 12400\",\n      \"MATH 12500\",\n      \"MATH 12550\",\n      \"appropriate score on placement exam\"\n    ]\n  },\n  \"conditions\": [],\n  \"uncertain\": false\n}",
+      "reason": "invented course 'APPROPRIATE SCORE ON PLACEMENT EXAM' (not in the sentence)",
+      "status": "rejected",
+      "text": "MATH 12400 or MATH 12500 or MATH 12550 or appropriate score on placement exam."
+    },
+    "MATH 14000": {
+      "conditions": [
+        "Not credited to students who have previous credit for MATH 15600"
+      ],
+      "status": "ok",
+      "text": "MATH 12400 or MATH 12500 or MATH 12550 or appropriate score on the Hunter Math Placement Exam. Not credited to students who have previous credit for MATH 15600.",
+      "tree": {
+        "any": [
+          "MATH 12400",
+          "MATH 12500",
+          "MATH 12550",
+          {
+            "other": "appropriate score on the Hunter Math Placement Exam"
+          }
+        ]
+      },
+      "uncertain": false
+    },
+    "MATH 15000": {
+      "raw": "{\n  \"requirement\": {\n    \"any\": [\n      {\n        \"all\": [\n          \"MATH 12550\",\n          {\n            \"any\": [\n              \"MATH 12400\",\n              \"MATH 12500\",\n              \"MATH 12550\"\n            ]\n          }\n        ]\n      },\n      {\n        \"other\": \"appropriate score on Hunter Math Placement Exam\"\n      }\n    ]\n  },\n  \"conditions\": [\n    \"grade of B or better in MATH 12550\",\n    \"grade of C or better in MATH 12400 or MATH 12500 or MATH 12550\",\n    \"corequisite: MATH 14000\",\n    \"Early College Initiative\"\n  ],\n  \"uncertain\": false\n}",
+      "reason": "course listed twice ['MATH 12550']",
+      "status": "rejected",
+      "text": "Prereq: MATH 12550 with a grade of B? or better or MATH 12400, MATH 12500, or MATH 12550, with a grade of C or better, AND coreq MATH 14000; or appropriate score on Hunter Math Placement Exam.; Prereq: MATH 12550 with a grade of B? or better or MATH 12400, MATH 12500, or MATH 12550, with a grade of C or better, AND coreq MATH 14000; or appropriate score on Hunter Math Placement Exam. Early College Initiative"
+    },
+    "MATH 15200": {
+      "raw": "{\n  \"requirement\": {\n    \"any\": [\n      {\n        \"all\": [\n          \"MATH 12550\",\n          {\n            \"any\": [\n              \"MATH 12400\",\n              \"MATH 12500\",\n              \"MATH 12550\"\n            ]\n          }\n        ]\n      },\n      {\n        \"other\": \"appropriate score on Hunter Math Placement Exam\"\n      }\n    ]\n  },\n  \"conditions\": [\n    \"B- or better in MATH 12550\",\n    \"C or better in MATH 12400 or MATH 12500 or MATH 12550\",\n    \"corequisite: MATH 14000\",\n    \"Not open to students who have taken MATH 15000\"\n  ],\n  \"uncertain\": false\n}",
+      "reason": "course listed twice ['MATH 12550']",
+      "status": "rejected",
+      "text": "Prereq: MATH 12550 with a grade of B- or better; or MATH 12400 or MATH 12500 or MATH 12550 with a grade of C or better, AND coreq MATH 14000; or appropriate score on Hunter Math Placement Exam. Not open to students who have taken MATH 15000."
+    },
+    "MATH 15400": {
+      "conditions": [],
+      "status": "ok",
+      "text": "MATH 15000.",
+      "tree": "MATH 15000",
+      "uncertain": false
+    },
+    "MATH 15500": {
+      "conditions": [
+        "C or better in MATH 15000",
+        "Early College Initiative"
+      ],
+      "status": "ok",
+      "text": "(MATH 15000 with a C or better) or MATH 15100.; (MATH 15000 with a C or better) or MATH 15100. Early College Initiative",
+      "tree": {
+        "any": [
+          "MATH 15000",
+          "MATH 15100"
+        ]
+      },
+      "uncertain": false
+    },
+    "MATH 15600": {
+      "conditions": [
+        "Prerequisite or"
+      ],
+      "status": "ok",
+      "text": "MATH 15000. Prerequisite or",
+      "tree": "MATH 15000",
+      "uncertain": true
+    },
+    "MATH 16000": {
+      "raw": "{\n  \"requirement\": {\n    \"any\": [\n      \"MATH 12400\",\n      \"MATH 12500\",\n      \"MATH 12550\",\n      \"appropriate score on placement exam\"\n    ]\n  },\n  \"conditions\": [],\n  \"uncertain\": false\n}",
+      "reason": "invented course 'APPROPRIATE SCORE ON PLACEMENT EXAM' (not in the sentence)",
+      "status": "rejected",
+      "text": "MATH 12400 or MATH 12500 or MATH 12550 or appropriate score on placement exam."
+    },
+    "MATH 25000": {
+      "conditions": [],
+      "status": "ok",
+      "text": "MATH 15500.",
+      "tree": "MATH 15500",
+      "uncertain": false
+    },
+    "MATH 25400": {
+      "conditions": [],
+      "status": "ok",
+      "text": "MATH 25000.",
+      "tree": "MATH 25000",
+      "uncertain": false
+    },
+    "MATH 25500": {
+      "conditions": [],
+      "status": "ok",
+      "text": "MATH 25000.",
+      "tree": "MATH 25000",
+      "uncertain": false
+    },
+    "MATH 26000": {
+      "conditions": [],
+      "status": "ok",
+      "text": "MATH 15500.",
+      "tree": "MATH 15500",
+      "uncertain": false
+    },
+    "MATH 27500": {
+      "conditions": [],
+      "status": "ok",
+      "text": "MATH 15600.",
+      "tree": "MATH 15600",
+      "uncertain": false
+    },
+    "MATH 31100": {
+      "raw": "{\n  \"requirement\": \"MATH 15600 and MATH 26000\",\n  \"conditions\": [],\n  \"uncertain\": false\n}",
+      "reason": "invented course 'MATH 15600 AND MATH 26000' (not in the sentence)",
+      "status": "rejected",
+      "text": "Prereqs: MATH 15600 and MATH 26000."
+    },
+    "MATH 31300": {
+      "raw": "{\n  \"requirement\": \"MATH 15600 and MATH 26000\",\n  \"conditions\": [],\n  \"uncertain\": false\n}",
+      "reason": "invented course 'MATH 15600 AND MATH 26000' (not in the sentence)",
+      "status": "rejected",
+      "text": "Prereqs: MATH 15600 and MATH 26000."
+    },
+    "MATH 35200": {
+      "conditions": [],
+      "status": "ok",
+      "text": "MATH 35100.",
+      "tree": "MATH 35100",
+      "uncertain": false
+    },
+    "MATH 37000": {
+      "raw": "{\n  \"requirement\": {\n    \"all\": [\n      \"MATH 15600\",\n      \"MATH 26000\",\n      \"MATH 27500\"\n    ]\n  },\n  \"conditions\": [],\n  \"uncertain\": false\n}",
+      "reason": "invented course 'MATH 26000' (not in the sentence)",
+      "status": "rejected",
+      "text": "Prereqs: MATH 15600, MATH 2600 and MATH 27500."
+    },
+    "MATH 38500": {
+      "conditions": [],
+      "status": "ok",
+      "text": "Prereqs: MATH 15600, MATH 25000 and MATH 26000.",
+      "tree": {
+        "all": [
+          "MATH 15600",
+          "MATH 25000",
+          "MATH 26000"
+        ]
+      },
+      "uncertain": false
+    },
+    "MATH 45400": {
+      "conditions": [],
+      "status": "ok",
+      "text": "Prereqs: MATH 35200",
+      "tree": "MATH 35200",
+      "uncertain": false
+    },
+    "STAT 11300": {
+      "conditions": [
+        "C or better in MATH 10100"
+      ],
+      "status": "ok",
+      "text": "MATH 10100 with a C or better or appropriate Hunter Math Placement score or Accuplacer Test (Math 6) 61 - 120. Prerequisite or",
+      "tree": {
+        "any": [
+          "MATH 10100",
+          {
+            "other": "appropriate Hunter Math Placement score"
+          },
+          {
+            "other": "Accuplacer Test (Math 6) 61 - 120"
+          }
+        ]
+      },
+      "uncertain": false
+    },
+    "STAT 21200": {
+      "raw": "{\n  \"requirement\": {\n    \"any\": [\n      \"MATH 12400\",\n      \"MATH 12500\",\n      \"MATH 12550\",\n      {\n        \"other\": \"appropriate score on Hunter Math Placement Exam\"\n      }\n    ]\n  },\n  \"conditions\": [],\n  \"uncertain\": false\n}",
+      "reason": "dropped course ['STAT 11300']",
+      "status": "rejected",
+      "text": "MATH 12400 or MATH 12500 or or MATH 12550, or STAT 11300 or appropriate score on Hunter Math Placement Exam."
+    },
+    "STAT 21300": {
+      "conditions": [
+        "Only open to Macaulay Honors College Students"
+      ],
+      "status": "ok",
+      "text": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam.; MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam. Early College Initiative; MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam. Only open to Macaulay Honors College Students",
+      "tree": {
+        "any": [
+          "MATH 12400",
+          "MATH 12500",
+          "MATH 12550",
+          {
+            "other": "appropriate score on Hunter Math Placement Exam"
+          }
+        ]
+      },
+      "uncertain": false
+    },
+    "STAT 21350": {
+      "conditions": [
+        "Milestone LEVEL 2",
+        "Prerequisites: MATH 12400, MATH 12500, MATH 12550"
+      ],
+      "status": "ok",
+      "text": "MATH 12400 or MATH 12500 or MATH 12550 or appropriate score on placement exam. Prerequisites: MATH 12400, MATH 12500, MATH 12550 or Milestone LEVEL 2.",
+      "tree": {
+        "any": [
+          "MATH 12400",
+          "MATH 12500",
+          "MATH 12550",
+          {
+            "other": "appropriate score on placement exam"
+          }
+        ]
+      },
+      "uncertain": false
+    },
+    "STAT 21400": {
+      "raw": "{\n  \"requirement\": {\n    \"any\": [\n      \"STAT 21300\",\n      \"STAT 21350\",\n      \"MATH 12400\",\n      \"MATH 12500\",\n      \"MATH 12550\",\n      \"STAT 11300\"\n    ]\n  },\n  \"conditions\": [\n    \"C or better in each course\"\n  ],\n  \"uncertain\": false\n}",
+      "reason": "'and' read as OR: ['MATH 12550', 'STAT 11300']",
+      "status": "rejected",
+      "text": "STAT 21300 or STAT 21350 or MATH 12400 or MATH 12500 or MATH 12550 and STAT 11300 with grade of C or better in each course."
+    },
+    "STAT 22000": {
+      "conditions": [],
+      "status": "ok",
+      "text": "STAT 21200 and STAT 21300 or STAT 21350.",
+      "tree": {
+        "all": [
+          "STAT 21200",
+          {
+            "any": [
+              "STAT 21300",
+              "STAT 21350"
+            ]
+          }
+        ]
+      },
+      "uncertain": true
+    },
+    "STAT 31100": {
+      "conditions": [],
+      "status": "ok",
+      "text": "MATH 25000.",
+      "tree": "MATH 25000",
+      "uncertain": false
+    },
+    "STAT 31200": {
+      "conditions": [],
+      "status": "ok",
+      "text": "STAT 31100.",
+      "tree": "STAT 31100",
+      "uncertain": false
+    },
+    "STAT 31300": {
+      "conditions": [],
+      "status": "ok",
+      "text": "STAT 31100.",
+      "tree": "STAT 31100",
+      "uncertain": false
+    }
+  }
+}
