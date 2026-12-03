@@ -1,10 +1,13 @@
 {
+  "data_source": [
+    "supabase"
+  ],
   "summary": {
     "CSP": {
       "correct_outcomes": "8/8",
       "valid_schedules": "18/18",
       "avg_best_penalty": 23.57,
-      "avg_runtime_ms": 53.0
+      "avg_runtime_ms": 46.9
     }
   },
   "rows": [
@@ -17,7 +20,7 @@
       "schedules": 3,
       "valid": 3,
       "best_penalty": 35.33,
-      "runtime_ms": 0.5,
+      "runtime_ms": 0.7,
       "nodes": 121,
       "problems": [],
       "blocked": {}
@@ -31,8 +34,8 @@
       "schedules": 3,
       "valid": 3,
       "best_penalty": 17.67,
-      "runtime_ms": 205.7,
-      "nodes": 59440,
+      "runtime_ms": 182.0,
+      "nodes": 51838,
       "problems": [],
       "blocked": {}
     },
@@ -45,8 +48,8 @@
       "schedules": 3,
       "valid": 3,
       "best_penalty": 21.67,
-      "runtime_ms": 216.4,
-      "nodes": 59440,
+      "runtime_ms": 190.8,
+      "nodes": 51838,
       "problems": [],
       "blocked": {}
     },
@@ -60,7 +63,7 @@
       "valid": 3,
       "best_penalty": 9.42,
       "runtime_ms": 0.2,
-      "nodes": 47,
+      "nodes": 29,
       "problems": [],
       "blocked": {}
     },
@@ -87,8 +90,8 @@
       "schedules": 3,
       "valid": 3,
       "best_penalty": 31.83,
-      "runtime_ms": 0.4,
-      "nodes": 138,
+      "runtime_ms": 0.7,
+      "nodes": 148,
       "problems": [],
       "blocked": {}
     },
