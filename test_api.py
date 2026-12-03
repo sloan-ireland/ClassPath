@@ -74,3 +74,28 @@ def test_resolver_falls_back_to_json_when_supabase_down(monkeypatch):
     resolver = CourseResolver()
     assert resolver.resolve("csci 235") == "CSCI 23500"
     assert resolver.resolve("MATH 155") == "MATH 15500"
+
+def test_latest_end_preference_reaches_solver(client, monkeypatch):
+    seen = {}
+
+    def spy_solve(courses, **kwargs):
+        seen.update(kwargs["prefs"])
+        return [], {"blocked": {}, "warnings": {}}
+
+    monkeypatch.setattr("app.scheduler.solve", spy_solve)
+    monkeypatch.setattr(api, "extract_constraints", fake_extractor({
+        "term": "2026-fall", "required": ["CSCI 23500"],
+        "min_credits": 0, "max_credits": 18,
+        "prefs": {"latest_end": "18:00", "avoid_days": ["Fri"]},
+    }))
+    body = client.post("/schedule", json={"message": "x"}).json()
+    assert body["constraints"]["prefs"]["latest_end"] == "18:00"
+    assert seen == {"latest_end": "18:00", "avoid_days": ["Fri"]}
+
+
+def test_bad_latest_end_is_rejected():
+    with pytest.raises(ValueError):
+        PlanningRequest.model_validate({
+            "term": "2026-fall", "min_credits": 0, "max_credits": 18,
+            "prefs": {"latest_end": "6 PM"},
+        })

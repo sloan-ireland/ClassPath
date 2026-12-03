@@ -30,6 +30,7 @@ Return only a JSON object matching this structure:
   "max_credits": 16,
   "prefs": {
     "earliest_start": null,
+    "latest_end": null,
     "avoid_days": []
   }
 }
@@ -61,6 +62,8 @@ the student explicitly requests them.
 - Student requests take priority when extracting preferences.
 - "term" represents the academic semester, such as "2026-fall".
 - "prefs.earliest_start" represents the earliest acceptable
+- "prefs.latest_end" represents the latest acceptable class end
+  time. "No classes after 6 PM" means latest_end = "18:00".
   class start time, NOT the semester.
 - Convert "10 AM" to "10:00" and "2 PM" to "14:00".
 - Never use "Fall", "Spring", or semester names as times.
@@ -127,7 +130,7 @@ if __name__ == "__main__":
         "For Fall 2026, I need CSCI 235 and CSCI 260. "
         "I've already completed CSCI 135 and CSCI 150. "
         "I want 12 to 16 credits, no Fridays, "
-        "and no classes before 10 AM."
+        "and no classes before 10 AM or after 6 PM."
     )
 
     result = extract_constraints(prompt)

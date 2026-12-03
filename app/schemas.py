@@ -6,9 +6,10 @@ from pydantic import BaseModel, Field, field_validator, model_validator
 
 class SchedulingPreferences(BaseModel):
     earliest_start: str | None = None
+    latest_end: str | None = None
     avoid_days: list[str] = Field(default_factory=list)
 
-    @field_validator("earliest_start")
+    @field_validator("earliest_start", "latest_end")
     @classmethod
     def validate_start_time(cls, value):
         if value is not None:
