@@ -173,16 +173,44 @@ def _fetch_all(query):
         offset += PAGE_SIZE
 
 
-def load_from_supabase(term, client=None):
+IN_CHUNK = 100   # keep .in_() filters short enough for the request URL
+
+
+def _fetch_in(make_query, column, values):
+    """Rows whose `column` is one of `values`, asked for in chunks."""
+    values = sorted(values)
+    rows = []
+    for i in range(0, len(values), IN_CHUNK):
+        rows.extend(_fetch_all(make_query().in_(column, values[i:i + IN_CHUNK])))
+    return rows
+
+
+def load_from_supabase(term, course_ids=None, client=None):
+    """Courses for one term in the solver's shape.
+
+    course_ids: only fetch these courses (the ones in the student's request).
+    None fetches the whole term (used by the evaluation script).
+    """
     client = client or _client()
-    course_rows = _fetch_all(client.table("courses").select("*")
-                             .eq("term_id", term).order("course_id"))
-    section_rows = _fetch_all(client.table("sections").select("*")
-                              .eq("term_id", term).order("section_id"))
-    wanted = {s["section_id"] for s in section_rows}
-    meeting_rows = [m for m in _fetch_all(client.table("meetings").select("*")
-                                          .order("section_id").order("meeting_index"))
-                    if m["section_id"] in wanted]
+
+    def courses_q():
+        return client.table("courses").select("*").eq("term_id", term).order("course_id")
+
+    def sections_q():
+        return client.table("sections").select("*").eq("term_id", term).order("section_id")
+
+    if course_ids is None:
+        course_rows = _fetch_all(courses_q())
+        section_rows = _fetch_all(sections_q())
+    else:
+        ids = {normalize_course_id(c) for c in course_ids}
+        course_rows = _fetch_in(courses_q, "course_id", ids)
+        section_rows = _fetch_in(sections_q, "course_id", ids)
+
+    # Only the meetings of the sections we fetched (not the whole table).
+    meeting_rows = _fetch_in(
+        lambda: client.table("meetings").select("*").order("section_id").order("meeting_index"),
+        "section_id", {s["section_id"] for s in section_rows})
     courses = build_courses(term, course_rows, section_rows, meeting_rows)
     skipped = attach_saved_prereqs(courses, term)
     if skipped:

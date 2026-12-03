@@ -108,6 +108,8 @@ class FakeQuery:
     def select(self, *_): return self
     def eq(self, key, value):
         self.rows = [r for r in self.rows if r[key] == value]; return self
+    def in_(self, key, values):
+        self.rows = [r for r in self.rows if r[key] in set(values)]; return self
     def order(self, key):
         self.rows.sort(key=lambda r: r[key]); return self
     def range(self, lo, hi):
@@ -129,3 +131,24 @@ def test_load_from_supabase_pages_through_rows(monkeypatch):
     assert len(courses["CSCI 13500"]["sections"]) == 3    # needed 2 pages
     assert cs.terms_in_supabase(client=FakeClient()) == {TERM, "2027-spring"}
 
+
+
+def test_load_only_requested_courses(monkeypatch):
+    monkeypatch.setattr(cs, "IN_CHUNK", 1)                 # forces several .in_() chunks
+    courses = cs.load_from_supabase(TERM, course_ids={"csci 227"}, client=FakeClient())
+    assert set(courses) == {"CSCI 22700"}                  # CSCI 13500 not fetched
+    assert [s["id"] for s in courses["CSCI 22700"]["sections"]] == ["7000"]
+
+
+def test_meetings_fetched_only_for_wanted_sections():
+    asked = []
+
+    class SpyQuery(FakeQuery):
+        def in_(self, key, values):
+            asked.append((key, sorted(values))); return super().in_(key, values)
+
+    class SpyClient(FakeClient):
+        def table(self, name): return SpyQuery(self.tables[name])
+
+    cs.load_from_supabase(TERM, course_ids=["CSCI 22700"], client=SpyClient())
+    assert ("section_id", ["HTR01-1269-7000"]) in asked
