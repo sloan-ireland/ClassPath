@@ -33,10 +33,7 @@ def generate_schedule(request: ScheduleRequest):
         # Step 1: Extract scheduling constraints using Qwen.
         constraints = extract_constraints(request.message)
 
-        # Step 2: Retrieve relevant course information.
-        # TODO: Integrate embedding-based retrieval where needed.
-
-        # Step 3: Generate valid schedules using Ada's CSP solver.
+        # Step 2: Generate valid schedules using Ada's CSP solver.
         result = build_schedules(constraints)
 
         # Step 4: Rank schedules using Sloan's RL model.
