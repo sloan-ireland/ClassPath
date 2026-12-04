@@ -21,13 +21,7 @@ INDEX_PATH = Path(__file__).resolve().parent / "course_embeddings.json"
 def course_to_document(course: dict) -> str:
     """Convert a course into text useful for semantic search."""
 
-    return (
-        f"Course ID: {course['course_id']}\n"
-        f"Title: {course.get('title') or 'Unknown'}\n"
-        f"Term: {course['term_id']}\n"
-        f"Prerequisites: {course.get('prerequisites') or 'None'}\n"
-        f"Corequisites: {course.get('corequisites') or 'None'}"
-    )
+    return f"search_document: {course.get('title') or 'Unknown'}"
 
 
 def build_embedding_index():
