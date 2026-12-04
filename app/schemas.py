@@ -58,3 +58,41 @@ class PlanningRequest(BaseModel):
             )
 
         return self
+
+class InterpretedRequest(BaseModel):
+    # Semester requested by the student
+    term: str | None = None
+
+    # Explicitly requested courses
+    required: list[str] = Field(default_factory=list)
+
+    # Explicitly preferred courses
+    optional: list[str] = Field(default_factory=list)
+
+    # Previously completed courses
+    completed: list[str] = Field(default_factory=list)
+
+    # Academic topics the student is interested in
+    academic_interests: list[str] = Field(default_factory=list)
+
+    # Acceptable credit range
+    min_credits: int | None = Field(default=None, ge=0)
+    max_credits: int | None = Field(default=None, ge=0)
+
+    # Scheduling preferences
+    prefs: SchedulingPreferences = Field(
+        default_factory=SchedulingPreferences
+    )
+
+    @model_validator(mode="after")
+    def validate_credit_range(self):
+        if (
+            self.min_credits is not None
+            and self.max_credits is not None
+            and self.min_credits > self.max_credits
+        ):
+            raise ValueError(
+                "min_credits cannot exceed max_credits"
+            )
+
+        return self
