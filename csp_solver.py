@@ -148,15 +148,15 @@ def eligibility(course, completed):
     if "all" not in prereq and "any" not in prereq:
         llm = course.get("llm_prerequisites")
         if not llm:
-            return "unknown", f"text-only prereq needs parsing: {prereq.get('text', '')[:80]}"
+            return "unknown", f"text-only prereq needs parsing: {prereq.get('text', '')}"
         tree, source = llm["tree"], " (prereqs read by LLM)"
 
     result = check_prereq(tree, completed)
     shown = prereq.get("text") or json.dumps({k: v for k, v in prereq.items() if k != "text"})
     if result is False:
-        return "blocked", f"missing prereqs{source}: {shown[:80]}"
+        return "blocked", f"missing prereqs{source}: {shown}"
     if result is CANT_TELL:
-        return "unknown", f"may qualify another way{source}: {shown[:80]}"
+        return "unknown", f"may qualify another way{source}: {shown}"
     notes = (course.get("llm_prerequisites") or {}).get("conditions", []) if source else []
     if source:
         return "ok_llm", "prereqs read by LLM" + (f"; also needs: {'; '.join(notes)}" if notes else "")
