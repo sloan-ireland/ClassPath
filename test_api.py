@@ -99,3 +99,21 @@ def test_bad_latest_end_is_rejected():
             "term": "2026-fall", "min_credits": 0, "max_credits": 18,
             "prefs": {"latest_end": "6 PM"},
         })
+
+
+def test_scheduler_fetches_only_requested_courses(monkeypatch):
+    import app.scheduler as sch
+    seen = {}
+    real = sch.get_courses
+
+    def spy(term, course_ids=None):
+        seen["ids"] = course_ids
+        return real(term, course_ids)
+
+    monkeypatch.setattr(sch, "get_courses", spy)
+    sch.build_schedules(PlanningRequest.model_validate({
+        "term": "2026-fall", "required": ["CSCI 235"], "optional": ["STAT 21300"],
+        "completed": ["CSCI 13500", "CSCI 15000", "MATH 15000"],
+        "min_credits": 0, "max_credits": 18,
+    }))
+    assert seen["ids"] == frozenset({"CSCI 23500", "STAT 21300"})
