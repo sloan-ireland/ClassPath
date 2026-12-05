@@ -47,7 +47,9 @@ class CourseResolver:
         self.course_titles = {}
 
         for course in courses:
-            title = " ".join(course["title"].upper().split())
+            title = " ".join((course.get("title") or "").upper().split())
+            if not title:
+                continue
             course_id = course["course_id"].upper()
 
             self.course_titles.setdefault(title, set()).add(course_id)
