@@ -94,3 +94,20 @@ def test_every_ablation_variant_stays_correct():
     rows = evaluate(planners=ABLATION_PLANNERS, scenarios=quick)
     assert all(r["correct_outcome"] for r in rows), [(r["planner"], r["scenario"]) for r in rows
                                                      if not r["correct_outcome"]]
+
+
+def test_llm_answer_with_words_around_json_is_read():
+    good = good_schedule()
+    entries = [{"course": e["course"], "section": e["section"]} for e in good["sections"]]
+    reply = "<think></think>Here you go:\n```json\n" + json.dumps({"schedules": [{"sections": entries}]}) + "\n```"
+    out = llm_only_planner(REQ, COURSES, llm=fake_llm(reply))
+    assert check_schedule(out["schedules"][0], REQ, COURSES) == []
+
+
+def test_looping_model_counts_as_failure():
+    from scripts.eval_planners import ModelLooped
+
+    def looping(system, user, think=False):
+        raise ModelLooped("prediction aborted, token repeat limit reached")
+    out = llm_only_planner(REQ, COURSES, llm=looping)
+    assert out["schedules"] == [] and "ModelLooped" in out["report"]["llm_error"]

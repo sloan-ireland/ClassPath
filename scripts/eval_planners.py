@@ -236,13 +236,33 @@ def call_qwen(system, user, think=False):
         "model": MODEL_NAME,
         "messages": [{"role": "system", "content": system},
                      {"role": "user", "content": user}],
-        "stream": False, "think": think, "format": "json",
+        # No "format": "json": with qwen3 it can make the model loop. We pull
+        # the JSON out of the answer ourselves instead.
+        "stream": False, "think": think,
         "options": {"temperature": 0, "num_ctx": num_ctx},
     }, timeout=600)
     if not response.ok:
+        if "repeat limit" in response.text:
+            # The model got stuck repeating itself: that's the model failing
+            # the task, so it's recorded as unreadable output, not a crash.
+            raise ModelLooped(response.text)
         raise SystemExit(f"Ollama error {response.status_code} (num_ctx={num_ctx}): "
                          f"{response.text}")
     return response.json()["message"]["content"]
+
+
+class ModelLooped(Exception):
+    pass
+
+
+def extract_json(raw):
+    """The JSON object in a model answer, ignoring <think> blocks, ``` fences
+    and any words around it."""
+    raw = re.sub(r"<think>.*?</think>", "", raw, flags=re.DOTALL)
+    start, end = raw.find("{"), raw.rfind("}")
+    if start == -1 or end < start:
+        raise ValueError("no JSON object in the answer")
+    return json.loads(raw[start:end + 1])
 
 
 def llm_only_planner(request, courses, top_k=3, llm=call_qwen, think=False):
@@ -251,8 +271,7 @@ def llm_only_planner(request, courses, top_k=3, llm=call_qwen, think=False):
     report = {}
     try:
         raw = llm(LLM_SYSTEM_PROMPT, llm_prompt(request, courses), think=think)
-        raw = re.sub(r"^```(json)?|```$", "", raw.strip())
-        schedules = json.loads(raw).get("schedules", [])
+        schedules = extract_json(raw).get("schedules", [])
         schedules = [{"sections": [{"course": str(e["course"]), "section": str(e["section"])}
                                    for e in s["sections"]]}
                      for s in schedules[:top_k]]
