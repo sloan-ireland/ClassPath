@@ -180,7 +180,7 @@ class Option:
 SKIP = None  # used as the "don't take this optional course" value
 
 
-def build_domain(course_id, course, allow_unknown_times=False):
+def build_domain(course_id, course, allow_unknown_times=False, merge_times=True):
     """List every Option for a course.
 
     Rule from the dataset: pick ONE section of EACH required component.
@@ -216,7 +216,7 @@ def build_domain(course_id, course, allow_unknown_times=False):
         ):
             continue
         options.append(Option(course_id, combo, blocks, course["credits"], warnings))
-    return merge_identical_times(options)
+    return merge_identical_times(options) if merge_times else options
 
 
 def merge_identical_times(options):
@@ -280,12 +280,18 @@ def score_schedule(options, prefs):
 
 def solve(courses, required, optional=(), completed=(), min_credits=12,
           max_credits=18, prefs=None, top_k=3, max_nodes=200_000,
-          allow_unknown_times=False):
+          allow_unknown_times=False, use_mrv=True, forward_checking=True,
+          merge_times=True):
     """Find the top_k best schedules.
 
     required : course IDs the student MUST take
     optional : course IDs the student would LIKE to take (solver may skip them)
     completed: course IDs already passed (for prereq checks)
+
+    use_mrv, forward_checking, merge_times: switch one speed-up off at a time
+    for the ablation study (scripts/eval_planners.py --ablation). The app always
+    uses the defaults (all on). Switching them off changes how much searching
+    is done, never which schedules count as valid.
     """
     prefs = {**DEFAULT_PREFS, **(prefs or {})}
     completed = {normalize_course_id(c) for c in completed}
@@ -302,7 +308,7 @@ def solve(courses, required, optional=(), completed=(), min_credits=12,
         if status == "blocked":
             report["blocked"][cid] = msg
             continue
-        opts = build_domain(cid, courses[cid], allow_unknown_times)
+        opts = build_domain(cid, courses[cid], allow_unknown_times, merge_times)
         if status in ("unknown", "ok_llm"):
             report["warnings"][cid] = msg
             for o in opts:
@@ -354,13 +360,24 @@ def solve(courses, required, optional=(), completed=(), min_credits=12,
                     heapq.heapreplace(best, item)
             return
 
-        # MRV: choose the course with the fewest options left
-        var = min(remaining, key=lambda c: len(remaining[c]))
+        # MRV: choose the course with the fewest options left.
+        # (Ablation without MRV: just take the next course in list order.)
+        if use_mrv:
+            var = min(remaining, key=lambda c: len(remaining[c]))
+        else:
+            var = next(iter(remaining))
         others = {c: d for c, d in remaining.items() if c != var}
 
         for value in remaining[var]:
             # Forward checking: remove options in other courses that clash with `value`
             if value is SKIP:
+                new_remaining = others
+            elif not forward_checking:
+                # Ablation without forward checking: plain backtracking. Only check
+                # the new value against courses already chosen; later courses keep
+                # all their options, so dead ends are found later, not right away.
+                if any(blocks_overlap(o.blocks, value.blocks) for o in chosen):
+                    continue
                 new_remaining = others
             else:
                 new_remaining = {}

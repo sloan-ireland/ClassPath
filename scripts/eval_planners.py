@@ -1,4 +1,4 @@
-"""Compare schedule planners (CSP now, RL next) on the same student requests.
+"""Compare schedule planners (CSP, LLM-only, RL next) on the same student requests.
 
 Every planner gets the SAME PlanningRequest and the SAME course data, and its
 schedules are checked and scored HERE, by code that does not trust the planner:
@@ -13,6 +13,15 @@ Run from the ClassPath folder (no Ollama or Supabase needed):
   python3 -m scripts.eval_planners            # table in the terminal (Supabase data)
   python3 -m scripts.eval_planners --save     # also writes results/eval_planners.{md,json}
   python3 -m scripts.eval_planners --source json   # offline, course_data/*.json
+  python3 -m scripts.eval_planners --llm      # add the LLM-only baseline (needs Ollama)
+  python3 -m scripts.eval_planners --ablation # CSP with one speed-up switched off at a time
+
+--llm: Qwen gets the same request and the same course/section list and is asked
+to write the schedules itself, with no solver. Its answers go through the same
+checker, so the table shows how often an LLM alone breaks a hard rule.
+--ablation: same scenarios, CSP with MRV / forward checking / merging of
+same-time sections switched off one at a time. Shows how much search each
+piece saves (nodes, runtime) and that the answers stay valid.
 
 Adding the RL planner (Sloan): write a function with the same shape as
 `csp_planner` below and add it to PLANNERS. It must return
@@ -25,8 +34,11 @@ import argparse
 import itertools
 import json
 import os
+import re
 import time
 from pathlib import Path
+
+import requests
 
 from app import scheduler
 from app.scheduler import get_courses
@@ -85,6 +97,14 @@ SCENARIOS = [
                  "required": ["CSCI 23500", "CSCI 26000"],
                  "completed": ["CSCI 13500", "CSCI 15000"],
                  "min_credits": 0, "max_credits": 18}},
+    # Prereqs are fine here; it fails only because every CSCI 12700 section
+    # meets at the same time as the one CSCI 27500 section. The solver has to
+    # search to find that out, so this is where forward checking matters.
+    {"name": "Every section clashes (should fail)", "expect": "none",
+     "request": {"term": "2026-fall",
+                 "required": ["CSCI 12700", "CSCI 27500"],
+                 "optional": ["MATH 12550", "STAT 11300"],
+                 "completed": ["MATH 12500"], "min_credits": 6, "max_credits": 18}},
 ]
 
 
@@ -106,6 +126,135 @@ PLANNERS = {
     "CSP": csp_planner,
     # "RL": rl_planner,   # Sloan: add here, same inputs and output shape
 }
+
+
+# ---------------------------------------------------------------------------
+# Ablation: the CSP with one speed-up switched off at a time
+
+ABLATION_NODE_LIMIT = 2_000_000   # 10x the app's limit, so slow variants can finish
+
+ABLATIONS = {
+    "Full CSP": {},
+    "No MRV": {"use_mrv": False},
+    "No forward checking": {"forward_checking": False},
+    "No same-time merging": {"merge_times": False},
+    "Plain backtracking": {"use_mrv": False, "forward_checking": False,
+                           "merge_times": False},
+}
+
+
+def csp_variant(switches):
+    def plan(request, courses, top_k=3):
+        prefs = {k: v for k, v in request.prefs.model_dump().items() if v not in (None, [])}
+        schedules, report = solve(courses, required=request.required,
+                                  optional=request.optional, completed=request.completed,
+                                  min_credits=request.min_credits,
+                                  max_credits=request.max_credits, prefs=prefs,
+                                  top_k=top_k, max_nodes=ABLATION_NODE_LIMIT, **switches)
+        return {"schedules": schedules, "report": report}
+    return plan
+
+
+ABLATION_PLANNERS = {name: csp_variant(sw) for name, sw in ABLATIONS.items()}
+
+
+# ---------------------------------------------------------------------------
+# LLM-only baseline: Qwen writes the schedule itself, no solver
+
+OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434/api/chat")
+MODEL_NAME = os.getenv("OLLAMA_MODEL", "qwen3:4b")
+
+LLM_SYSTEM_PROMPT = """You build college class schedules.
+
+You get a student's request and every section of the courses they asked about.
+Hard rules (a schedule that breaks any of them is wrong):
+- Include every required course. Optional courses may be added or left out.
+- For each course you include, pick exactly ONE section of EACH required
+  component (for example one lecture and one recitation).
+- No two chosen sections may meet at overlapping times on the same day.
+- Total credits must be within the student's credit range.
+- Do not include a course whose prerequisites the student has not completed.
+- If a required course's prerequisites are not met, no valid schedule exists:
+  return {"schedules": []}.
+Soft preferences (follow when you can): fewer days on campus, short gaps,
+the student's time window and days to avoid.
+
+Return up to 3 different schedules, best first, as JSON only:
+{"schedules": [{"sections": [{"course": "CSCI 23500", "section": "6008"}, ...]}, ...]}
+Use course IDs and section IDs exactly as listed."""
+
+
+def describe_prereqs(course):
+    prereq = course.get("prerequisites")
+    if prereq is None:
+        return "none listed"
+    if prereq.get("text"):
+        return prereq["text"]
+    return json.dumps({k: v for k, v in prereq.items() if k != "text"})
+
+
+def describe_section(sec):
+    times = [f"{'/'.join(m['days'])} {m['start']}-{m['end']}" if m["start"]
+             else sec["schedule_type"] for m in sec["meetings"]] or [sec["schedule_type"]]
+    return f"    section {sec['id']} ({sec['type']}): {', '.join(times)}"
+
+
+def llm_prompt(request, courses):
+    """The same information the CSP gets, written out as text."""
+    p = request.prefs
+    lines = [f"Term: {request.term}",
+             f"Required courses: {', '.join(request.required) or 'none'}",
+             f"Optional courses: {', '.join(request.optional) or 'none'}",
+             f"Completed courses: {', '.join(request.completed) or 'none'}",
+             f"Credits: {request.min_credits} to {request.max_credits}",
+             f"Preferences: earliest start {p.earliest_start or 'any'}, "
+             f"latest end {p.latest_end or 'any'}, "
+             f"avoid days {', '.join(p.avoid_days) or 'none'}",
+             "", "Courses:"]
+    for raw in request.required + request.optional:
+        cid = normalize_course_id(raw)
+        course = courses.get(cid)
+        if course is None:
+            lines.append(f"{cid}: not offered this term")
+            continue
+        lines.append(f"{cid}: {course['credits']} credits; components: "
+                     f"{', '.join(course['required_components'])}; "
+                     f"prerequisites: {describe_prereqs(course)}")
+        lines += [describe_section(s) for s in course["sections"]]
+    return "\n".join(lines)
+
+
+def call_qwen(system, user, think=False):
+    # Long section lists don't fit Ollama's default context, so size it to the prompt.
+    num_ctx = min(32768, 4096 + (len(system) + len(user)) // 2)
+    response = requests.post(OLLAMA_URL, json={
+        "model": MODEL_NAME,
+        "messages": [{"role": "system", "content": system},
+                     {"role": "user", "content": user}],
+        "stream": False, "think": think, "format": "json",
+        "options": {"temperature": 0, "num_ctx": num_ctx},
+    }, timeout=600)
+    response.raise_for_status()
+    return response.json()["message"]["content"]
+
+
+def llm_only_planner(request, courses, top_k=3, llm=call_qwen, think=False):
+    """One call, no retries, no repairs: this is the 'LLM alone' baseline.
+    Output we can't read counts as no schedule, with the error in the report."""
+    report = {}
+    try:
+        raw = llm(LLM_SYSTEM_PROMPT, llm_prompt(request, courses), think=think)
+        raw = re.sub(r"^```(json)?|```$", "", raw.strip())
+        schedules = json.loads(raw).get("schedules", [])
+        schedules = [{"sections": [{"course": str(e["course"]), "section": str(e["section"])}
+                                   for e in s["sections"]]}
+                     for s in schedules[:top_k]]
+    except requests.RequestException:
+        raise   # Ollama not running: stop, don't record it as a model mistake
+    except Exception as error:
+        report["llm_error"] = f"{type(error).__name__}: {error}"
+        schedules = []
+    return {"schedules": schedules, "report": report}
 
 
 # ---------------------------------------------------------------------------
@@ -196,6 +345,8 @@ def evaluate(planners=PLANNERS, scenarios=SCENARIOS, top_k=3):
                 "best_penalty": min(scores) if scores else None,
                 "runtime_ms": round(ms, 1),
                 "nodes": out.get("report", {}).get("nodes_explored"),
+                "hit_node_limit": out.get("report", {}).get("hit_node_limit", False),
+                "llm_error": out.get("report", {}).get("llm_error"),
                 "problems": [p for p in problems if p],
                 "blocked": out.get("report", {}).get("blocked", {}),
             })
@@ -240,22 +391,80 @@ def to_markdown(rows, summary):
     return "\n".join(lines)
 
 
+def ablation_markdown(rows):
+    """One row per scenario, one column per variant: search nodes (runtime)."""
+    names = list(dict.fromkeys(r["planner"] for r in rows))
+    by = {(r["scenario"], r["planner"]): r for r in rows}
+    lines = ["Search nodes explored (runtime ms). * = stopped at the node limit "
+             f"({ABLATION_NODE_LIMIT:,}), so the result is best-found, not guaranteed best.", "",
+             "| Scenario | " + " | ".join(names) + " |",
+             "| --- |" + " --- |" * len(names)]
+    for sc in dict.fromkeys(r["scenario"] for r in rows):
+        cells = []
+        for n in names:
+            r = by[(sc, n)]
+            star = "*" if r["hit_node_limit"] else ""
+            cells.append(f"{r['nodes']:,}{star} ({r['runtime_ms']:,})")
+        lines.append(f"| {sc} | " + " | ".join(cells) + " |")
+
+    lines += ["", "| Variant | Total nodes | vs full | Total runtime (ms) | Correct outcomes "
+              "| Valid schedules | Avg best penalty | Hit node limit |",
+              "| --- | --- | --- | --- | --- | --- | --- | --- |"]
+    summary = summarize(rows)
+    full = sum(r["nodes"] for r in rows if r["planner"] == names[0]) or 1
+    for n in names:
+        mine = [r for r in rows if r["planner"] == n]
+        nodes = sum(r["nodes"] for r in mine)
+        s = summary[n]
+        lines.append(f"| {n} | {nodes:,} | {nodes / full:.1f}x "
+                     f"| {round(sum(r['runtime_ms'] for r in mine), 1):,} "
+                     f"| {s['correct_outcomes']} | {s['valid_schedules']} "
+                     f"| {'-' if s['avg_best_penalty'] is None else s['avg_best_penalty']} "
+                     f"| {sum(r['hit_node_limit'] for r in mine)} |")
+    return "\n".join(lines)
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--save", action="store_true", help="write results/eval_planners.{md,json}")
     ap.add_argument("--source", choices=["supabase", "json"], default="supabase",
                     help="course data to evaluate on (default: supabase, like the app)")
+    ap.add_argument("--llm", action="store_true",
+                    help="add the LLM-only baseline (needs Ollama running)")
+    ap.add_argument("--think", action="store_true",
+                    help="let Qwen think before answering (slower), with --llm")
+    ap.add_argument("--ablation", action="store_true",
+                    help="run the CSP ablation study instead of the planner comparison")
     args = ap.parse_args()
     os.environ["COURSE_SOURCE"] = args.source
 
-    rows = evaluate()
-    summary = summarize(rows)
+    if args.ablation:
+        name = "ablation"
+        rows = evaluate(planners=ABLATION_PLANNERS)
+        body = ablation_markdown(rows)
+        summary = summarize(rows)
+    else:
+        name = "eval_planners"
+        planners = dict(PLANNERS)
+        if args.llm:
+            label = f"LLM only ({MODEL_NAME}{', thinking' if args.think else ''})"
+            planners[label] = lambda req, crs, top_k=3: llm_only_planner(
+                req, crs, top_k, think=args.think)
+            name = "eval_planners_llm"
+        rows = evaluate(planners=planners)
+        summary = summarize(rows)
+        body = to_markdown(rows, summary)
+        errors = [(r["scenario"], r["llm_error"]) for r in rows if r.get("llm_error")]
+        if errors:
+            body += "\n\nUnreadable LLM output (counted as no schedule):\n"
+            body += "\n".join(f"- {sc}: {err}" for sc, err in errors)
+
     used = sorted(set(scheduler.data_source.values()))
-    md = f"Course data: {', '.join(used)}\n\n" + to_markdown(rows, summary)
+    md = f"Course data: {', '.join(used)}\n\n" + body
     print(md)
     if args.save:
         RESULTS_DIR.mkdir(exist_ok=True)
-        (RESULTS_DIR / "eval_planners.md").write_text(md + "\n")
-        (RESULTS_DIR / "eval_planners.json").write_text(
+        (RESULTS_DIR / f"{name}.md").write_text(md + "\n")
+        (RESULTS_DIR / f"{name}.json").write_text(
             json.dumps({"data_source": used, "summary": summary, "rows": rows}, indent=2) + "\n")
-        print(f"\nSaved to {RESULTS_DIR}/eval_planners.md and .json")
+        print(f"\nSaved to {RESULTS_DIR}/{name}.md and .json")

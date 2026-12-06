@@ -1,6 +1,8 @@
 """The evaluation's checker must catch broken schedules, because the RL
 planner's output is graded by it. These feed it deliberately bad schedules."""
 
+import json
+
 from app.scheduler import get_courses
 from app.schemas import PlanningRequest
 from scripts.eval_planners import SCENARIOS, check_schedule, csp_planner, evaluate, penalty
@@ -46,4 +48,49 @@ def test_credit_range_is_caught():
 def test_csp_gets_every_scenario_right():
     rows = evaluate()
     assert all(r["correct_outcome"] for r in rows), [r["scenario"] for r in rows
+                                                     if not r["correct_outcome"]]
+
+
+# --- LLM-only baseline (fake model, so no Ollama needed) ---------------------
+
+from scripts.eval_planners import ABLATION_PLANNERS, llm_only_planner, llm_prompt
+
+
+def fake_llm(reply):
+    return lambda system, user, think=False: reply
+
+
+def test_llm_prompt_lists_every_requested_section():
+    text = llm_prompt(REQ, COURSES)
+    for cid in REQ.required + REQ.optional:
+        for sec in COURSES[cid]["sections"]:
+            assert f"section {sec['id']} " in text
+
+
+def test_llm_schedule_is_graded_by_the_same_checker():
+    good = good_schedule()
+    reply = json.dumps({"schedules": [{"sections": [
+        {"course": e["course"], "section": e["section"]} for e in good["sections"]]}]})
+    out = llm_only_planner(REQ, COURSES, llm=fake_llm(reply))
+    assert check_schedule(out["schedules"][0], REQ, COURSES) == []
+
+
+def test_llm_clash_counts_as_invalid():
+    good = good_schedule()
+    entries = [{"course": e["course"], "section": e["section"]} for e in good["sections"]]
+    reply = json.dumps({"schedules": [{"sections": entries + entries[:1]}]})
+    out = llm_only_planner(REQ, COURSES, llm=fake_llm(reply))
+    assert any("time clash" in p for p in check_schedule(out["schedules"][0], REQ, COURSES))
+
+
+def test_unreadable_llm_output_is_no_schedule():
+    out = llm_only_planner(REQ, COURSES, llm=fake_llm("Sure! Here is your schedule"))
+    assert out["schedules"] == [] and "llm_error" in out["report"]
+
+
+def test_every_ablation_variant_stays_correct():
+    # Skip the two big first-year scenarios: without merging they take ~20s.
+    quick = [sc for sc in SCENARIOS if "12550" not in str(sc["request"]["required"])]
+    rows = evaluate(planners=ABLATION_PLANNERS, scenarios=quick)
+    assert all(r["correct_outcome"] for r in rows), [(r["planner"], r["scenario"]) for r in rows
                                                      if not r["correct_outcome"]]
