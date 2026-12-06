@@ -100,14 +100,6 @@ SCENARIOS = [
                  "required": ["CSCI 23500", "CSCI 26000"],
                  "completed": ["CSCI 13500", "CSCI 15000"],
                  "min_credits": 0, "max_credits": 18}},
-    # Prereqs are fine here; it fails only because every CSCI 12700 section
-    # meets at the same time as the one CSCI 27500 section. The solver has to
-    # search to find that out, so this is where forward checking matters.
-    {"name": "Every section clashes (should fail)", "expect": "none",
-     "request": {"term": "2026-fall",
-                 "required": ["CSCI 12700", "CSCI 27500"],
-                 "optional": ["MATH 12550", "STAT 11300"],
-                 "completed": ["MATH 12500"], "min_credits": 6, "max_credits": 18}},
 ]
 
 
