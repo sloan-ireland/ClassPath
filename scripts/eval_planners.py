@@ -43,8 +43,11 @@ import requests
 from app import scheduler
 from app.scheduler import get_courses
 from app.schemas import PlanningRequest
-from csp_solver import (DEFAULT_PREFS, Option, blocks_overlap, eligibility,
-                        normalize_course_id, score_schedule, section_blocks, solve)
+# Only data helpers and the scoring formula come from the solver. The rule
+# checks below (time clashes, prereqs) are written separately on purpose, so a
+# bug in the solver's own checks can't also hide in the grader.
+from csp_solver import (DEFAULT_PREFS, Option, eligibility, normalize_course_id,
+                        score_schedule, section_blocks, solve)
 
 ROOT = Path(__file__).resolve().parent.parent
 RESULTS_DIR = ROOT / "results"
@@ -258,7 +261,55 @@ def llm_only_planner(request, courses, top_k=3, llm=call_qwen, think=False):
 
 
 # ---------------------------------------------------------------------------
-# Independent checks: rebuild every schedule from the course data
+# Independent checks: rebuild every schedule from the course data.
+# Written without the solver's blocks_overlap / check_prereq / eligibility.
+
+def _mins(hhmm):
+    h, m = hhmm.split(":")
+    return int(h) * 60 + int(m)
+
+
+def sections_clash(a, b):
+    """True if two sections share a day and their times overlap.
+    Back-to-back (one ends 14:15, the other starts 14:15) is not a clash.
+    Meetings without a time (online, unknown) can't clash."""
+    for ma in a["meetings"]:
+        for mb in b["meetings"]:
+            if ma["start"] is None or mb["start"] is None:
+                continue
+            if not set(ma["days"]) & set(mb["days"]):
+                continue
+            if _mins(ma["start"]) < _mins(mb["end"]) and _mins(mb["start"]) < _mins(ma["end"]):
+                return True
+    return False
+
+
+def prereqs_definitely_missing(course, completed):
+    """True only when the student certainly lacks the prereqs. Unknown or
+    unparsed prereqs are not counted as missing (same policy as the app: allowed
+    with a warning)."""
+    prereq = course.get("prerequisites")
+    if prereq is None:
+        return False
+    tree = prereq if ("all" in prereq or "any" in prereq) else \
+        (course.get("llm_prerequisites") or {}).get("tree")
+    if tree is None:
+        return False
+
+    def met(node):   # True / False / None (can't tell)
+        if isinstance(node, str):
+            return normalize_course_id(node) in completed
+        if "other" in node:
+            return None
+        if "all" in node:
+            parts = [met(x) for x in node["all"]]
+            return False if False in parts else (None if None in parts else True)
+        if "any" in node:
+            parts = [met(x) for x in node["any"]]
+            return True if True in parts else (None if None in parts else False)
+        return True
+
+    return met(tree) is False
 
 def lookup_sections(sched, courses):
     """{course_id: [section dicts]} from a schedule's (course, section) pairs.
@@ -290,7 +341,7 @@ def check_schedule(sched, request, courses):
             problems.append(f"{cid} was not requested")
         if sorted(s["type"] for s in secs) != sorted(courses[cid]["required_components"]):
             problems.append(f"{cid} needs one each of {courses[cid]['required_components']}")
-        if eligibility(courses[cid], completed)[0] == "blocked":
+        if prereqs_definitely_missing(courses[cid], completed):
             problems.append(f"{cid} prereqs not met")
 
     credits = sum(courses[cid]["credits"] for cid in picked)
@@ -299,7 +350,7 @@ def check_schedule(sched, request, courses):
 
     all_secs = [(cid, s) for cid, secs in picked.items() for s in secs]
     for (ca, a), (cb, b) in itertools.combinations(all_secs, 2):
-        if blocks_overlap(section_blocks(a), section_blocks(b)):
+        if sections_clash(a, b):
             problems.append(f"time clash: {ca} sec {a['id']} vs {cb} sec {b['id']}")
     return problems
 

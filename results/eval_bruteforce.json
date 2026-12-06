@@ -1,0 +1,7220 @@
+[
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 22700",
+        "CSCI 49369",
+        "MATH 35200"
+      ],
+      "optional": [
+        "MATH 27500",
+        "MATH 14000"
+      ],
+      "completed": [
+        "CSCI 33500",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 16000",
+        "MATH 35100",
+        "STAT 11300",
+        "STAT 21300"
+      ],
+      "min_credits": 12,
+      "max_credits": 16,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.1
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49600",
+        "STAT 22000",
+        "STAT 31200",
+        "CSCI 43500"
+      ],
+      "optional": [
+        "MATH 39300"
+      ],
+      "completed": [
+        "STAT 21200",
+        "STAT 21300",
+        "STAT 21350"
+      ],
+      "min_credits": 0,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 49381",
+        "CSCI 39548",
+        "CSCI 49379",
+        "CSCI 18300",
+        "CSCI 39532"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 26500",
+        "CSCI 33500"
+      ],
+      "min_credits": 6,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Mon",
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.04
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 15400",
+        "CSCI 23500",
+        "STAT 22000"
+      ],
+      "optional": [
+        "MATH 10500"
+      ],
+      "completed": [
+        "CSCI 13500",
+        "CSCI 15000",
+        "MATH 10400",
+        "MATH 15000",
+        "STAT 21200",
+        "STAT 21300",
+        "STAT 21350"
+      ],
+      "min_credits": 3,
+      "max_credits": 7,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 20.0,
+    "csp_best": 20.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 1,
+    "hit_node_limit": false,
+    "runtime_ms": 0.13
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 37000",
+        "CSCI 49354",
+        "CSCI 46000",
+        "STAT 21300"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 26500",
+        "CSCI 33500"
+      ],
+      "min_credits": 0,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.17
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49355"
+      ],
+      "optional": [
+        "CSCI 13500",
+        "CSCI 49376"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 33500",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15500"
+      ],
+      "min_credits": 12,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Fri"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.18
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 23500"
+      ],
+      "optional": [
+        "MATH 10200",
+        "CSCI 26700",
+        "CSCI 15000",
+        "STAT 29554"
+      ],
+      "completed": [
+        "CSCI 13300",
+        "CSCI 13500",
+        "CSCI 26000",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15000",
+        "STAT 11300",
+        "STAT 21300",
+        "STAT 21350"
+      ],
+      "min_credits": 12,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.14
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 49000",
+        "CSCI 39543"
+      ],
+      "optional": [
+        "CSCI 43500",
+        "CSCI 23500",
+        "CSCI 39534"
+      ],
+      "completed": [
+        "CSCI 13500",
+        "CSCI 15000",
+        "CSCI 23500",
+        "CSCI 26000",
+        "CSCI 33500",
+        "MATH 15000",
+        "MATH 16000",
+        "STAT 21300"
+      ],
+      "min_credits": 6,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 12.75,
+    "csp_best": 12.75,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 18,
+    "hit_node_limit": false,
+    "runtime_ms": 0.26
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 23200",
+        "CSCI 49381"
+      ],
+      "optional": [
+        "CSCI 16000",
+        "MATH 37200",
+        "CSCI 41500"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 15000",
+        "CSCI 27500",
+        "CSCI 33500",
+        "CSCI 34000",
+        "MATH 27500",
+        "PHILO 27500"
+      ],
+      "min_credits": 0,
+      "max_credits": 3,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.1
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 39542",
+        "MATH 15500",
+        "MATH 10400"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 13300",
+        "CSCI 23500",
+        "MATH 15000",
+        "MATH 15100",
+        "STAT 21300"
+      ],
+      "min_credits": 0,
+      "max_credits": 4,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Tue",
+          "Thu"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 16000",
+        "MATH 31100"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 15000"
+      ],
+      "min_credits": 9,
+      "max_credits": 13,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.02
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 12700",
+        "MATH 12550"
+      ],
+      "optional": [
+        "MATH 14000"
+      ],
+      "completed": [
+        "MATH 12400",
+        "MATH 12500"
+      ],
+      "min_credits": 12,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 13.75
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 12400"
+      ],
+      "optional": [
+        "CSCI 23200",
+        "CSCI 13200",
+        "CSCI 41500",
+        "MATH 15500"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 13200",
+        "CSCI 33500",
+        "MATH 101EN",
+        "MATH 15000",
+        "MATH 15100"
+      ],
+      "min_credits": 0,
+      "max_credits": 4,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 11.0,
+    "csp_best": 11.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 2,
+    "hit_node_limit": false,
+    "runtime_ms": 0.34
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "STAT 21400",
+        "STAT 39100"
+      ],
+      "optional": [],
+      "completed": [],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Tue"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.09
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 36000",
+        "CSCI 40500"
+      ],
+      "optional": [
+        "CSCI 49381"
+      ],
+      "completed": [
+        "CSCI 24500",
+        "CSCI 26000",
+        "CSCI 33500"
+      ],
+      "min_credits": 3,
+      "max_credits": 7,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 26700",
+        "MATH 25400",
+        "CSCI 39544"
+      ],
+      "optional": [
+        "CSCI 18100"
+      ],
+      "completed": [
+        "CSCI 13300",
+        "CSCI 26000",
+        "CSCI 33500",
+        "MATH 25000"
+      ],
+      "min_credits": 6,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Fri"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.15
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49900",
+        "CSCI 37100",
+        "MATH 26000",
+        "CSCI 36500"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 26500",
+        "CSCI 33500",
+        "CSCI 34000",
+        "MATH 15500",
+        "PHILO 27500"
+      ],
+      "min_credits": 0,
+      "max_credits": 3,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.21
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 12700",
+        "CSCI 26000",
+        "MATH 12400"
+      ],
+      "optional": [
+        "STAT 11300",
+        "MATH 31100"
+      ],
+      "completed": [
+        "CSCI 13500",
+        "CSCI 16000",
+        "CSCI 24500",
+        "MATH 10100",
+        "MATH 12500",
+        "MATH 15000",
+        "MATH 26000"
+      ],
+      "min_credits": 6,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Fri"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.73
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 26000",
+        "MATH 12400"
+      ],
+      "optional": [],
+      "completed": [
+        "MATH 10100",
+        "MATH 15500"
+      ],
+      "min_credits": 3,
+      "max_credits": 7,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Thu",
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.14
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "STAT 22000"
+      ],
+      "optional": [
+        "MATH 25500"
+      ],
+      "completed": [
+        "MATH 25000",
+        "STAT 21200",
+        "STAT 21300",
+        "STAT 21350"
+      ],
+      "min_credits": 6,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 16.0,
+    "csp_best": 16.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 1,
+    "hit_node_limit": false,
+    "runtime_ms": 0.09
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 12700",
+        "CSCI 49391"
+      ],
+      "optional": [
+        "CSCI 49376"
+      ],
+      "completed": [
+        "CSCI 33500",
+        "MATH 12500"
+      ],
+      "min_credits": 3,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 12.25,
+    "csp_best": 12.25,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 24,
+    "hit_node_limit": false,
+    "runtime_ms": 0.3
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 27500"
+      ],
+      "optional": [
+        "MATH 37000"
+      ],
+      "completed": [],
+      "min_credits": 0,
+      "max_credits": 4,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Mon",
+          "Thu"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 21.0,
+    "csp_best": 21.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 2,
+    "hit_node_limit": false,
+    "runtime_ms": 0.12
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 10200",
+        "MATH 27500",
+        "MATH 10400",
+        "MATH 33100",
+        "CSCI 15000"
+      ],
+      "optional": [],
+      "completed": [
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15500",
+        "MATH 15600",
+        "MATH 26000"
+      ],
+      "min_credits": 12,
+      "max_credits": 21,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 45.75,
+    "csp_best": 45.75,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 88,
+    "hit_node_limit": false,
+    "runtime_ms": 1.51
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 12100",
+        "CSCI 39531"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 23500"
+      ],
+      "min_credits": 6,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Wed",
+          "Thu"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 31.5,
+    "csp_best": 31.5,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 2,
+    "hit_node_limit": false,
+    "runtime_ms": 0.13
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 33500",
+        "CSCI 39544",
+        "CSCI 43500"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 33500",
+        "MATH 15500"
+      ],
+      "min_credits": 9,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "STAT 22000",
+        "MATH 25400"
+      ],
+      "optional": [],
+      "completed": [
+        "MATH 25000",
+        "STAT 21200",
+        "STAT 21300"
+      ],
+      "min_credits": 12,
+      "max_credits": 16,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.07
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 12550"
+      ],
+      "optional": [
+        "MATH 27500",
+        "CSCI 36500"
+      ],
+      "completed": [
+        "CSCI 26500",
+        "MATH 15600"
+      ],
+      "min_credits": 6,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 18.5,
+    "csp_best": 18.5,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 390,
+    "hit_node_limit": false,
+    "runtime_ms": 5.22
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 12550",
+        "CSCI 49386",
+        "CSCI 37100"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 27500",
+        "MATH 27500"
+      ],
+      "min_credits": 6,
+      "max_credits": 10,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Mon"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 1.32
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 39579",
+        "CSCI 13500"
+      ],
+      "optional": [
+        "MATH 31100",
+        "STAT 21200",
+        "STAT 21300"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 23500",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15200",
+        "MATH 15600",
+        "MATH 26000"
+      ],
+      "min_credits": 3,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.46
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 49379"
+      ],
+      "optional": [
+        "CSCI 39579",
+        "CSCI 23200",
+        "CSCI 49900",
+        "CSCI 22700"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 13200",
+        "CSCI 23500",
+        "CSCI 26500",
+        "CSCI 33500",
+        "CSCI 34000",
+        "MATH 16000"
+      ],
+      "min_credits": 0,
+      "max_credits": 3,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Fri"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 5.0,
+    "csp_best": 5.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 1,
+    "hit_node_limit": false,
+    "runtime_ms": 0.18
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 26700"
+      ],
+      "optional": [
+        "MATH 25400",
+        "CSCI 49393",
+        "CSCI 39597",
+        "CSCI 33500"
+      ],
+      "completed": [
+        "CSCI 23500",
+        "CSCI 26000",
+        "MATH 15500",
+        "MATH 25000"
+      ],
+      "min_credits": 3,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Tue",
+          "Thu"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 10.0,
+    "csp_best": 10.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 4,
+    "hit_node_limit": false,
+    "runtime_ms": 0.14
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 49376"
+      ],
+      "optional": [
+        "MATH 30100",
+        "CSCI 39548"
+      ],
+      "completed": [
+        "CSCI 23500",
+        "MATH 25400"
+      ],
+      "min_credits": 0,
+      "max_credits": 4,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.04
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 14000",
+        "CSCI 49362"
+      ],
+      "optional": [
+        "MATH 38500"
+      ],
+      "completed": [
+        "CSCI 23500",
+        "CSCI 26500",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 25000",
+        "MATH 26000",
+        "STAT 11300",
+        "STAT 21300"
+      ],
+      "min_credits": 9,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Wed",
+          "Thu"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.09
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 26700",
+        "STAT 11300",
+        "STAT 29554",
+        "CSCI 36000"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 26000",
+        "MATH 10100",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15500",
+        "STAT 11300",
+        "STAT 21300"
+      ],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Mon",
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.29
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 25000",
+        "CSCI 23500",
+        "MATH 26000",
+        "CSCI 39543"
+      ],
+      "optional": [
+        "MATH 37200"
+      ],
+      "completed": [
+        "CSCI 15000",
+        "CSCI 23500",
+        "CSCI 27500",
+        "MATH 15500",
+        "MATH 16000",
+        "MATH 27500",
+        "PHILO 27500",
+        "STAT 21300"
+      ],
+      "min_credits": 3,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Wed",
+          "Fri"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.07
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 14000",
+        "CSCI 49311"
+      ],
+      "optional": [],
+      "completed": [
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550"
+      ],
+      "min_credits": 12,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Wed",
+          "Fri"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.06
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 27500",
+        "MATH 10400",
+        "MATH 12550"
+      ],
+      "optional": [],
+      "completed": [],
+      "min_credits": 9,
+      "max_credits": 13,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 36.67,
+    "csp_best": 36.67,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 1083,
+    "hit_node_limit": false,
+    "runtime_ms": 10.61
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 46000",
+        "MATH 26000",
+        "MATH 27500",
+        "MATH 31300"
+      ],
+      "optional": [
+        "CSCI 49600"
+      ],
+      "completed": [
+        "CSCI 26500",
+        "CSCI 33500",
+        "MATH 15500",
+        "MATH 15600",
+        "MATH 26000"
+      ],
+      "min_credits": 0,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Fri"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.13
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 12100"
+      ],
+      "optional": [
+        "MATH 10100",
+        "CSCI 16000",
+        "CSCI 26700",
+        "STAT 31900"
+      ],
+      "completed": [
+        "CSCI 13300",
+        "CSCI 26000",
+        "MATH 15500",
+        "STAT 21300",
+        "STAT 21350",
+        "STAT 21400",
+        "STAT 31100"
+      ],
+      "min_credits": 3,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Tue",
+          "Thu"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 11.0,
+    "csp_best": 11.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 125,
+    "hit_node_limit": false,
+    "runtime_ms": 0.83
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 33500",
+        "CSCI 39536",
+        "CSCI 39531"
+      ],
+      "optional": [
+        "MATH 15400"
+      ],
+      "completed": [
+        "CSCI 23500",
+        "MATH 15500",
+        "MATH 16000"
+      ],
+      "min_credits": 12,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.03
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 10100"
+      ],
+      "optional": [
+        "CSCI 18200",
+        "CSCI 39530"
+      ],
+      "completed": [
+        "CSCI 22700",
+        "CSCI 23500"
+      ],
+      "min_credits": 12,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.16
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 23200",
+        "STAT 31100",
+        "MATH 37000",
+        "STAT 39300",
+        "STAT 39100"
+      ],
+      "optional": [],
+      "completed": [
+        "MATH 25000"
+      ],
+      "min_credits": 9,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.04
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 18100",
+        "CSCI 37200"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 15000",
+        "MATH 27500",
+        "PHILO 27500"
+      ],
+      "min_credits": 3,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 15.0,
+    "csp_best": 15.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 1,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "STAT 21400",
+        "CSCI 27500"
+      ],
+      "optional": [],
+      "completed": [],
+      "min_credits": 6,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 20.5,
+    "csp_best": 20.5,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 2,
+    "hit_node_limit": false,
+    "runtime_ms": 0.07
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 10200",
+        "CSCI 23200",
+        "CSCI 39536"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 33500",
+        "MATH 15500",
+        "MATH 16000"
+      ],
+      "min_credits": 12,
+      "max_credits": 21,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Tue",
+          "Mon"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.09
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 15600",
+        "MATH 26000"
+      ],
+      "optional": [],
+      "completed": [
+        "MATH 15000"
+      ],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Mon"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.03
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 15600",
+        "STAT 22000"
+      ],
+      "optional": [
+        "CSCI 26500"
+      ],
+      "completed": [
+        "CSCI 16000",
+        "MATH 15000",
+        "STAT 21300"
+      ],
+      "min_credits": 6,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Mon",
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.04
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 15400",
+        "MATH 30100",
+        "STAT 29554"
+      ],
+      "optional": [
+        "MATH 16000"
+      ],
+      "completed": [
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15000",
+        "MATH 25400",
+        "STAT 11300",
+        "STAT 21300",
+        "STAT 21350"
+      ],
+      "min_credits": 9,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Mon",
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 56.0,
+    "csp_best": 56.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 8,
+    "hit_node_limit": false,
+    "runtime_ms": 0.17
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49354",
+        "CSCI 26000"
+      ],
+      "optional": [
+        "MATH 37000"
+      ],
+      "completed": [
+        "CSCI 13500",
+        "CSCI 16000",
+        "CSCI 24500",
+        "CSCI 33500",
+        "MATH 15000"
+      ],
+      "min_credits": 0,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Tue"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.06
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 30100"
+      ],
+      "optional": [
+        "CSCI 22700",
+        "CSCI 34000"
+      ],
+      "completed": [
+        "CSCI 23500",
+        "CSCI 24500",
+        "CSCI 26000",
+        "MATH 15500"
+      ],
+      "min_credits": 6,
+      "max_credits": 10,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.03
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 33100",
+        "STAT 22000"
+      ],
+      "optional": [],
+      "completed": [
+        "MATH 15600",
+        "MATH 26000",
+        "STAT 21300",
+        "STAT 21350"
+      ],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.02
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 34000",
+        "STAT 29554",
+        "MATH 12550"
+      ],
+      "optional": [
+        "CSCI 39532"
+      ],
+      "completed": [
+        "CSCI 24500",
+        "CSCI 26000",
+        "CSCI 33500",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15500",
+        "STAT 11300",
+        "STAT 21300",
+        "STAT 21350"
+      ],
+      "min_credits": 6,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 5.66
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 15000"
+      ],
+      "optional": [
+        "CSCI 49354"
+      ],
+      "completed": [
+        "CSCI 33500",
+        "MATH 12400",
+        "MATH 12550",
+        "MATH 15500"
+      ],
+      "min_credits": 3,
+      "max_credits": 7,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 9.0,
+    "csp_best": 9.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 10,
+    "hit_node_limit": false,
+    "runtime_ms": 0.17
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 12400",
+        "CSCI 13200",
+        "MATH 15000",
+        "CSCI 49369",
+        "MATH 39100"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 33500",
+        "MATH 16000",
+        "STAT 11300"
+      ],
+      "min_credits": 3,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.1
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 49381"
+      ],
+      "optional": [
+        "CSCI 39544"
+      ],
+      "completed": [
+        "CSCI 33500"
+      ],
+      "min_credits": 3,
+      "max_credits": 7,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 10.0,
+    "csp_best": 10.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 1,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 36000",
+        "STAT 31100",
+        "STAT 29554"
+      ],
+      "optional": [
+        "CSCI 16000",
+        "CSCI 39579"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 15000",
+        "CSCI 23500",
+        "CSCI 24500",
+        "CSCI 26000",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 16000",
+        "MATH 26000",
+        "STAT 11300",
+        "STAT 21300",
+        "STAT 21350"
+      ],
+      "min_credits": 6,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.06
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 25000"
+      ],
+      "optional": [
+        "MATH 12600"
+      ],
+      "completed": [
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15500"
+      ],
+      "min_credits": 0,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 15.0,
+    "csp_best": 15.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 4,
+    "hit_node_limit": false,
+    "runtime_ms": 0.08
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 38500",
+        "MATH 37000"
+      ],
+      "optional": [
+        "CSCI 49900"
+      ],
+      "completed": [
+        "CSCI 33500",
+        "CSCI 34000",
+        "MATH 26000"
+      ],
+      "min_credits": 3,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.04
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "STAT 21200",
+        "CSCI 36000"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 24500",
+        "CSCI 26000",
+        "MATH 15500"
+      ],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.04
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 33500",
+        "CSCI 49391",
+        "CSCI 12700",
+        "MATH 25400",
+        "CSCI 39579"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 23500",
+        "CSCI 33500",
+        "MATH 15500",
+        "MATH 16000",
+        "MATH 25000",
+        "MATH 26000"
+      ],
+      "min_credits": 0,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.06
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 41500",
+        "CSCI 39597",
+        "MATH 35100"
+      ],
+      "optional": [
+        "MATH 33100",
+        "MATH 38500"
+      ],
+      "completed": [
+        "CSCI 34000",
+        "MATH 15600",
+        "MATH 25000",
+        "MATH 26000"
+      ],
+      "min_credits": 0,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.04
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 10100"
+      ],
+      "optional": [
+        "MATH 33100"
+      ],
+      "completed": [
+        "MATH 15600",
+        "MATH 26000"
+      ],
+      "min_credits": 9,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.14
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 15200",
+        "CSCI 26500"
+      ],
+      "optional": [
+        "STAT 11300"
+      ],
+      "completed": [
+        "CSCI 16000",
+        "MATH 15000"
+      ],
+      "min_credits": 0,
+      "max_credits": 4,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Thu"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.15
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 15500"
+      ],
+      "optional": [
+        "MATH 10200",
+        "STAT 22000",
+        "CSCI 49700"
+      ],
+      "completed": [
+        "MATH 15000",
+        "MATH 15100",
+        "STAT 21300",
+        "STAT 21350"
+      ],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 21.33,
+    "csp_best": 21.33,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 59,
+    "hit_node_limit": false,
+    "runtime_ms": 0.43
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 49000"
+      ],
+      "optional": [
+        "CSCI 39528",
+        "CSCI 49381",
+        "CSCI 49700"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 33500",
+        "MATH 16000"
+      ],
+      "min_credits": 6,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Mon"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 16.0,
+    "csp_best": 16.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 6,
+    "hit_node_limit": false,
+    "runtime_ms": 0.11
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49600",
+        "CSCI 15000"
+      ],
+      "optional": [],
+      "completed": [
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 15000",
+        "MATH 15500"
+      ],
+      "min_credits": 3,
+      "max_credits": 7,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Fri",
+          "Mon"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 14.17,
+    "csp_best": 14.17,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 5,
+    "hit_node_limit": false,
+    "runtime_ms": 0.12
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 37000",
+        "CSCI 22700"
+      ],
+      "optional": [],
+      "completed": [],
+      "min_credits": 6,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.02
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49369",
+        "MATH 37000",
+        "MATH 25000",
+        "CSCI 39532"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 33500",
+        "MATH 15000",
+        "MATH 16000",
+        "STAT 11300",
+        "STAT 21300"
+      ],
+      "min_credits": 0,
+      "max_credits": 4,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.04
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49800",
+        "STAT 39100"
+      ],
+      "optional": [
+        "CSCI 39529"
+      ],
+      "completed": [
+        "MATH 15000"
+      ],
+      "min_credits": 0,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Mon"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 10.0,
+    "csp_best": 10.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 5,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 12400"
+      ],
+      "optional": [
+        "MATH 35200",
+        "MATH 10400",
+        "STAT 31200"
+      ],
+      "completed": [
+        "MATH 10100",
+        "MATH 35100",
+        "STAT 31100"
+      ],
+      "min_credits": 6,
+      "max_credits": 10,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 31.0,
+    "csp_best": 31.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 14,
+    "hit_node_limit": false,
+    "runtime_ms": 0.21
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 49900"
+      ],
+      "optional": [
+        "CSCI 22700",
+        "MATH 12600"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 33500",
+        "CSCI 34000",
+        "MATH 12400",
+        "MATH 12500"
+      ],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Wed",
+          "Tue"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.3
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 26000"
+      ],
+      "optional": [
+        "CSCI 27500",
+        "CSCI 13500",
+        "CSCI 49393"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 13500",
+        "CSCI 16000",
+        "CSCI 24500",
+        "MATH 12400",
+        "MATH 12550",
+        "MATH 15000",
+        "MATH 15200"
+      ],
+      "min_credits": 6,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 17.67,
+    "csp_best": 17.67,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 15,
+    "hit_node_limit": false,
+    "runtime_ms": 0.28
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 34000",
+        "MATH 25500",
+        "CSCI 16000"
+      ],
+      "optional": [
+        "CSCI 39532"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 15000",
+        "CSCI 24500",
+        "MATH 15500",
+        "STAT 11300",
+        "STAT 21300"
+      ],
+      "min_credits": 12,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.06
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49311",
+        "CSCI 49354"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 33500"
+      ],
+      "min_credits": 3,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Thu",
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 31.0,
+    "csp_best": 31.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 1,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "STAT 21200",
+        "CSCI 12700",
+        "CSCI 37200",
+        "STAT 21350"
+      ],
+      "optional": [
+        "CSCI 12100"
+      ],
+      "completed": [
+        "CSCI 15000",
+        "CSCI 27500",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 27500",
+        "PHILO 27500"
+      ],
+      "min_credits": 12,
+      "max_credits": 16,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 37.25,
+    "csp_best": 37.25,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 24,
+    "hit_node_limit": false,
+    "runtime_ms": 0.24
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 15200",
+        "MATH 15500"
+      ],
+      "optional": [],
+      "completed": [
+        "MATH 15000"
+      ],
+      "min_credits": 6,
+      "max_credits": 10,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 20.33,
+    "csp_best": 20.33,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 7,
+    "hit_node_limit": false,
+    "runtime_ms": 0.11
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 15500",
+        "CSCI 49355"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 33500",
+        "MATH 15000"
+      ],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.07
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 39200",
+        "CSCI 13500",
+        "STAT 21400",
+        "STAT 22000"
+      ],
+      "optional": [],
+      "completed": [
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 15000",
+        "MATH 15200",
+        "MATH 15500",
+        "STAT 21300",
+        "STAT 21350"
+      ],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Thu"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.34
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 49391"
+      ],
+      "optional": [
+        "MATH 25000",
+        "MATH 12600"
+      ],
+      "completed": [
+        "CSCI 33500",
+        "MATH 12400",
+        "MATH 12500"
+      ],
+      "min_credits": 6,
+      "max_credits": 10,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 39579",
+        "CSCI 39530"
+      ],
+      "optional": [
+        "STAT 21350"
+      ],
+      "completed": [
+        "CSCI 22700",
+        "CSCI 23500",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 16000",
+        "MATH 26000"
+      ],
+      "min_credits": 3,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 16.0,
+    "csp_best": 16.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 1,
+    "hit_node_limit": false,
+    "runtime_ms": 0.09
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 26500",
+        "STAT 31300"
+      ],
+      "optional": [
+        "MATH 15400",
+        "MATH 39200",
+        "MATH 39300"
+      ],
+      "completed": [
+        "CSCI 14500",
+        "CSCI 16000",
+        "MATH 15000",
+        "STAT 31100"
+      ],
+      "min_credits": 6,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.09
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 39534",
+        "CSCI 49900",
+        "STAT 31100"
+      ],
+      "optional": [
+        "MATH 31300"
+      ],
+      "completed": [
+        "CSCI 23500",
+        "CSCI 26000",
+        "CSCI 33500",
+        "CSCI 34000",
+        "MATH 15000",
+        "MATH 25000",
+        "MATH 26000"
+      ],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 25.67,
+    "csp_best": 25.67,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 8,
+    "hit_node_limit": false,
+    "runtime_ms": 0.15
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 39532"
+      ],
+      "optional": [
+        "CSCI 39530"
+      ],
+      "completed": [
+        "CSCI 22700",
+        "CSCI 33500"
+      ],
+      "min_credits": 12,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.04
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 40500"
+      ],
+      "optional": [
+        "STAT 31100"
+      ],
+      "completed": [
+        "CSCI 33500"
+      ],
+      "min_credits": 0,
+      "max_credits": 3,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 5.0,
+    "csp_best": 5.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 1,
+    "hit_node_limit": false,
+    "runtime_ms": 0.03
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 35700",
+        "MATH 16000",
+        "MATH 10500"
+      ],
+      "optional": [
+        "STAT 21200"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 22700",
+        "MATH 10400",
+        "MATH 12500",
+        "PSYCH 24800",
+        "STAT 21400"
+      ],
+      "min_credits": 3,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 38.5,
+    "csp_best": 38.5,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 9,
+    "hit_node_limit": false,
+    "runtime_ms": 0.22
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 13500",
+        "STAT 21300"
+      ],
+      "optional": [
+        "CSCI 39529",
+        "MATH 12550"
+      ],
+      "completed": [
+        "CSCI 23500",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15000",
+        "MATH 15200",
+        "MATH 15500"
+      ],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Tue"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 1.2
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "STAT 29554"
+      ],
+      "optional": [
+        "CSCI 35000",
+        "MATH 15600",
+        "CSCI 18300"
+      ],
+      "completed": [
+        "CSCI 33500",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 15000",
+        "STAT 11300",
+        "STAT 21300",
+        "STAT 21350"
+      ],
+      "min_credits": 0,
+      "max_credits": 4,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 5.0,
+    "csp_best": 5.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 5,
+    "hit_node_limit": false,
+    "runtime_ms": 0.13
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 35700"
+      ],
+      "optional": [
+        "MATH 25500",
+        "MATH 45400",
+        "MATH 10100",
+        "CSCI 49900"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 22700",
+        "CSCI 23500",
+        "CSCI 34000",
+        "MATH 25000",
+        "STAT 21300",
+        "STAT 21400"
+      ],
+      "min_credits": 6,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Thu",
+          "Tue"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 46.0,
+    "csp_best": 46.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 41,
+    "hit_node_limit": false,
+    "runtime_ms": 0.4
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49383"
+      ],
+      "optional": [
+        "MATH 12550",
+        "STAT 22000",
+        "CSCI 39528"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 33500",
+        "MATH 16000",
+        "STAT 21200",
+        "STAT 21300",
+        "STAT 21350"
+      ],
+      "min_credits": 6,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 20.0,
+    "csp_best": 20.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 567,
+    "hit_node_limit": false,
+    "runtime_ms": 3.09
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 26000"
+      ],
+      "optional": [
+        "CSCI 49386"
+      ],
+      "completed": [
+        "CSCI 33500",
+        "MATH 15500"
+      ],
+      "min_credits": 3,
+      "max_credits": 7,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 11.0,
+    "csp_best": 11.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 3,
+    "hit_node_limit": false,
+    "runtime_ms": 0.08
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 10500",
+        "MATH 16000"
+      ],
+      "optional": [
+        "MATH 30100",
+        "STAT 21200",
+        "STAT 31900"
+      ],
+      "completed": [
+        "MATH 10400",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15500",
+        "MATH 25400",
+        "STAT 21200",
+        "STAT 21350"
+      ],
+      "min_credits": 12,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Tue",
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 73.0,
+    "csp_best": 73.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 26,
+    "hit_node_limit": false,
+    "runtime_ms": 0.35
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49348"
+      ],
+      "optional": [
+        "CSCI 22700"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 23500",
+        "MATH 15000"
+      ],
+      "min_credits": 12,
+      "max_credits": 16,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Tue",
+          "Mon"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.06
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 39100"
+      ],
+      "optional": [
+        "CSCI 39548"
+      ],
+      "completed": [
+        "CSCI 23500"
+      ],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Thu"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "STAT 21200",
+        "MATH 10100"
+      ],
+      "optional": [],
+      "completed": [],
+      "min_credits": 6,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 16.33,
+    "csp_best": 16.33,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 20,
+    "hit_node_limit": false,
+    "runtime_ms": 0.23
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 26500",
+        "CSCI 40500"
+      ],
+      "optional": [
+        "CSCI 13500",
+        "CSCI 35000"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 14500",
+        "CSCI 16000",
+        "CSCI 33500",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 15000",
+        "MATH 15500",
+        "STAT 21300"
+      ],
+      "min_credits": 9,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Tue",
+          "Thu"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 44.25,
+    "csp_best": 44.25,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 21,
+    "hit_node_limit": false,
+    "runtime_ms": 0.29
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 16000",
+        "CSCI 12100"
+      ],
+      "optional": [],
+      "completed": [
+        "MATH 12550"
+      ],
+      "min_credits": 3,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Tue"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 16.5,
+    "csp_best": 16.5,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 10,
+    "hit_node_limit": false,
+    "runtime_ms": 0.14
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 37000",
+        "CSCI 33500"
+      ],
+      "optional": [
+        "CSCI 39579"
+      ],
+      "completed": [
+        "CSCI 23500",
+        "MATH 15500",
+        "MATH 16000",
+        "MATH 26000"
+      ],
+      "min_credits": 6,
+      "max_credits": 10,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.06
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 26000",
+        "CSCI 39532",
+        "CSCI 39529"
+      ],
+      "optional": [
+        "MATH 12400",
+        "CSCI 18100"
+      ],
+      "completed": [
+        "CSCI 23500",
+        "CSCI 33500",
+        "MATH 10100",
+        "MATH 15000"
+      ],
+      "min_credits": 12,
+      "max_credits": 21,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Fri",
+          "Tue"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 25500",
+        "STAT 29554",
+        "CSCI 49376"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 33500",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 25000",
+        "STAT 11300",
+        "STAT 21300",
+        "STAT 21350"
+      ],
+      "min_credits": 12,
+      "max_credits": 21,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.06
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 31100",
+        "CSCI 39579",
+        "CSCI 39534"
+      ],
+      "optional": [
+        "MATH 10500"
+      ],
+      "completed": [
+        "CSCI 23500",
+        "CSCI 26000",
+        "MATH 10400",
+        "MATH 15000",
+        "MATH 15600",
+        "MATH 16000",
+        "MATH 26000"
+      ],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 41.5,
+    "csp_best": 41.5,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 6,
+    "hit_node_limit": false,
+    "runtime_ms": 0.17
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 12550"
+      ],
+      "optional": [
+        "CSCI 39536"
+      ],
+      "completed": [
+        "MATH 15500"
+      ],
+      "min_credits": 9,
+      "max_credits": 13,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 6.29
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 49375"
+      ],
+      "optional": [
+        "MATH 10400",
+        "MATH 37200",
+        "MATH 35100",
+        "CSCI 18300"
+      ],
+      "completed": [
+        "CSCI 15000",
+        "CSCI 27500",
+        "CSCI 33500",
+        "MATH 15600",
+        "MATH 25000",
+        "MATH 26000",
+        "MATH 27500"
+      ],
+      "min_credits": 3,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 6.0,
+    "csp_best": 6.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 6,
+    "hit_node_limit": false,
+    "runtime_ms": 0.16
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 25400",
+        "CSCI 49369",
+        "CSCI 36500"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 26500",
+        "MATH 16000",
+        "MATH 25000",
+        "STAT 11300"
+      ],
+      "min_credits": 12,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.03
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 38500",
+        "MATH 26000"
+      ],
+      "optional": [],
+      "completed": [
+        "MATH 15500",
+        "MATH 15600",
+        "MATH 25000",
+        "MATH 26000"
+      ],
+      "min_credits": 3,
+      "max_credits": 7,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 26.0,
+    "csp_best": 26.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 2,
+    "hit_node_limit": false,
+    "runtime_ms": 0.06
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 40500",
+        "CSCI 39597"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 33500"
+      ],
+      "min_credits": 12,
+      "max_credits": 16,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.03
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 30100",
+        "MATH 38500",
+        "CSCI 12700",
+        "CSCI 37200"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 15000",
+        "MATH 15600",
+        "MATH 25000",
+        "MATH 26000",
+        "PHILO 27500"
+      ],
+      "min_credits": 6,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 15000",
+        "MATH 31100",
+        "CSCI 39542",
+        "CSCI 49393",
+        "CSCI 26000"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 13300",
+        "CSCI 13500",
+        "CSCI 16000",
+        "CSCI 24500",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15000",
+        "MATH 15500",
+        "MATH 15600",
+        "MATH 26000",
+        "STAT 21300"
+      ],
+      "min_credits": 3,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.12
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 49379",
+        "CSCI 49375"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 26500",
+        "CSCI 33500"
+      ],
+      "min_credits": 0,
+      "max_credits": 4,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 33500"
+      ],
+      "optional": [
+        "MATH 15200",
+        "MATH 31300",
+        "MATH 39100",
+        "MATH 15000"
+      ],
+      "completed": [
+        "CSCI 23500",
+        "MATH 26000"
+      ],
+      "min_credits": 3,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.09
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 22700"
+      ],
+      "optional": [
+        "CSCI 49376",
+        "MATH 38500",
+        "CSCI 43500"
+      ],
+      "completed": [
+        "CSCI 33500",
+        "MATH 25000",
+        "MATH 26000"
+      ],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.04
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 37100"
+      ],
+      "optional": [
+        "MATH 15400",
+        "MATH 10500",
+        "CSCI 39543",
+        "MATH 37000"
+      ],
+      "completed": [
+        "CSCI 27500",
+        "MATH 10400",
+        "MATH 15000",
+        "PHILO 27500"
+      ],
+      "min_credits": 0,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 11.0,
+    "csp_best": 11.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 4,
+    "hit_node_limit": false,
+    "runtime_ms": 0.12
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49376"
+      ],
+      "optional": [
+        "MATH 14000",
+        "MATH 15500",
+        "MATH 25500"
+      ],
+      "completed": [
+        "CSCI 33500",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15000"
+      ],
+      "min_credits": 3,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 5.0,
+    "csp_best": 5.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 31,
+    "hit_node_limit": false,
+    "runtime_ms": 0.3
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49355",
+        "MATH 45400",
+        "CSCI 39528"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 33500",
+        "MATH 35200"
+      ],
+      "min_credits": 0,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.04
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 39529",
+        "MATH 10400",
+        "MATH 27500",
+        "MATH 10500"
+      ],
+      "optional": [
+        "CSCI 39541"
+      ],
+      "completed": [
+        "CSCI 23500",
+        "CSCI 33500",
+        "MATH 10400",
+        "MATH 15000",
+        "MATH 15600"
+      ],
+      "min_credits": 0,
+      "max_credits": 3,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.09
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49381",
+        "MATH 15000",
+        "MATH 10100"
+      ],
+      "optional": [
+        "STAT 39200",
+        "MATH 12600"
+      ],
+      "completed": [
+        "CSCI 33500",
+        "MATH 12500",
+        "MATH 12550"
+      ],
+      "min_credits": 3,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.6
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 16000",
+        "STAT 39200",
+        "CSCI 39529"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 23500",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15000"
+      ],
+      "min_credits": 6,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 26.0,
+    "csp_best": 26.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 5,
+    "hit_node_limit": false,
+    "runtime_ms": 0.13
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 25400",
+        "CSCI 39533"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 23500",
+        "MATH 25000"
+      ],
+      "min_credits": 3,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 17.0,
+    "csp_best": 17.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 1,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "STAT 31200",
+        "STAT 21400",
+        "MATH 12400",
+        "MATH 12600"
+      ],
+      "optional": [],
+      "completed": [
+        "MATH 10100",
+        "MATH 101EN",
+        "MATH 12550",
+        "STAT 31100"
+      ],
+      "min_credits": 3,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.1
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49369"
+      ],
+      "optional": [
+        "MATH 15500",
+        "CSCI 49391",
+        "MATH 25000"
+      ],
+      "completed": [
+        "MATH 15000",
+        "MATH 16000",
+        "STAT 11300",
+        "STAT 21300"
+      ],
+      "min_credits": 3,
+      "max_credits": 7,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 13200",
+        "STAT 39200"
+      ],
+      "optional": [
+        "CSCI 13500",
+        "STAT 21400"
+      ],
+      "completed": [
+        "MATH 12400",
+        "MATH 12550",
+        "MATH 15000",
+        "MATH 15200",
+        "MATH 15500"
+      ],
+      "min_credits": 12,
+      "max_credits": 21,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.06
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "STAT 22000",
+        "MATH 35100"
+      ],
+      "optional": [],
+      "completed": [
+        "MATH 15600",
+        "MATH 25000",
+        "MATH 26000",
+        "STAT 21200",
+        "STAT 21300"
+      ],
+      "min_credits": 3,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 20.0,
+    "csp_best": 20.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 1,
+    "hit_node_limit": false,
+    "runtime_ms": 0.06
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 18100"
+      ],
+      "optional": [
+        "MATH 15200"
+      ],
+      "completed": [],
+      "min_credits": 3,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Fri",
+          "Tue"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 20.0,
+    "csp_best": 20.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 1,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49600",
+        "STAT 39200"
+      ],
+      "optional": [
+        "CSCI 49381"
+      ],
+      "completed": [],
+      "min_credits": 12,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Thu"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.03
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 30100",
+        "CSCI 39597"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 33500",
+        "MATH 25400"
+      ],
+      "min_credits": 3,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 18.5,
+    "csp_best": 18.5,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 1,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 39531",
+        "MATH 25400"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 23500",
+        "MATH 25000"
+      ],
+      "min_credits": 9,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.04
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 16000"
+      ],
+      "optional": [
+        "STAT 29554"
+      ],
+      "completed": [
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "STAT 21350"
+      ],
+      "min_credits": 3,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.02
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 39536"
+      ],
+      "optional": [
+        "MATH 12600"
+      ],
+      "completed": [
+        "CSCI 33500",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 16000"
+      ],
+      "min_credits": 12,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.02
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 39536"
+      ],
+      "optional": [
+        "STAT 21400",
+        "CSCI 39529"
+      ],
+      "completed": [
+        "CSCI 23500",
+        "CSCI 33500",
+        "MATH 15000",
+        "MATH 15500",
+        "MATH 16000"
+      ],
+      "min_credits": 0,
+      "max_credits": 3,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 6.0,
+    "csp_best": 6.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 1,
+    "hit_node_limit": false,
+    "runtime_ms": 0.07
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 27500",
+        "CSCI 34000"
+      ],
+      "optional": [
+        "CSCI 26700"
+      ],
+      "completed": [
+        "CSCI 13300",
+        "CSCI 24500",
+        "CSCI 26000",
+        "MATH 15600",
+        "STAT 11300",
+        "STAT 21300"
+      ],
+      "min_credits": 9,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Thu",
+          "Fri"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.03
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49311",
+        "CSCI 39530"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 23500"
+      ],
+      "min_credits": 3,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Thu"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 27.0,
+    "csp_best": 27.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 1,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 33100",
+        "CSCI 40500"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 33500",
+        "MATH 15600",
+        "MATH 26000"
+      ],
+      "min_credits": 9,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.04
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49348",
+        "MATH 31300",
+        "CSCI 16000"
+      ],
+      "optional": [
+        "MATH 12550"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 15000",
+        "CSCI 23500",
+        "MATH 15000",
+        "MATH 15600",
+        "MATH 26000"
+      ],
+      "min_credits": 12,
+      "max_credits": 16,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 29.92,
+    "csp_best": 29.92,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 86,
+    "hit_node_limit": false,
+    "runtime_ms": 2.01
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "STAT 21200"
+      ],
+      "optional": [
+        "CSCI 49900"
+      ],
+      "completed": [
+        "CSCI 34000"
+      ],
+      "min_credits": 6,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Mon",
+          "Tue"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.03
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 39534",
+        "CSCI 22700"
+      ],
+      "optional": [
+        "MATH 26000",
+        "MATH 38500"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 26000",
+        "MATH 15000",
+        "MATH 15500",
+        "MATH 15600",
+        "MATH 25000",
+        "MATH 26000"
+      ],
+      "min_credits": 3,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Thu",
+          "Tue"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 10500"
+      ],
+      "optional": [
+        "MATH 12400",
+        "CSCI 49386"
+      ],
+      "completed": [
+        "MATH 101EN",
+        "MATH 10400"
+      ],
+      "min_credits": 6,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Fri",
+          "Tue"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 20.5,
+    "csp_best": 20.5,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 4,
+    "hit_node_limit": false,
+    "runtime_ms": 0.1
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 39100",
+        "STAT 21350"
+      ],
+      "optional": [
+        "CSCI 36500"
+      ],
+      "completed": [
+        "CSCI 26500",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550"
+      ],
+      "min_credits": 0,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 16.0,
+    "csp_best": 16.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 6,
+    "hit_node_limit": false,
+    "runtime_ms": 0.09
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 12600",
+        "CSCI 49376"
+      ],
+      "optional": [
+        "CSCI 13200",
+        "CSCI 16000"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 15000",
+        "CSCI 33500",
+        "MATH 12500",
+        "MATH 12550"
+      ],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.08
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 36500",
+        "CSCI 23500"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 15000",
+        "MATH 15000"
+      ],
+      "min_credits": 6,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.02
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 23500"
+      ],
+      "optional": [
+        "MATH 27500"
+      ],
+      "completed": [
+        "CSCI 15000",
+        "MATH 15000",
+        "MATH 15600"
+      ],
+      "min_credits": 12,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.02
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 23500",
+        "STAT 21400"
+      ],
+      "optional": [
+        "MATH 12400",
+        "CSCI 33500"
+      ],
+      "completed": [
+        "CSCI 13500",
+        "CSCI 15000",
+        "MATH 101EN",
+        "MATH 15000",
+        "MATH 15500"
+      ],
+      "min_credits": 6,
+      "max_credits": 10,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 21.0,
+    "csp_best": 21.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 3,
+    "hit_node_limit": false,
+    "runtime_ms": 0.11
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 39531",
+        "CSCI 39533",
+        "STAT 21400",
+        "CSCI 13200",
+        "CSCI 49393"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 23500"
+      ],
+      "min_credits": 6,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.08
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 12100",
+        "CSCI 39530",
+        "CSCI 43500"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 22700",
+        "CSCI 23500",
+        "CSCI 33500"
+      ],
+      "min_credits": 9,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 14.5,
+    "csp_best": 14.5,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 4,
+    "hit_node_limit": false,
+    "runtime_ms": 0.11
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 49376"
+      ],
+      "optional": [
+        "MATH 15400",
+        "CSCI 39543",
+        "CSCI 41500",
+        "CSCI 39532"
+      ],
+      "completed": [
+        "CSCI 23500",
+        "CSCI 33500",
+        "CSCI 34000",
+        "MATH 15000",
+        "STAT 21300"
+      ],
+      "min_credits": 12,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.07
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 39597",
+        "MATH 35100",
+        "CSCI 39532"
+      ],
+      "optional": [
+        "CSCI 39530",
+        "CSCI 18300"
+      ],
+      "completed": [
+        "CSCI 22700",
+        "CSCI 23500",
+        "CSCI 33500",
+        "MATH 15600",
+        "MATH 25000",
+        "MATH 26000"
+      ],
+      "min_credits": 3,
+      "max_credits": 7,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.1
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 25400"
+      ],
+      "optional": [
+        "CSCI 43500",
+        "MATH 12600"
+      ],
+      "completed": [
+        "CSCI 33500",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 25000"
+      ],
+      "min_credits": 0,
+      "max_credits": 4,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Fri"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 11.0,
+    "csp_best": 11.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 2,
+    "hit_node_limit": false,
+    "runtime_ms": 0.1
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 39541"
+      ],
+      "optional": [
+        "MATH 25500",
+        "CSCI 23500"
+      ],
+      "completed": [
+        "CSCI 13500",
+        "CSCI 15000",
+        "CSCI 26000",
+        "MATH 15000",
+        "MATH 25000"
+      ],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.04
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 10100"
+      ],
+      "optional": [
+        "CSCI 43500"
+      ],
+      "completed": [],
+      "min_credits": 9,
+      "max_credits": 13,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.18
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 15600",
+        "MATH 25000",
+        "CSCI 23500"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 13500",
+        "CSCI 15000",
+        "MATH 15000",
+        "MATH 15500"
+      ],
+      "min_credits": 6,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 26.17,
+    "csp_best": 26.17,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 11,
+    "hit_node_limit": false,
+    "runtime_ms": 0.21
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49348",
+        "CSCI 39529"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 23500",
+        "MATH 15000"
+      ],
+      "min_credits": 12,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.07
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 26500",
+        "MATH 10400",
+        "CSCI 39579"
+      ],
+      "optional": [
+        "CSCI 41500"
+      ],
+      "completed": [
+        "CSCI 14500",
+        "CSCI 16000",
+        "CSCI 23500",
+        "CSCI 33500",
+        "CSCI 34000",
+        "MATH 15000",
+        "MATH 16000",
+        "MATH 26000"
+      ],
+      "min_credits": 12,
+      "max_credits": 16,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.07
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 39597",
+        "CSCI 39541",
+        "CSCI 26700",
+        "CSCI 37200"
+      ],
+      "optional": [
+        "CSCI 34000"
+      ],
+      "completed": [
+        "CSCI 15000",
+        "CSCI 23500",
+        "CSCI 24500",
+        "CSCI 26000",
+        "CSCI 33500",
+        "MATH 15500",
+        "MATH 27500",
+        "PHILO 27500",
+        "STAT 11300",
+        "STAT 21300"
+      ],
+      "min_credits": 9,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.43
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49354",
+        "STAT 31100",
+        "CSCI 37100"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 27500",
+        "MATH 27500"
+      ],
+      "min_credits": 3,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Tue"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.03
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 26500"
+      ],
+      "optional": [
+        "CSCI 41500"
+      ],
+      "completed": [
+        "CSCI 16000",
+        "CSCI 33500",
+        "MATH 15000"
+      ],
+      "min_credits": 0,
+      "max_credits": 4,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 10.0,
+    "csp_best": 10.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 1,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "STAT 31200",
+        "MATH 15000",
+        "MATH 12550"
+      ],
+      "optional": [
+        "CSCI 13500"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15000",
+        "MATH 15200",
+        "STAT 31100"
+      ],
+      "min_credits": 0,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 4.61
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49391",
+        "CSCI 34000",
+        "MATH 15600"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 23500",
+        "CSCI 26000",
+        "CSCI 33500",
+        "MATH 15000",
+        "MATH 15500",
+        "STAT 11300",
+        "STAT 21300"
+      ],
+      "min_credits": 9,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.14
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "STAT 22000"
+      ],
+      "optional": [
+        "MATH 49000",
+        "MATH 37000",
+        "CSCI 39579",
+        "CSCI 39534"
+      ],
+      "completed": [
+        "CSCI 23500",
+        "CSCI 26000",
+        "MATH 15000",
+        "MATH 26000",
+        "STAT 21200",
+        "STAT 21350"
+      ],
+      "min_credits": 3,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Mon",
+          "Fri"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 5.0,
+    "csp_best": 5.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 5,
+    "hit_node_limit": false,
+    "runtime_ms": 0.24
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 12600",
+        "CSCI 33500",
+        "CSCI 27500"
+      ],
+      "optional": [
+        "CSCI 39548"
+      ],
+      "completed": [
+        "CSCI 23500",
+        "MATH 12550",
+        "MATH 15500"
+      ],
+      "min_credits": 9,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 30.0,
+    "csp_best": 30.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 3,
+    "hit_node_limit": false,
+    "runtime_ms": 0.2
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 34000",
+        "CSCI 13200",
+        "MATH 38500"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 23500",
+        "CSCI 24500",
+        "CSCI 26000",
+        "MATH 15500",
+        "MATH 15600",
+        "MATH 25000",
+        "MATH 26000",
+        "STAT 11300",
+        "STAT 21300"
+      ],
+      "min_credits": 0,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Mon"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.11
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49355",
+        "MATH 10500",
+        "STAT 39300"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 33500",
+        "MATH 10400"
+      ],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Mon"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 45.0,
+    "csp_best": 45.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 4,
+    "hit_node_limit": false,
+    "runtime_ms": 0.12
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 31300"
+      ],
+      "optional": [
+        "CSCI 49391"
+      ],
+      "completed": [
+        "CSCI 33500",
+        "MATH 15600",
+        "MATH 26000"
+      ],
+      "min_credits": 3,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 11.0,
+    "csp_best": 11.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 2,
+    "hit_node_limit": false,
+    "runtime_ms": 0.09
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 39543",
+        "MATH 15600",
+        "STAT 11300",
+        "CSCI 15000"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 23500",
+        "MATH 10100",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15000",
+        "MATH 15500",
+        "MATH 16000",
+        "STAT 21300"
+      ],
+      "min_credits": 6,
+      "max_credits": 10,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Fri"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.85
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 49393",
+        "MATH 30100",
+        "CSCI 49376",
+        "MATH 25000"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 33500",
+        "MATH 15500",
+        "MATH 25400"
+      ],
+      "min_credits": 3,
+      "max_credits": 7,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.07
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 10500",
+        "MATH 25500"
+      ],
+      "optional": [],
+      "completed": [
+        "MATH 10400",
+        "MATH 25000"
+      ],
+      "min_credits": 0,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 30.0,
+    "csp_best": 30.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 2,
+    "hit_node_limit": false,
+    "runtime_ms": 0.11
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 10500",
+        "STAT 29554",
+        "CSCI 49381"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 33500",
+        "MATH 10400",
+        "MATH 12500",
+        "MATH 12550",
+        "STAT 21300"
+      ],
+      "min_credits": 9,
+      "max_credits": 13,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 26.0,
+    "csp_best": 26.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 1,
+    "hit_node_limit": false,
+    "runtime_ms": 0.12
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 43500",
+        "CSCI 27500",
+        "MATH 15400",
+        "CSCI 13500"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 33500",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 15000",
+        "MATH 15500"
+      ],
+      "min_credits": 12,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Mon"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.09
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "STAT 31300",
+        "STAT 31200",
+        "CSCI 49348",
+        "CSCI 49383"
+      ],
+      "optional": [
+        "MATH 27500"
+      ],
+      "completed": [
+        "CSCI 23500",
+        "CSCI 33500",
+        "MATH 15000",
+        "MATH 15600",
+        "STAT 31100"
+      ],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.18
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 39300",
+        "MATH 10500"
+      ],
+      "optional": [
+        "CSCI 49391",
+        "MATH 15200",
+        "STAT 21200"
+      ],
+      "completed": [
+        "CSCI 33500",
+        "MATH 10400"
+      ],
+      "min_credits": 9,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 35.0,
+    "csp_best": 35.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 24,
+    "hit_node_limit": false,
+    "runtime_ms": 0.24
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 39575"
+      ],
+      "optional": [
+        "MATH 31100",
+        "CSCI 26000"
+      ],
+      "completed": [
+        "CSCI 13500",
+        "CSCI 23500",
+        "CSCI 24500",
+        "MATH 15000",
+        "MATH 15600"
+      ],
+      "min_credits": 9,
+      "max_credits": 13,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Wed",
+          "Mon"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.09
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 25000",
+        "CSCI 43500"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 33500",
+        "MATH 15500"
+      ],
+      "min_credits": 6,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 15.67,
+    "csp_best": 15.67,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 5,
+    "hit_node_limit": false,
+    "runtime_ms": 0.14
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 25000",
+        "STAT 31200",
+        "CSCI 49394"
+      ],
+      "optional": [],
+      "completed": [
+        "STAT 31100"
+      ],
+      "min_credits": 0,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.04
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 15000"
+      ],
+      "optional": [
+        "STAT 31900"
+      ],
+      "completed": [
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15000",
+        "MATH 15500",
+        "STAT 21200",
+        "STAT 21300",
+        "STAT 21350",
+        "STAT 21400",
+        "STAT 31100"
+      ],
+      "min_credits": 0,
+      "max_credits": 4,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 8.25,
+    "csp_best": 8.25,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 6,
+    "hit_node_limit": false,
+    "runtime_ms": 0.26
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 36500",
+        "MATH 25500"
+      ],
+      "optional": [],
+      "completed": [
+        "MATH 25000"
+      ],
+      "min_credits": 3,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Thu",
+          "Tue"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.03
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 26000",
+        "MATH 10400",
+        "MATH 10200"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 16000",
+        "CSCI 24500",
+        "MATH 15000"
+      ],
+      "min_credits": 6,
+      "max_credits": 10,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.09
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49383"
+      ],
+      "optional": [
+        "MATH 10200",
+        "MATH 31300",
+        "MATH 10500"
+      ],
+      "completed": [
+        "CSCI 33500",
+        "MATH 10400",
+        "MATH 15600",
+        "MATH 26000"
+      ],
+      "min_credits": 3,
+      "max_credits": 7,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Thu",
+          "Tue"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 35.0,
+    "csp_best": 35.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 13,
+    "hit_node_limit": false,
+    "runtime_ms": 0.35
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 39530",
+        "CSCI 49393"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 22700",
+        "CSCI 23500"
+      ],
+      "min_credits": 9,
+      "max_credits": 13,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.08
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 49900",
+        "MATH 12550"
+      ],
+      "optional": [
+        "CSCI 26500"
+      ],
+      "completed": [
+        "CSCI 14500",
+        "CSCI 16000",
+        "MATH 15000"
+      ],
+      "min_credits": 9,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 5.98
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 16000",
+        "CSCI 40500",
+        "CSCI 23200",
+        "CSCI 49381"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 15000",
+        "CSCI 33500"
+      ],
+      "min_credits": 3,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Tue"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.1
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 43500",
+        "CSCI 16000",
+        "CSCI 39597",
+        "CSCI 12100",
+        "CSCI 13500"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 15000",
+        "CSCI 33500",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15200"
+      ],
+      "min_credits": 9,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.24
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 10100",
+        "CSCI 39531",
+        "MATH 25400",
+        "CSCI 39543",
+        "MATH 10500"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 23500",
+        "MATH 10400",
+        "MATH 16000",
+        "STAT 21300"
+      ],
+      "min_credits": 3,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Tue",
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.11
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 39531",
+        "CSCI 26000"
+      ],
+      "optional": [
+        "CSCI 36000",
+        "CSCI 39579"
+      ],
+      "completed": [
+        "CSCI 13500",
+        "CSCI 16000",
+        "CSCI 23500",
+        "CSCI 24500",
+        "CSCI 26000",
+        "MATH 15000",
+        "MATH 15500",
+        "MATH 16000",
+        "MATH 26000"
+      ],
+      "min_credits": 12,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Thu"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.09
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 13500"
+      ],
+      "optional": [
+        "MATH 15200"
+      ],
+      "completed": [
+        "MATH 12400",
+        "MATH 12550",
+        "MATH 15000",
+        "MATH 15200",
+        "MATH 15500"
+      ],
+      "min_credits": 12,
+      "max_credits": 21,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.03
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "STAT 21300",
+        "CSCI 15000"
+      ],
+      "optional": [
+        "STAT 21400"
+      ],
+      "completed": [
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15500"
+      ],
+      "min_credits": 9,
+      "max_credits": 13,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Thu",
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 48.0,
+    "csp_best": 48.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 62,
+    "hit_node_limit": false,
+    "runtime_ms": 0.64
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 10100",
+        "MATH 30100"
+      ],
+      "optional": [],
+      "completed": [
+        "MATH 25400"
+      ],
+      "min_credits": 12,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Fri"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.14
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 22700",
+        "CSCI 15000"
+      ],
+      "optional": [
+        "MATH 27500"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15000",
+        "MATH 15500",
+        "MATH 15600"
+      ],
+      "min_credits": 3,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 11.75,
+    "csp_best": 11.75,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 16,
+    "hit_node_limit": false,
+    "runtime_ms": 0.25
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 49375",
+        "STAT 21350"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 33500",
+        "MATH 12400",
+        "MATH 12550"
+      ],
+      "min_credits": 3,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Thu",
+          "Fri"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "MATH 15400"
+      ],
+      "optional": [
+        "CSCI 43500",
+        "STAT 31100"
+      ],
+      "completed": [
+        "MATH 15000",
+        "MATH 25000"
+      ],
+      "min_credits": 6,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.05
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 33500"
+      ],
+      "optional": [
+        "CSCI 49391",
+        "CSCI 39542",
+        "MATH 26000",
+        "CSCI 36000"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 13300",
+        "CSCI 23500",
+        "CSCI 24500",
+        "CSCI 26000",
+        "CSCI 33500",
+        "MATH 15500",
+        "STAT 21300"
+      ],
+      "min_credits": 6,
+      "max_credits": 12,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Tue"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 21.0,
+    "csp_best": 21.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 8,
+    "hit_node_limit": false,
+    "runtime_ms": 0.17
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 39543",
+        "MATH 45400"
+      ],
+      "optional": [
+        "CSCI 39534"
+      ],
+      "completed": [
+        "CSCI 23500",
+        "CSCI 26000",
+        "MATH 15000",
+        "MATH 16000",
+        "MATH 35200",
+        "STAT 21300"
+      ],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Tue"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 49.5,
+    "csp_best": 49.5,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 1,
+    "hit_node_limit": false,
+    "runtime_ms": 0.08
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 12550"
+      ],
+      "optional": [
+        "STAT 29554"
+      ],
+      "completed": [
+        "STAT 11300",
+        "STAT 21300",
+        "STAT 21350"
+      ],
+      "min_credits": 9,
+      "max_credits": 13,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 7.49
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "STAT 31300"
+      ],
+      "optional": [
+        "MATH 14000",
+        "CSCI 49369"
+      ],
+      "completed": [
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 16000",
+        "STAT 11300"
+      ],
+      "min_credits": 0,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.04
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 23500",
+        "CSCI 39529"
+      ],
+      "optional": [
+        "MATH 10100",
+        "CSCI 39548",
+        "MATH 31100"
+      ],
+      "completed": [
+        "CSCI 15000",
+        "CSCI 23500",
+        "MATH 15000",
+        "MATH 15600",
+        "MATH 26000"
+      ],
+      "min_credits": 3,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.14
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49386",
+        "CSCI 13500",
+        "STAT 29556"
+      ],
+      "optional": [
+        "CSCI 39575"
+      ],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 23500",
+        "CSCI 33500",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15000",
+        "MATH 15200",
+        "MATH 15500"
+      ],
+      "min_credits": 9,
+      "max_credits": 18,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": [
+          "Tue",
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 58.5,
+    "csp_best": 58.5,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 22,
+    "hit_node_limit": false,
+    "runtime_ms": 0.29
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 25400"
+      ],
+      "optional": [
+        "CSCI 34000"
+      ],
+      "completed": [
+        "CSCI 26000",
+        "MATH 25000",
+        "STAT 11300",
+        "STAT 21300"
+      ],
+      "min_credits": 3,
+      "max_credits": 6,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": true,
+    "csp_exists": true,
+    "agree_exists": true,
+    "true_best": 11.0,
+    "csp_best": 11.0,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 1,
+    "hit_node_limit": false,
+    "runtime_ms": 0.08
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 10500",
+        "MATH 33100",
+        "STAT 31900",
+        "MATH 10200"
+      ],
+      "optional": [],
+      "completed": [
+        "MATH 10400",
+        "MATH 15500",
+        "MATH 15600",
+        "MATH 26000",
+        "STAT 21200",
+        "STAT 21300",
+        "STAT 21350",
+        "STAT 21400",
+        "STAT 31100"
+      ],
+      "min_credits": 12,
+      "max_credits": 16,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.2
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49386",
+        "MATH 16000",
+        "CSCI 49900",
+        "MATH 38500"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 33500",
+        "CSCI 34000",
+        "MATH 12500",
+        "MATH 12550",
+        "MATH 15600"
+      ],
+      "min_credits": 6,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Wed",
+          "Thu"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.14
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "MATH 25400",
+        "CSCI 39532",
+        "CSCI 39529"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 33500",
+        "MATH 15000"
+      ],
+      "min_credits": 12,
+      "max_credits": 16,
+      "prefs": {
+        "earliest_start": "10:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.03
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 39548",
+        "MATH 15200",
+        "CSCI 39531",
+        "CSCI 26700",
+        "CSCI 18100"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 13300",
+        "CSCI 23500",
+        "CSCI 26000"
+      ],
+      "min_credits": 0,
+      "max_credits": 4,
+      "prefs": {
+        "earliest_start": "09:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Wed"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.11
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 39528",
+        "CSCI 49800",
+        "STAT 11300",
+        "MATH 37000",
+        "CSCI 43500"
+      ],
+      "optional": [],
+      "completed": [
+        "CSCI 12700",
+        "CSCI 33500",
+        "MATH 10100",
+        "MATH 15000",
+        "MATH 16000"
+      ],
+      "min_credits": 0,
+      "max_credits": 4,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.17
+  },
+  {
+    "request": {
+      "term": "2027-spring",
+      "required": [
+        "CSCI 49700"
+      ],
+      "optional": [
+        "CSCI 39543",
+        "MATH 16000",
+        "CSCI 49900"
+      ],
+      "completed": [
+        "CSCI 34000",
+        "MATH 12400",
+        "MATH 16000",
+        "STAT 21300"
+      ],
+      "min_credits": 6,
+      "max_credits": 9,
+      "prefs": {
+        "earliest_start": "11:00",
+        "latest_end": null,
+        "avoid_days": [
+          "Wed",
+          "Tue"
+        ]
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.08
+  },
+  {
+    "request": {
+      "term": "2026-fall",
+      "required": [
+        "CSCI 49381",
+        "CSCI 39529",
+        "CSCI 23500"
+      ],
+      "optional": [
+        "STAT 11300"
+      ],
+      "completed": [
+        "CSCI 13500",
+        "CSCI 23500",
+        "MATH 15000"
+      ],
+      "min_credits": 6,
+      "max_credits": 15,
+      "prefs": {
+        "earliest_start": null,
+        "latest_end": null,
+        "avoid_days": []
+      }
+    },
+    "truth_exists": false,
+    "csp_exists": false,
+    "agree_exists": true,
+    "true_best": null,
+    "csp_best": null,
+    "best_is_optimal": true,
+    "invalid_returned": [],
+    "valid_total": 0,
+    "hit_node_limit": false,
+    "runtime_ms": 0.15
+  }
+]
