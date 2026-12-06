@@ -228,8 +228,10 @@ def llm_prompt(request, courses):
 
 
 def call_qwen(system, user, think=False):
-    # Long section lists don't fit Ollama's default context, so size it to the prompt.
-    num_ctx = min(32768, 4096 + (len(system) + len(user)) // 2)
+    # Room for the prompt (~3 characters per token) plus the answer. Most
+    # prompts fit in 4096; asking for more than needed can run a Mac out of memory.
+    needed = (len(system) + len(user)) // 3 + 1500
+    num_ctx = 4096 if needed <= 4096 else 8192
     response = requests.post(OLLAMA_URL, json={
         "model": MODEL_NAME,
         "messages": [{"role": "system", "content": system},
@@ -237,7 +239,9 @@ def call_qwen(system, user, think=False):
         "stream": False, "think": think, "format": "json",
         "options": {"temperature": 0, "num_ctx": num_ctx},
     }, timeout=600)
-    response.raise_for_status()
+    if not response.ok:
+        raise SystemExit(f"Ollama error {response.status_code} (num_ctx={num_ctx}): "
+                         f"{response.text}")
     return response.json()["message"]["content"]
 
 
