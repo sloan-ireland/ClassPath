@@ -111,3 +111,17 @@ def test_looping_model_counts_as_failure():
         raise ModelLooped("prediction aborted, token repeat limit reached")
     out = llm_only_planner(REQ, COURSES, llm=looping)
     assert out["schedules"] == [] and "ModelLooped" in out["report"]["llm_error"]
+
+
+def test_llm_answer_followed_by_more_text_is_read():
+    from scripts.eval_planners import extract_json
+    assert extract_json('{"schedules": []}\nI hope this helps! {"note": 1}') == {"schedules": []}
+    assert extract_json("{'schedules': []}") == {"schedules": []}
+
+
+def test_unreadable_answer_on_should_fail_case_is_not_correct():
+    from scripts.eval_planners import SCENARIOS as S
+    fail_case = [sc for sc in S if sc["expect"] == "none"][:1]
+    planner = {"LLM": lambda req, crs, top_k=3: llm_only_planner(req, crs, top_k,
+                                                                llm=fake_llm("no idea"))}
+    assert not evaluate(planners=planner, scenarios=fail_case)[0]["correct_outcome"]

@@ -35,6 +35,7 @@ import itertools
 import json
 import os
 import re
+import sys
 import time
 from pathlib import Path
 
@@ -231,7 +232,8 @@ def call_qwen(system, user, think=False):
         # No "format": "json": with qwen3 it can make the model loop. We pull
         # the JSON out of the answer ourselves instead.
         "stream": False, "think": think,
-        "options": {"temperature": 0, "num_ctx": num_ctx},
+        # A full answer (3 schedules) is a few hundred tokens; stop rambling at 1500.
+        "options": {"temperature": 0, "num_ctx": num_ctx, "num_predict": 1500},
     }, timeout=600)
     if not response.ok:
         if "repeat limit" in response.text:
@@ -248,21 +250,33 @@ class ModelLooped(Exception):
 
 
 def extract_json(raw):
-    """The JSON object in a model answer, ignoring <think> blocks, ``` fences
-    and any words around it."""
+    """The first JSON object with a "schedules" key in a model answer.
+    Skips <think> blocks, ``` fences, words before it and anything written
+    after it. Also accepts single quotes ({'schedules': ...}), since we're
+    grading the schedule, not the formatting."""
     raw = re.sub(r"<think>.*?</think>", "", raw, flags=re.DOTALL)
-    start, end = raw.find("{"), raw.rfind("}")
-    if start == -1 or end < start:
-        raise ValueError("no JSON object in the answer")
-    return json.loads(raw[start:end + 1])
+    decoder = json.JSONDecoder()
+    for text in (raw, raw.replace("'", '"')):
+        for i, ch in enumerate(text):
+            if ch != "{":
+                continue
+            try:
+                obj, _ = decoder.raw_decode(text, i)
+            except json.JSONDecodeError:
+                continue
+            if isinstance(obj, dict) and "schedules" in obj:
+                return obj
+    raise ValueError("no readable {\"schedules\": ...} object in the answer")
 
 
 def llm_only_planner(request, courses, top_k=3, llm=call_qwen, think=False):
     """One call, no retries, no repairs: this is the 'LLM alone' baseline.
     Output we can't read counts as no schedule, with the error in the report."""
     report = {}
+    raw = ""
     try:
         raw = llm(LLM_SYSTEM_PROMPT, llm_prompt(request, courses), think=think)
+        report["llm_raw"] = raw[:5000]   # saved in the .json results to look at
         schedules = extract_json(raw).get("schedules", [])
         schedules = [{"sections": [{"course": str(e["course"]), "section": str(e["section"])}
                                    for e in s["sections"]]}
@@ -397,6 +411,8 @@ def evaluate(planners=PLANNERS, scenarios=SCENARIOS, top_k=3):
             start = time.perf_counter()
             out = plan(request, courses, top_k=top_k)
             ms = (time.perf_counter() - start) * 1000
+            if ms > 5000:   # only slow planners (the LLM) get a progress line
+                print(f"  {sc['name']} / {name}: {ms / 1000:.0f}s", file=sys.stderr, flush=True)
 
             scheds = out.get("schedules", [])
             problems = [check_schedule(s, request, courses) for s in scheds]
@@ -406,13 +422,17 @@ def evaluate(planners=PLANNERS, scenarios=SCENARIOS, top_k=3):
             rows.append({
                 "scenario": sc["name"], "planner": name,
                 "expected": sc["expect"], "got": found,
-                "correct_outcome": found == sc["expect"] and n_valid == len(scheds),
+                # An unreadable LLM answer is never correct, even on a
+                # "should fail" case: the model didn't actually say "none".
+                "correct_outcome": (found == sc["expect"] and n_valid == len(scheds)
+                                    and not out.get("report", {}).get("llm_error")),
                 "schedules": len(scheds), "valid": n_valid,
                 "best_penalty": min(scores) if scores else None,
                 "runtime_ms": round(ms, 1),
                 "nodes": out.get("report", {}).get("nodes_explored"),
                 "hit_node_limit": out.get("report", {}).get("hit_node_limit", False),
                 "llm_error": out.get("report", {}).get("llm_error"),
+                "llm_raw": out.get("report", {}).get("llm_raw"),
                 "problems": [p for p in problems if p],
                 "blocked": out.get("report", {}).get("blocked", {}),
             })
