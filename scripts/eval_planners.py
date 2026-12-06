@@ -220,11 +220,13 @@ def llm_prompt(request, courses):
     return "\n".join(lines)
 
 
+LLM_MAX_TOKENS = 4096   # qwen3 reasons out loud before answering, so it needs room
+
+
 def call_qwen(system, user, think=False):
-    # Room for the prompt (~3 characters per token) plus the answer. Most
-    # prompts fit in 4096; asking for more than needed can run a Mac out of memory.
-    needed = (len(system) + len(user)) // 3 + 1500
-    num_ctx = 4096 if needed <= 4096 else 8192
+    # Room for the prompt (~3 characters per token) plus the answer.
+    needed = (len(system) + len(user)) // 3 + LLM_MAX_TOKENS
+    num_ctx = 4096 if needed <= 4096 else (8192 if needed <= 8192 else 12288)
     response = requests.post(OLLAMA_URL, json={
         "model": MODEL_NAME,
         "messages": [{"role": "system", "content": system},
@@ -232,8 +234,8 @@ def call_qwen(system, user, think=False):
         # No "format": "json": with qwen3 it can make the model loop. We pull
         # the JSON out of the answer ourselves instead.
         "stream": False, "think": think,
-        # A full answer (3 schedules) is a few hundred tokens; stop rambling at 1500.
-        "options": {"temperature": 0, "num_ctx": num_ctx, "num_predict": 1500},
+        # The model reasons first, then writes the JSON; stop it if it never gets there.
+        "options": {"temperature": 0, "num_ctx": num_ctx, "num_predict": LLM_MAX_TOKENS},
     }, timeout=600)
     if not response.ok:
         if "repeat limit" in response.text:
@@ -276,7 +278,7 @@ def llm_only_planner(request, courses, top_k=3, llm=call_qwen, think=False):
     raw = ""
     try:
         raw = llm(LLM_SYSTEM_PROMPT, llm_prompt(request, courses), think=think)
-        report["llm_raw"] = raw[:5000]   # saved in the .json results to look at
+        report["llm_raw"] = raw[-6000:]   # the end, where the JSON should be
         schedules = extract_json(raw).get("schedules", [])
         schedules = [{"sections": [{"course": str(e["course"]), "section": str(e["section"])}
                                    for e in s["sections"]]}
@@ -519,10 +521,13 @@ if __name__ == "__main__":
                     help="add the LLM-only baseline (needs Ollama running)")
     ap.add_argument("--think", action="store_true",
                     help="let Qwen think before answering (slower), with --llm")
+    ap.add_argument("--max-tokens", type=int, default=LLM_MAX_TOKENS,
+                    help="how much the LLM may write before it's stopped, with --llm")
     ap.add_argument("--ablation", action="store_true",
                     help="run the CSP ablation study instead of the planner comparison")
     args = ap.parse_args()
     os.environ["COURSE_SOURCE"] = args.source
+    LLM_MAX_TOKENS = args.max_tokens
 
     if args.ablation:
         name = "ablation"
