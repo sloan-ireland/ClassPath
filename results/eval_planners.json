@@ -1,0 +1,132 @@
+{
+  "data_source": [
+    "supabase"
+  ],
+  "summary": {
+    "CSP": {
+      "correct_outcomes": "8/8",
+      "valid_schedules": "18/18",
+      "avg_best_penalty": 23.57,
+      "avg_runtime_ms": 46.9
+    }
+  },
+  "rows": [
+    {
+      "scenario": "Typical sophomore",
+      "planner": "CSP",
+      "expected": "schedule",
+      "got": "schedule",
+      "correct_outcome": true,
+      "schedules": 3,
+      "valid": 3,
+      "best_penalty": 35.33,
+      "runtime_ms": 0.7,
+      "nodes": 121,
+      "problems": [],
+      "blocked": {}
+    },
+    {
+      "scenario": "First-year, many sections",
+      "planner": "CSP",
+      "expected": "schedule",
+      "got": "schedule",
+      "correct_outcome": true,
+      "schedules": 3,
+      "valid": 3,
+      "best_penalty": 17.67,
+      "runtime_ms": 182.0,
+      "nodes": 51838,
+      "problems": [],
+      "blocked": {}
+    },
+    {
+      "scenario": "Same, no Mon/Fri, 11am-5pm",
+      "planner": "CSP",
+      "expected": "schedule",
+      "got": "schedule",
+      "correct_outcome": true,
+      "schedules": 3,
+      "valid": 3,
+      "best_penalty": 21.67,
+      "runtime_ms": 190.8,
+      "nodes": 51838,
+      "problems": [],
+      "blocked": {}
+    },
+    {
+      "scenario": "Lecture + recitation",
+      "planner": "CSP",
+      "expected": "schedule",
+      "got": "schedule",
+      "correct_outcome": true,
+      "schedules": 3,
+      "valid": 3,
+      "best_penalty": 9.42,
+      "runtime_ms": 0.2,
+      "nodes": 29,
+      "problems": [],
+      "blocked": {}
+    },
+    {
+      "scenario": "Tight credit range",
+      "planner": "CSP",
+      "expected": "schedule",
+      "got": "schedule",
+      "correct_outcome": true,
+      "schedules": 3,
+      "valid": 3,
+      "best_penalty": 25.5,
+      "runtime_ms": 0.5,
+      "nodes": 263,
+      "problems": [],
+      "blocked": {}
+    },
+    {
+      "scenario": "Spring 2027 sophomore",
+      "planner": "CSP",
+      "expected": "schedule",
+      "got": "schedule",
+      "correct_outcome": true,
+      "schedules": 3,
+      "valid": 3,
+      "best_penalty": 31.83,
+      "runtime_ms": 0.7,
+      "nodes": 148,
+      "problems": [],
+      "blocked": {}
+    },
+    {
+      "scenario": "Missing prereq (should fail)",
+      "planner": "CSP",
+      "expected": "none",
+      "got": "none",
+      "correct_outcome": true,
+      "schedules": 0,
+      "valid": 0,
+      "best_penalty": null,
+      "runtime_ms": 0.0,
+      "nodes": 0,
+      "problems": [],
+      "blocked": {
+        "CSCI 33500": "missing prereqs: CSCI 23500 and MATH 15500, all with a C or better."
+      }
+    },
+    {
+      "scenario": "Two blocked courses (should fail)",
+      "planner": "CSP",
+      "expected": "none",
+      "got": "none",
+      "correct_outcome": true,
+      "schedules": 0,
+      "valid": 0,
+      "best_penalty": null,
+      "runtime_ms": 0.0,
+      "nodes": 0,
+      "problems": [],
+      "blocked": {
+        "CSCI 23500": "missing prereqs: CSCI 13500 and CSCI 15000 and MATH 15000, all with a C or better.",
+        "CSCI 26000": "missing prereqs: CSCI 13500 and (CSCI 16000 or CSCI 24500) and MATH 15000 all with a grade of D o"
+      }
+    }
+  ]
+}
