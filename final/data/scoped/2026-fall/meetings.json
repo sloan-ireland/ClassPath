@@ -1,0 +1,3785 @@
+[
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4164",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4170",
+    "start_date": "2026-08-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4175",
+    "start_date": "2026-08-28",
+    "start_time": "12:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4177",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4191",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "21:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4192",
+    "start_date": "2026-08-28",
+    "start_time": "20:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4193",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4198",
+    "start_date": "2026-08-28",
+    "start_time": "12:00:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "09:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4199",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "13:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4200",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "09:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4202",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4203",
+    "start_date": "2026-08-28",
+    "start_time": "18:30:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4204",
+    "start_date": "2026-08-28",
+    "start_time": "18:30:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4205",
+    "start_date": "2026-08-28",
+    "start_time": "19:30:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4206",
+    "start_date": "2026-08-28",
+    "start_time": "18:30:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4207",
+    "start_date": "2026-08-28",
+    "start_time": "18:30:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4208",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4209",
+    "start_date": "2026-08-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4210",
+    "start_date": "2026-08-28",
+    "start_time": "14:00:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4211",
+    "start_date": "2026-08-28",
+    "start_time": "19:30:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "19:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4212",
+    "start_date": "2026-08-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "18:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4213",
+    "start_date": "2026-08-28",
+    "start_time": "18:00:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4214",
+    "start_date": "2026-08-28",
+    "start_time": "19:30:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4215",
+    "start_date": "2026-08-28",
+    "start_time": "14:00:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4216",
+    "start_date": "2026-08-28",
+    "start_time": "12:00:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "13:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4217",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4218",
+    "start_date": "2026-08-28",
+    "start_time": "14:00:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "15:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4219",
+    "start_date": "2026-08-28",
+    "start_time": "15:00:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4220",
+    "start_date": "2026-08-28",
+    "start_time": "12:00:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "13:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4221",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4222",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4223",
+    "start_date": "2026-08-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "09:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4224",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4225",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4227",
+    "start_date": "2026-08-28",
+    "start_time": "12:00:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4228",
+    "start_date": "2026-08-28",
+    "start_time": "14:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4273",
+    "start_date": "2026-08-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-44076",
+    "start_date": "2026-08-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-4480",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5069",
+    "start_date": "2026-08-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "17:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-51934",
+    "start_date": "2026-08-28",
+    "start_time": "16:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "15:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5202",
+    "start_date": "2026-08-28",
+    "start_time": "14:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5203",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5204",
+    "start_date": "2026-08-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5205",
+    "start_date": "2026-08-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5213",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5215",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "15:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5217",
+    "start_date": "2026-08-28",
+    "start_time": "14:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5218",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5219",
+    "start_date": "2026-08-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5224",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5225",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5226",
+    "start_date": "2026-08-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5227",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5228",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5229",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5230",
+    "start_date": "2026-08-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5231",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "21:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5232",
+    "start_date": "2026-08-28",
+    "start_time": "19:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5233",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "21:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-52336",
+    "start_date": "2026-08-28",
+    "start_time": "20:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5234",
+    "start_date": "2026-08-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5235",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5236",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "16:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5237",
+    "start_date": "2026-08-28",
+    "start_time": "15:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5238",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5239",
+    "start_date": "2026-08-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5240",
+    "start_date": "2026-08-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5241",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "08:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5242",
+    "start_date": "2026-08-28",
+    "start_time": "07:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "21:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5244",
+    "start_date": "2026-08-28",
+    "start_time": "19:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "21:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5245",
+    "start_date": "2026-08-28",
+    "start_time": "19:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5246",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "16:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5247",
+    "start_date": "2026-08-28",
+    "start_time": "15:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5248",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "08:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5249",
+    "start_date": "2026-08-28",
+    "start_time": "07:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "08:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5250",
+    "start_date": "2026-08-28",
+    "start_time": "07:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "09:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5251",
+    "start_date": "2026-08-28",
+    "start_time": "08:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "21:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5252",
+    "start_date": "2026-08-28",
+    "start_time": "19:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5253",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5254",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "18:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5255",
+    "start_date": "2026-08-28",
+    "start_time": "17:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "21:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5256",
+    "start_date": "2026-08-28",
+    "start_time": "19:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5257",
+    "start_date": "2026-08-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5258",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "16:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5259",
+    "start_date": "2026-08-28",
+    "start_time": "15:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "13:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5260",
+    "start_date": "2026-08-28",
+    "start_time": "12:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5261",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5262",
+    "start_date": "2026-08-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "09:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5263",
+    "start_date": "2026-08-28",
+    "start_time": "08:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5264",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "16:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5265",
+    "start_date": "2026-08-28",
+    "start_time": "15:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5266",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5267",
+    "start_date": "2026-08-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5268",
+    "start_date": "2026-08-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5269",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5270",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "08:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5272",
+    "start_date": "2026-08-28",
+    "start_time": "07:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "21:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5277",
+    "start_date": "2026-08-28",
+    "start_time": "19:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "21:00:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5278",
+    "start_date": "2026-08-28",
+    "start_time": "19:10:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5279",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5280",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5281",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5282",
+    "start_date": "2026-08-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5283",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5284",
+    "start_date": "2026-08-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5285",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5286",
+    "start_date": "2026-08-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5287",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5288",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "09:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5289",
+    "start_date": "2026-08-28",
+    "start_time": "08:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5325",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "09:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5365",
+    "start_date": "2026-08-28",
+    "start_time": "08:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5367",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5369",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5370",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 1,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5370",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5371",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 1,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5371",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5392",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5394",
+    "start_date": "2026-08-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5414",
+    "start_date": "2026-08-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5416",
+    "start_date": "2026-08-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5418",
+    "start_date": "2026-08-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5419",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5420",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "16:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-54660",
+    "start_date": "2026-08-28",
+    "start_time": "15:00:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:00:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5472",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "17:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5474",
+    "start_date": "2026-08-28",
+    "start_time": "16:00:00"
+  },
+  {
+    "days": [
+      "Fri"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-54757",
+    "start_date": "2026-08-28",
+    "start_time": "08:30:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5477",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "17:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5478",
+    "start_date": "2026-08-28",
+    "start_time": "16:00:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5479",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 1,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5479",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5480",
+    "start_date": "2026-08-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5485",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5489",
+    "start_date": "2026-08-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5551",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5580",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5584",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Fri"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5585",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Fri"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "15:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5586",
+    "start_date": "2026-08-28",
+    "start_time": "14:00:00"
+  },
+  {
+    "days": [
+      "Fri"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5587",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5589",
+    "start_date": "2026-08-28",
+    "start_time": "09:30:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5593",
+    "start_date": "2026-08-28",
+    "start_time": "09:30:00"
+  },
+  {
+    "days": [
+      "Fri"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5594",
+    "start_date": "2026-08-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "15:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-55949",
+    "start_date": "2026-08-28",
+    "start_time": "14:00:00"
+  },
+  {
+    "days": [
+      "Fri"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5595",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-55950",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-55952",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "09:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-55953",
+    "start_date": "2026-08-28",
+    "start_time": "08:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "15:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-55954",
+    "start_date": "2026-08-28",
+    "start_time": "14:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "09:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-55955",
+    "start_date": "2026-08-28",
+    "start_time": "08:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-55956",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "15:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5597",
+    "start_date": "2026-08-28",
+    "start_time": "15:00:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "16:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5606",
+    "start_date": "2026-08-28",
+    "start_time": "16:00:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "15:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5608",
+    "start_date": "2026-08-28",
+    "start_time": "15:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "09:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-57025",
+    "start_date": "2026-08-28",
+    "start_time": "08:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "17:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-57037",
+    "start_date": "2026-08-28",
+    "start_time": "16:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "15:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5713",
+    "start_date": "2026-08-28",
+    "start_time": "14:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5714",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5718",
+    "start_date": "2026-08-28",
+    "start_time": "09:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "15:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-57492",
+    "start_date": "2026-08-28",
+    "start_time": "14:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-57497",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-57505",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-58361",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-58362",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5837",
+    "start_date": "2026-08-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5839",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Sat"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5840",
+    "start_date": "2026-08-28",
+    "start_time": "12:00:00"
+  },
+  {
+    "days": [
+      "Sat"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5842",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Sat"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5843",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5856",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "09:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-58918",
+    "start_date": "2026-08-28",
+    "start_time": "08:00:00"
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-59004",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5977",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5978",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5979",
+    "start_date": "2026-08-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5980",
+    "start_date": "2026-08-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5981",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5982",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "17:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-5998",
+    "start_date": "2026-08-28",
+    "start_time": "16:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "15:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6000",
+    "start_date": "2026-08-28",
+    "start_time": "14:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6001",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6004",
+    "start_date": "2026-08-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "09:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6006",
+    "start_date": "2026-08-28",
+    "start_time": "08:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6008",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6010",
+    "start_date": "2026-08-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6011",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6013",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6014",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-6015",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Sat"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "13:30:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6016",
+    "start_date": "2026-08-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6018",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "17:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6027",
+    "start_date": "2026-08-28",
+    "start_time": "16:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6028",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6029",
+    "start_date": "2026-08-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6030",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Sat"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6031",
+    "start_date": "2026-08-28",
+    "start_time": "12:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6032",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Sat"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6033",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Fri"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "17:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6035",
+    "start_date": "2026-08-28",
+    "start_time": "14:30:00"
+  },
+  {
+    "days": [
+      "Fri"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6036",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6037",
+    "start_date": "2026-08-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6038",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6040",
+    "start_date": "2026-08-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "17:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6041",
+    "start_date": "2026-08-28",
+    "start_time": "16:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "13:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6042",
+    "start_date": "2026-08-28",
+    "start_time": "12:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6043",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "09:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6044",
+    "start_date": "2026-08-28",
+    "start_time": "08:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "21:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6045",
+    "start_date": "2026-08-28",
+    "start_time": "19:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6046",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "16:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6047",
+    "start_date": "2026-08-28",
+    "start_time": "15:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6048",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6049",
+    "start_date": "2026-08-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6050",
+    "start_date": "2026-08-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1269-6054",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "17:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6055",
+    "start_date": "2026-08-28",
+    "start_time": "16:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "09:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6056",
+    "start_date": "2026-08-28",
+    "start_time": "08:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "15:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6057",
+    "start_date": "2026-08-28",
+    "start_time": "14:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "15:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6058",
+    "start_date": "2026-08-28",
+    "start_time": "14:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6059",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6060",
+    "start_date": "2026-08-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6061",
+    "start_date": "2026-08-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6062",
+    "start_date": "2026-08-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6063",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6064",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "09:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6065",
+    "start_date": "2026-08-28",
+    "start_time": "08:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "17:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6194",
+    "start_date": "2026-08-28",
+    "start_time": "16:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6197",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1269-6199",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1269-6200",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1269-6201",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1269-6202",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1269-6203",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6205",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "17:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6206",
+    "start_date": "2026-08-28",
+    "start_time": "16:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6207",
+    "start_date": "2026-08-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6892",
+    "start_date": "2026-08-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 1,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6892",
+    "start_date": "2026-08-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6893",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6894",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-6895",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6896",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-6897",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-6909",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "15:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-8562",
+    "start_date": "2026-08-28",
+    "start_time": "14:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "13:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-8563",
+    "start_date": "2026-08-28",
+    "start_time": "12:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-8564",
+    "start_date": "2026-08-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-8565",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-8566",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8567",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8568",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8569",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8570",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8571",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8572",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8573",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8574",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8575",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-8576",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-8577",
+    "start_date": "2026-08-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-8578",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 1,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-8578",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8579",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8580",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8581",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8582",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8583",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8584",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8585",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8586",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-8590",
+    "start_date": "2026-08-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1269-8591",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8592",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1269-8593",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8594",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8595",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1269-8596",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8597",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1269-8598",
+    "start_date": "2026-08-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-9047",
+    "start_date": "2026-08-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2026-12-21",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1269-9048",
+    "start_date": "2026-08-28",
+    "start_time": "19:00:00"
+  }
+]

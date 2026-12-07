@@ -1,0 +1,786 @@
+[
+  {
+    "corequisites": null,
+    "course_id": "CSCI 12100",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Computers & Money:Quant",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 12700",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Introduction: Computer Science",
+    "required_components": [
+      "lecture",
+      "recitation"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 13200",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Practical Unix Programming Lab",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 13500",
+    "credits_max": 4.0,
+    "credits_min": 4.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 12700 or equivalent, and; MATH 12400, or MATH 12500, or MATH 12550, or MATH 15000, or MATH 15200, or MATH 15500.",
+    "term_id": "2027-spring",
+    "title": "Software Analysis and Design 1",
+    "required_components": [
+      "lecture",
+      "recitation"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 15000",
+    "credits_max": 4.0,
+    "credits_min": 4.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Discrete Structures",
+    "required_components": [
+      "lecture",
+      "recitation"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 16000",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 12700 and CSCI 15000.",
+    "term_id": "2027-spring",
+    "title": "Computer Architecture 1",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 18100",
+    "credits_max": 1.0,
+    "credits_min": 1.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Independent Workshop",
+    "required_components": [
+      "internship"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 18200",
+    "credits_max": 2.0,
+    "credits_min": 2.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Independent Workshop",
+    "required_components": [
+      "internship"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 18300",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Independent Workshop",
+    "required_components": [
+      "internship"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 22700",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Programming Methods",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 23200",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 12700 or CSCI 13200.",
+    "term_id": "2027-spring",
+    "title": "Rel Databases & SQL Programg",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 23500",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 13500 and CSCI 15000 and MATH 15000, all with a C or better.",
+    "term_id": "2027-spring",
+    "title": "Software Analysis and Design 2",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 26000",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 13500 and (CSCI 16000 or CSCI 24500) and MATH 15000 all with a grade of D or better.",
+    "term_id": "2027-spring",
+    "title": "Computer Architecture 2",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 26500",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "(CSCI 16000 or CSCI 14500) and MATH 15000, all with a C or better.",
+    "term_id": "2027-spring",
+    "title": "Computer Theory 1",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 27500",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Symbolic Logic",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 33500",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 23500 and MATH 15500, all with a C or better.",
+    "term_id": "2027-spring",
+    "title": "Software Analysis and Design 3",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 34000",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "(CSCI 24500 or CSCI 26000) and CSCI 23500 and (STAT 11300 or STAT 21300) and MATH 155.",
+    "term_id": "2027-spring",
+    "title": "Operating Systems",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 35700",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 12700 and STAT 21300 or STAT 21400 or PSYCH 24800, and CSCI 22700 or CSCI 23500.",
+    "term_id": "2027-spring",
+    "title": "Techniques of Data Science",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 36500",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 26500 with a C or better.",
+    "term_id": "2027-spring",
+    "title": "Computer Theory 2",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 37100",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "PHILO 27500 or MATH 27500 or CSCI 27500",
+    "term_id": "2027-spring",
+    "title": "Advanced Symbolic Logic",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 39100",
+    "credits_max": 1.0,
+    "credits_min": 1.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Indep Study Computer Science",
+    "required_components": [
+      "independent study"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 39200",
+    "credits_max": 2.0,
+    "credits_min": 2.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Indep Study Computer Science",
+    "required_components": [
+      "independent study"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 39300",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Indep Study Computer Science",
+    "required_components": [
+      "independent study"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 39528",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "LLM Foundations & AI Safety",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 39529",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 23500 and MATH 15000.",
+    "term_id": "2027-spring",
+    "title": "Entrep. & Prod. Innovation",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 39530",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Database Design",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 39532",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 33500",
+    "term_id": "2027-spring",
+    "title": "AI Agents",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 39534",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Digital Image Processing",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 39543",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 23500, MATH 16000 and STAT 21300.",
+    "term_id": "2027-spring",
+    "title": "Intro to Data Mining",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 39548",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 23500.",
+    "term_id": "2027-spring",
+    "title": "Practical Web Development",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 39575",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 23500 and MATH 15000.",
+    "term_id": "2027-spring",
+    "title": "Graph Theory",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 39579",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 23500 and (MATH 16000 or MATH 26000).",
+    "term_id": "2027-spring",
+    "title": "Data Visualization",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 41500",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 33500 and 34000 all with a C or better.",
+    "term_id": "2027-spring",
+    "title": "Data Communications & Networks",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 43500",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 335 w/ C or better.",
+    "term_id": "2027-spring",
+    "title": "Data Base Management",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 46000",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 26500 and CSCI 33500, both with a C or better.",
+    "term_id": "2027-spring",
+    "title": "Advanced Programming Languages",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 49311",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Undergrad Research Training",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 49348",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 23500 and MATH 15000.",
+    "term_id": "2027-spring",
+    "title": "Trees and Strings",
+    "required_components": [
+      "seminar"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 49354",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 33500",
+    "term_id": "2027-spring",
+    "title": "Computatnl Ling",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 49355",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 33500",
+    "term_id": "2027-spring",
+    "title": "Algorithm Design & Analysis",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 49365",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "Csci 235 and Math 160 with a grade of C or better",
+    "term_id": "2027-spring",
+    "title": "Parallel Computing",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 49369",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 33500 and MATH 15000 and MATH 16000 and (STAT 11300 or STAT 21300), all with a C or better.",
+    "term_id": "2027-spring",
+    "title": "Computational Vision",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 49376",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 33500",
+    "term_id": "2027-spring",
+    "title": "Big Data Technology",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 49381",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 33500",
+    "term_id": "2027-spring",
+    "title": "Intro to Computer Security",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 49383",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 33500",
+    "term_id": "2027-spring",
+    "title": "VR, AR, Mixed Reality",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 49386",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 33500",
+    "term_id": "2027-spring",
+    "title": "Cloud Computing",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 49391",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 33500",
+    "term_id": "2027-spring",
+    "title": "Fundatns of Game Theory for CS",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 49394",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Foundtns & Pract Modern AI Sys",
+    "required_components": [
+      "seminar"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 49600",
+    "credits_max": 1.0,
+    "credits_min": 1.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Supervised Research",
+    "required_components": [
+      "research"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 49700",
+    "credits_max": 2.0,
+    "credits_min": 2.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Supervised Research",
+    "required_components": [
+      "research"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 49800",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Supervised Research",
+    "required_components": [
+      "research"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "CSCI 49900",
+    "credits_max": 4.0,
+    "credits_min": 4.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "CSCI 33500 and CSCI 34000.",
+    "term_id": "2027-spring",
+    "title": "Advnc Apl:Cpstne Maj",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "MATH 10100",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Algebra for College Students",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "MATH 12400",
+    "credits_max": 4.0,
+    "credits_min": 4.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "MATH 10100/MATH 101EN with a grade of C or better or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500 or MATH 12550.",
+    "term_id": "2027-spring",
+    "title": "College Algebra & Trig",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "MATH 12550",
+    "credits_max": 4.0,
+    "credits_min": 4.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Precalculus with Workshop",
+    "required_components": [
+      "lecture",
+      "recitation"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "MATH 15000",
+    "credits_max": 4.0,
+    "credits_min": 4.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Calculus I",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "MATH 15500",
+    "credits_max": 4.0,
+    "credits_min": 4.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Calculus 2",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "MATH 16000",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550 or appropriate score on placement exam.",
+    "term_id": "2027-spring",
+    "title": "Matrix Algebra",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "STAT 11300",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "MATH 10100 with a C or better or appropriate Hunter Math Placement score or Accuplacer Test (Math 6) 61 - 120.",
+    "term_id": "2027-spring",
+    "title": "Elem Prob & Stat",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "STAT 21200",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": "MATH 12400 or MATH 12500 or or MATH 12550, or STAT 11300 or appropriate score on Hunter Math Placement Exam.",
+    "term_id": "2027-spring",
+    "title": "Discrete Probability",
+    "required_components": [
+      "lecture"
+    ]
+  },
+  {
+    "corequisites": null,
+    "course_id": "STAT 21300",
+    "credits_max": 3.0,
+    "credits_min": 3.0,
+    "pre_or_corequisites": null,
+    "prerequisites": null,
+    "term_id": "2027-spring",
+    "title": "Introduction to Applied Stat",
+    "required_components": [
+      "lecture"
+    ]
+  }
+]

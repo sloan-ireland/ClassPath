@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "capacity": 2048,
+  "encoder": {
+    "factory": "app.rl.encoders:SchedulingEncoder",
+    "kwargs": {
+      "max_meetings": 4,
+      "credit_scale": 36.0
+    },
+    "fingerprint": "1d87a70928f0d0080c970d1dc8da7b353ae0be582c4080443ec68b2faf8c8469"
+  },
+  "reward_hook": null,
+  "preference_weights": {
+    "early": 2.0,
+    "late": 2.0,
+    "avoid": 10.0,
+    "campus": 3.0,
+    "gap": 1.0
+  },
+  "data_fingerprint": "555d833c5cd552ec9efa87131b8f1ebdd1881ae5288e776e2afbebc9bfaf8ee1"
+}

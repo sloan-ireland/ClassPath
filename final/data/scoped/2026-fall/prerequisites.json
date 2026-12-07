@@ -1,0 +1,811 @@
+[
+  {
+    "course_id": "CSCI 12100",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "CSCI 12700",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "CSCI 13200",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "CSCI 13500",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 12700",
+        {
+          "any": [
+            "MATH 12400",
+            "MATH 12500",
+            "MATH 12550",
+            "MATH 15000",
+            "MATH 15200",
+            "MATH 15500"
+          ]
+        }
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 15000",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "CSCI 16000",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 12700",
+        "CSCI 15000"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 18100",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "CSCI 18200",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "CSCI 18300",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "CSCI 22700",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "CSCI 23200",
+    "term": "2026-fall",
+    "prerequisites": {
+      "any": [
+        "CSCI 12700",
+        "CSCI 13200"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 23500",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 13500",
+        "CSCI 15000",
+        "MATH 15000"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 26000",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 13500",
+        {
+          "any": [
+            "CSCI 16000",
+            "CSCI 24500"
+          ]
+        },
+        "MATH 15000"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 26500",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        {
+          "any": [
+            "CSCI 16000",
+            "CSCI 14500"
+          ]
+        },
+        "MATH 15000"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 26700",
+    "term": "2026-fall",
+    "prerequisites": {
+      "any": [
+        "CSCI 13300",
+        "CSCI 26000"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 27500",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "CSCI 33500",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 23500",
+        "MATH 15500"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 34000",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        {
+          "any": [
+            "CSCI 24500",
+            "CSCI 26000"
+          ]
+        },
+        "CSCI 23500",
+        {
+          "any": [
+            "STAT 11300",
+            "STAT 21300"
+          ]
+        },
+        "MATH 15500"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 35000",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 33500",
+        "STAT 21300"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 35700",
+    "term": "2026-fall",
+    "prerequisites": null,
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "ambiguous"
+  },
+  {
+    "course_id": "CSCI 36000",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        {
+          "any": [
+            "CSCI 24500",
+            "CSCI 26000"
+          ]
+        },
+        "MATH 15500"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 37200",
+    "term": "2026-fall",
+    "prerequisites": {
+      "any": [
+        "CSCI 15000",
+        "PHILO 27500",
+        "MATH 27500",
+        "CSCI 27500"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 39100",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "CSCI 39200",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "CSCI 39300",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "CSCI 39529",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 23500",
+        "MATH 15000"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 39530",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "CSCI 39531",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 23500"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 39532",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 33500"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 39536",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 33500",
+        "MATH 15500",
+        "MATH 16000"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 39541",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 33500",
+        "CSCI 26000"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 39543",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 23500",
+        "MATH 16000",
+        "STAT 21300"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 39544",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 33500"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 39548",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 23500"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 39579",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 23500",
+        {
+          "any": [
+            "MATH 16000",
+            "MATH 26000"
+          ]
+        }
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 39597",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 33500"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 40500",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 33500"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 41500",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 33500",
+        "CSCI 34000"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 43500",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 33500"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 49311",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "CSCI 49362",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 23500",
+        "CSCI 26500",
+        {
+          "any": [
+            "STAT 11300",
+            "STAT 21300"
+          ]
+        }
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 49375",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 33500"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 49376",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 33500"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 49381",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 33500"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 49393",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 23500"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "CSCI 49394",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "CSCI 49395",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "CSCI 49600",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "CSCI 49700",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "CSCI 49800",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "CSCI 49900",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "CSCI 33500",
+        "CSCI 34000"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "MATH 10100",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "MATH 12400",
+    "term": "2026-fall",
+    "prerequisites": null,
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "ambiguous"
+  },
+  {
+    "course_id": "MATH 12550",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "MATH 15000",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": []
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "no_course_requirement"
+  },
+  {
+    "course_id": "MATH 15500",
+    "term": "2026-fall",
+    "prerequisites": {
+      "any": [
+        "MATH 15000",
+        "MATH 15100"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "MATH 16000",
+    "term": "2026-fall",
+    "prerequisites": {
+      "any": [
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "STAT 11300",
+    "term": "2026-fall",
+    "prerequisites": {
+      "all": [
+        "MATH 10100"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "STAT 21200",
+    "term": "2026-fall",
+    "prerequisites": {
+      "any": [
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550",
+        "STAT 11300"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  },
+  {
+    "course_id": "STAT 21300",
+    "term": "2026-fall",
+    "prerequisites": {
+      "any": [
+        "MATH 12400",
+        "MATH 12500",
+        "MATH 12550"
+      ]
+    },
+    "corequisites": {
+      "all": []
+    },
+    "parsing_status": "parsed"
+  }
+]

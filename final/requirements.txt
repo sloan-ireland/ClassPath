@@ -1,0 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.7.1+cpu
+gymnasium==1.2.2
+stable-baselines3==2.7.1
+sb3-contrib==2.7.1
+numpy==2.2.6
+tensorboard==2.20.0
+pydantic==2.12.3
+pytest==8.4.2

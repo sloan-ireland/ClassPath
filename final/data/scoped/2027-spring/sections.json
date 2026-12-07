@@ -1,0 +1,1806 @@
+[
+  {
+    "course_id": "CSCI 39300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-1276",
+    "section_name": "03-IND",
+    "term_id": "2027-spring",
+    "type": "independent study"
+  },
+  {
+    "course_id": "CSCI 39300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-1277",
+    "section_name": "04-IND",
+    "term_id": "2027-spring",
+    "type": "independent study"
+  },
+  {
+    "course_id": "CSCI 39300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-1278",
+    "section_name": "02-IND",
+    "term_id": "2027-spring",
+    "type": "independent study"
+  },
+  {
+    "course_id": "CSCI 39300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-1279",
+    "section_name": "01-IND",
+    "term_id": "2027-spring",
+    "type": "independent study"
+  },
+  {
+    "course_id": "CSCI 39543",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-12867",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 39575",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-12868",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 39529",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-12869",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 49383",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-12872",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 49386",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-12873",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 49900",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-14469",
+    "section_name": "07-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 35700",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-14471",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 39528",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-14472",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 49348",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-14474",
+    "section_name": "01-SEM",
+    "term_id": "2027-spring",
+    "type": "seminar"
+  },
+  {
+    "course_id": "CSCI 23200",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-1481",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21200",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-1495",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-15817",
+    "section_name": "19-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-15818",
+    "section_name": "20-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-15819",
+    "section_name": "21-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-15820",
+    "section_name": "22-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 49900",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-1818",
+    "section_name": "03-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 49900",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-1819",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 49900",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-1821",
+    "section_name": "04-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 49900",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-1822",
+    "section_name": "02-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15500",
+    "dependency_overrides": {
+      "prerequisites": "(MATH 15000 with a C or better) or MATH 15100."
+    },
+    "section_id": "HTR01-1272-1963",
+    "section_name": "10-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15500",
+    "dependency_overrides": {
+      "prerequisites": "(MATH 15000 with a C or better) or MATH 15100."
+    },
+    "section_id": "HTR01-1272-1966",
+    "section_name": "03-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15500",
+    "dependency_overrides": {
+      "prerequisites": "(MATH 15000 with a C or better) or MATH 15100."
+    },
+    "section_id": "HTR01-1272-1967",
+    "section_name": "07-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15500",
+    "dependency_overrides": {
+      "prerequisites": "(MATH 15000 with a C or better) or MATH 15100."
+    },
+    "section_id": "HTR01-1272-1968",
+    "section_name": "05-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15500",
+    "dependency_overrides": {
+      "prerequisites": "(MATH 15000 with a C or better) or MATH 15100."
+    },
+    "section_id": "HTR01-1272-1969",
+    "section_name": "04-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15500",
+    "dependency_overrides": {
+      "prerequisites": "(MATH 15000 with a C or better) or MATH 15100."
+    },
+    "section_id": "HTR01-1272-1970",
+    "section_name": "08-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15500",
+    "dependency_overrides": {
+      "prerequisites": "(MATH 15000 with a C or better) or MATH 15100. Early College Initiative"
+    },
+    "section_id": "HTR01-1272-1972",
+    "section_name": "ECI1-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 49600",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-1973",
+    "section_name": "01-RSC",
+    "term_id": "2027-spring",
+    "type": "research"
+  },
+  {
+    "course_id": "CSCI 39100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2078",
+    "section_name": "01-IND",
+    "term_id": "2027-spring",
+    "type": "independent study"
+  },
+  {
+    "course_id": "CSCI 39579",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2158",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 41500",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2251",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 37100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-22548",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-22551",
+    "section_name": "13-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 49369",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2259",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2337",
+    "section_name": "16-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2339",
+    "section_name": "13-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2340",
+    "section_name": "10-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2341",
+    "section_name": "11-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2342",
+    "section_name": "12-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2343",
+    "section_name": "14-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2344",
+    "section_name": "15-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2345",
+    "section_name": "17-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2346",
+    "section_name": "19-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2347",
+    "section_name": "20-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2348",
+    "section_name": "21-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2349",
+    "section_name": "22-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2350",
+    "section_name": "18-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2352",
+    "section_name": "25-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2353",
+    "section_name": "24-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2354",
+    "section_name": "23-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2355",
+    "section_name": "27-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2356",
+    "section_name": "26-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2359",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2360",
+    "section_name": "02-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2361",
+    "section_name": "03-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2362",
+    "section_name": "04-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2363",
+    "section_name": "05-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 11300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2365",
+    "section_name": "07-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2368",
+    "section_name": "18-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2369",
+    "section_name": "17-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2370",
+    "section_name": "16-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2371",
+    "section_name": "15-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2372",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2373",
+    "section_name": "10-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2374",
+    "section_name": "13-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2375",
+    "section_name": "12-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2376",
+    "section_name": "14-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2377",
+    "section_name": "11-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2378",
+    "section_name": "05-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2379",
+    "section_name": "04-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2380",
+    "section_name": "02-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2381",
+    "section_name": "06-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2382",
+    "section_name": "07-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2383",
+    "section_name": "03-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2384",
+    "section_name": "08-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 10100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2385",
+    "section_name": "09-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21300",
+    "dependency_overrides": {
+      "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam."
+    },
+    "section_id": "HTR01-1272-2462",
+    "section_name": "11-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21300",
+    "dependency_overrides": {
+      "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam."
+    },
+    "section_id": "HTR01-1272-2463",
+    "section_name": "14-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21300",
+    "dependency_overrides": {
+      "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam."
+    },
+    "section_id": "HTR01-1272-2464",
+    "section_name": "12-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21300",
+    "dependency_overrides": {
+      "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam."
+    },
+    "section_id": "HTR01-1272-2465",
+    "section_name": "15-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21300",
+    "dependency_overrides": {
+      "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam."
+    },
+    "section_id": "HTR01-1272-2466",
+    "section_name": "10-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21300",
+    "dependency_overrides": {
+      "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam."
+    },
+    "section_id": "HTR01-1272-2467",
+    "section_name": "07-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21300",
+    "dependency_overrides": {
+      "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam."
+    },
+    "section_id": "HTR01-1272-2469",
+    "section_name": "13-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21300",
+    "dependency_overrides": {
+      "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam."
+    },
+    "section_id": "HTR01-1272-2470",
+    "section_name": "09-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21300",
+    "dependency_overrides": {
+      "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam."
+    },
+    "section_id": "HTR01-1272-2471",
+    "section_name": "05-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21300",
+    "dependency_overrides": {
+      "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam."
+    },
+    "section_id": "HTR01-1272-2472",
+    "section_name": "18-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21300",
+    "dependency_overrides": {
+      "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam."
+    },
+    "section_id": "HTR01-1272-2473",
+    "section_name": "17-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21300",
+    "dependency_overrides": {
+      "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam."
+    },
+    "section_id": "HTR01-1272-2474",
+    "section_name": "06-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21300",
+    "dependency_overrides": {
+      "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam."
+    },
+    "section_id": "HTR01-1272-2475",
+    "section_name": "08-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21300",
+    "dependency_overrides": {
+      "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam."
+    },
+    "section_id": "HTR01-1272-2476",
+    "section_name": "02-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21300",
+    "dependency_overrides": {
+      "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam. Early College Initiative"
+    },
+    "section_id": "HTR01-1272-2477",
+    "section_name": "ECI1-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21300",
+    "dependency_overrides": {
+      "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam."
+    },
+    "section_id": "HTR01-1272-2478",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21300",
+    "dependency_overrides": {
+      "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam."
+    },
+    "section_id": "HTR01-1272-2479",
+    "section_name": "HC1-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21300",
+    "dependency_overrides": {
+      "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam."
+    },
+    "section_id": "HTR01-1272-2480",
+    "section_name": "04-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "STAT 21300",
+    "dependency_overrides": {
+      "prerequisites": "MATH 12400 or MATH 12500 or MATH 12550, or appropriate score on Hunter Math Placement Exam."
+    },
+    "section_id": "HTR01-1272-2481",
+    "section_name": "03-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 13500",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2693",
+    "section_name": "CSH1-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 13500",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2694",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 13500",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2695",
+    "section_name": "1R02-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "CSCI 13500",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2696",
+    "section_name": "1R05-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "CSCI 13500",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2697",
+    "section_name": "CSHR-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "CSCI 13500",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2699",
+    "section_name": "1R03-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "CSCI 13500",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2700",
+    "section_name": "1R01-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "CSCI 13500",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2701",
+    "section_name": "1R04-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "CSCI 49355",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2733",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 26000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2757",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 16000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2765",
+    "section_name": "03-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 16000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2766",
+    "section_name": "07-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 16000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2767",
+    "section_name": "06-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 16000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2768",
+    "section_name": "04-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 16000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2769",
+    "section_name": "02-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 16000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-2770",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 16000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3199",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3251",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3252",
+    "section_name": "1R01-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "CSCI 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3253",
+    "section_name": "1R04-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "CSCI 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3254",
+    "section_name": "1R03-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "CSCI 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3256",
+    "section_name": "1R02-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "CSCI 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3257",
+    "section_name": "1R05-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "CSCI 12700",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3300",
+    "section_name": "CN2R-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "CSCI 12700",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3301",
+    "section_name": "CN2-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 12700",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3302",
+    "section_name": "CN1R-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "CSCI 12700",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3303",
+    "section_name": "CN1-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 12700",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3304",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 12700",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3305",
+    "section_name": "X-01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 12700",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3306",
+    "section_name": "X01R-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "CSCI 12700",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3307",
+    "section_name": "1R01-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "CSCI 26500",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3522",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 23500",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3567",
+    "section_name": "CSH1-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 23500",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3568",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 43500",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3613",
+    "section_name": "02-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 43500",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3615",
+    "section_name": "03-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 46000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-37551",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 49365",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-37552",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 27500",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-37711",
+    "section_name": "02-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 34000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3864",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 23200",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-3936",
+    "section_name": "02-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 49800",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4139",
+    "section_name": "02-RSC",
+    "term_id": "2027-spring",
+    "type": "research"
+  },
+  {
+    "course_id": "CSCI 49800",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4140",
+    "section_name": "04-RSC",
+    "term_id": "2027-spring",
+    "type": "research"
+  },
+  {
+    "course_id": "CSCI 49800",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4141",
+    "section_name": "05-RSC",
+    "term_id": "2027-spring",
+    "type": "research"
+  },
+  {
+    "course_id": "CSCI 49800",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4142",
+    "section_name": "03-RSC",
+    "term_id": "2027-spring",
+    "type": "research"
+  },
+  {
+    "course_id": "CSCI 49800",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4143",
+    "section_name": "01-RSC",
+    "term_id": "2027-spring",
+    "type": "research"
+  },
+  {
+    "course_id": "CSCI 36500",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4148",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 49394",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-42612",
+    "section_name": "01-SEM",
+    "term_id": "2027-spring",
+    "type": "seminar"
+  },
+  {
+    "course_id": "CSCI 13200",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4318",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4329",
+    "section_name": "12-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4330",
+    "section_name": "11-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4331",
+    "section_name": "10-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4332",
+    "section_name": "08-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4333",
+    "section_name": "09-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4334",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4335",
+    "section_name": "02-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4336",
+    "section_name": "03-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4337",
+    "section_name": "ECI1-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4338",
+    "section_name": "04-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4339",
+    "section_name": "05-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4340",
+    "section_name": "06-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 15000",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4341",
+    "section_name": "07-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 39530",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4502",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 49311",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4510",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 39532",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4516",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 49391",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4632",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 39534",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4680",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 22700",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4729",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 49381",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-4847",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 12400",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-5048",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 12400",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-5049",
+    "section_name": "02-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 39548",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-5085",
+    "section_name": "02-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 39548",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-5086",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5096",
+    "section_name": "8R01-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5097",
+    "section_name": "08-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5098",
+    "section_name": "09-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5099",
+    "section_name": "6R01-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5100",
+    "section_name": "14-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5101",
+    "section_name": "10-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5103",
+    "section_name": "02-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5104",
+    "section_name": "03-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5105",
+    "section_name": "04-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5106",
+    "section_name": "05-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5107",
+    "section_name": "06-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5108",
+    "section_name": "07-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5109",
+    "section_name": "11-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5110",
+    "section_name": "12-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5111",
+    "section_name": "13-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500. Early College Initiative"
+    },
+    "section_id": "HTR01-1272-5112",
+    "section_name": "ECI1-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5113",
+    "section_name": "10R1-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5115",
+    "section_name": "13R1-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5116",
+    "section_name": "14R1-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5117",
+    "section_name": "3R01-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5118",
+    "section_name": "2R01-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5119",
+    "section_name": "12R1-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5120",
+    "section_name": "7R01-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5121",
+    "section_name": "4R01-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5122",
+    "section_name": "5R01-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5123",
+    "section_name": "9R01-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500."
+    },
+    "section_id": "HTR01-1272-5124",
+    "section_name": "11R1-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "MATH 12550",
+    "dependency_overrides": {
+      "prerequisites": "Math 10100/MATH 101EN with a grade of B- or better OR MATH 10150 with a grade of C or better; or the appropriate score on the Hunter Math Placement Exam. Not open to students who have taken MATH 12500. Early College Initiative"
+    },
+    "section_id": "HTR01-1272-5125",
+    "section_name": "ECIR-REC",
+    "term_id": "2027-spring",
+    "type": "recitation"
+  },
+  {
+    "course_id": "CSCI 22700",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-52564",
+    "section_name": "02-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 49376",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-5322",
+    "section_name": "02-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 27500",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-5443",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 49700",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-6140",
+    "section_name": "01-RSC",
+    "term_id": "2027-spring",
+    "type": "research"
+  },
+  {
+    "course_id": "CSCI 18100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-6258",
+    "section_name": "01-INT",
+    "term_id": "2027-spring",
+    "type": "internship"
+  },
+  {
+    "course_id": "CSCI 12100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-6356",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 12100",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-6359",
+    "section_name": "02-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 18200",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-6434",
+    "section_name": "01-INT",
+    "term_id": "2027-spring",
+    "type": "internship"
+  },
+  {
+    "course_id": "CSCI 39200",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-6518",
+    "section_name": "01-IND",
+    "term_id": "2027-spring",
+    "type": "independent study"
+  },
+  {
+    "course_id": "CSCI 18300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-6731",
+    "section_name": "01-INT",
+    "term_id": "2027-spring",
+    "type": "internship"
+  },
+  {
+    "course_id": "CSCI 18300",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-6739",
+    "section_name": "02-INT",
+    "term_id": "2027-spring",
+    "type": "internship"
+  },
+  {
+    "course_id": "CSCI 33500",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-6778",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  },
+  {
+    "course_id": "CSCI 49354",
+    "dependency_overrides": {},
+    "section_id": "HTR01-1272-6903",
+    "section_name": "01-LEC",
+    "term_id": "2027-spring",
+    "type": "lecture"
+  }
+]

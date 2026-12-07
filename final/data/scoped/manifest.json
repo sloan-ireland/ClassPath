@@ -1,0 +1,550 @@
+{
+  "schema_version": 1,
+  "canonical_default_for": "NEXT RL data preparation; explicit manifest selection required",
+  "status": "scoped data with approved experimental component coverage; remaining rule/observation decisions pending",
+  "scope": "All CSCI; STAT <=21300; MATH 15000/15500/16000 and their listed prerequisite chain",
+  "math_course_scope": [
+    "MATH 10100",
+    "MATH 101EN",
+    "MATH 12400",
+    "MATH 12500",
+    "MATH 12550",
+    "MATH 15000",
+    "MATH 15100",
+    "MATH 15500",
+    "MATH 16000"
+  ],
+  "rl_assumptions": {
+    "empty_prerequisite_field": "No course prerequisites, explicitly approved by user; ambiguous text remains unknown",
+    "STAT 11300": "ENGL 12000 prior-or-concurrent requirement removed by user",
+    "components": "One section of each observed component type; any time-compatible pairing allowed for this experiment; registration links unverified"
+  },
+  "rebuild_command": ".\\.venv\\Scripts\\python.exe scripts/scope_rl_data.py",
+  "source_sha256": {
+    "course_data/rl/raw/20261206T044505.123239Z-8879fc26/2026-fall/courses.json": "f1b35d588e496a0eb69b2805cfd051f54496caccd77110b01eb1fbe74076d9d4",
+    "course_data/rl/raw/20261206T044505.123239Z-8879fc26/2026-fall/meetings.json": "16db2911dec851f1616fb8abf0e5c8938d5b0eccabec104ed98437739bc27acd",
+    "course_data/rl/raw/20261206T044505.123239Z-8879fc26/2026-fall/sections.json": "2bedbfa64c0e16b712544a7a03c044f76b2338b0102cac01eb81c8a85d7beb92",
+    "course_data/rl/raw/20261206T044505.123239Z-8879fc26/2026-fall/terms.json": "ef90f12bf223d33d8a7c44a52867cef08892fb3e7f832445478073a852f2c97e",
+    "course_data/rl/raw/20261206T044505.123239Z-8879fc26/2027-spring/courses.json": "3932af6cf55d9a110796ce8f4d562eb1a99191ea637ec18241ec76bfebc90137",
+    "course_data/rl/raw/20261206T044505.123239Z-8879fc26/2027-spring/meetings.json": "a12f8669db587230d440e616a139a0ea048fcf7e1b78283d410a88cf6312afd6",
+    "course_data/rl/raw/20261206T044505.123239Z-8879fc26/2027-spring/sections.json": "7d9c34da7f742084f77ee2fc739b20580fb82304ec9b44028122f4fef60ef3ab",
+    "course_data/rl/raw/20261206T044505.123239Z-8879fc26/2027-spring/terms.json": "9cf85bc4be13281d21a2231b6ce7733e965d94ed9b1b647aaecf4bdf0cc8d60c",
+    "course_data/rl/raw/20261206T044505.123239Z-8879fc26/manifest.json": "416b9d200ec736e0e8eac13d7ae24d226b489b0c63fd93acc3815e3d8b6ddebe",
+    "course_data/rl/raw/20261206T044505.123239Z-8879fc26/REPORT.md": "ae6ac3fe568102068121d21d4c8fb01b8a4a1d513b5535f431d6df1039ba9f28",
+    "course_data/rl/raw/20261206T044505.123239Z-8879fc26/schema.json": "47ee9e92e5d893d9257cdcd92349fc6ca1a0308e0d1532b1addaf2476dd8d467",
+    "course_data/rl/parsed/courses.json": "b6e3fc181daa120dc473845e480fbd4b3f36f72e0600cce9801921be8c7ec5f7",
+    "course_data/rl/parsed/manifest.json": "3fe6badcfd338bf6d6c41ff289729e10301ef4f931c08dcae53e31b911522df1",
+    "course_data/rl/parsed/REVIEW.md": "7a5a7872b355da929ca776d0f3cbec482e10b07f6d0be75dfdf999fe4691d019",
+    "course_data/rl/parsed/reviewed_mapping.json": "8e4c41abf422769b46a648ac13445f58a303f25a55fe22bb00014b89b699f05a"
+  },
+  "source_audit": "Unchanged parsed review retains all 109 nonempty prerequisite source records",
+  "preservation": "Course filtering with explicit user-approved RL assumptions and requirement overrides; other values and tree leaves retained",
+  "integration": "No existing CLI/loader default or training wiring changed",
+  "terms": {
+    "2026-fall": {
+      "raw_tables": {
+        "courses": "2026-fall/courses.json",
+        "sections": "2026-fall/sections.json",
+        "meetings": "2026-fall/meetings.json",
+        "terms": "2026-fall/terms.json"
+      },
+      "structured_prerequisites": "2026-fall/prerequisites.json",
+      "empty_source_assumed_no_prerequisites": [
+        "CSCI 12100",
+        "CSCI 12700",
+        "CSCI 13200",
+        "CSCI 15000",
+        "CSCI 18100",
+        "CSCI 18200",
+        "CSCI 18300",
+        "CSCI 22700",
+        "CSCI 27500",
+        "CSCI 39100",
+        "CSCI 39200",
+        "CSCI 39300",
+        "CSCI 39530",
+        "CSCI 49311",
+        "CSCI 49394",
+        "CSCI 49395",
+        "CSCI 49600",
+        "CSCI 49700",
+        "CSCI 49800",
+        "MATH 10100",
+        "MATH 12550",
+        "MATH 15000"
+      ],
+      "counts_by_subject": {
+        "CSCI": {
+          "source": {
+            "courses": 51,
+            "sections": 100,
+            "meetings": 103
+          },
+          "retained": {
+            "courses": 51,
+            "sections": 100,
+            "meetings": 103
+          },
+          "removed": {
+            "courses": 0,
+            "sections": 0,
+            "meetings": 0
+          }
+        },
+        "MATH": {
+          "source": {
+            "courses": 30,
+            "sections": 175,
+            "meetings": 177
+          },
+          "retained": {
+            "courses": 6,
+            "sections": 125,
+            "meetings": 127
+          },
+          "removed": {
+            "courses": 24,
+            "sections": 50,
+            "meetings": 50
+          }
+        },
+        "STAT": {
+          "source": {
+            "courses": 11,
+            "sections": 64,
+            "meetings": 64
+          },
+          "retained": {
+            "courses": 3,
+            "sections": 53,
+            "meetings": 53
+          },
+          "removed": {
+            "courses": 8,
+            "sections": 11,
+            "meetings": 11
+          }
+        }
+      },
+      "removed_course_ids": [
+        "MATH 10000",
+        "MATH 10150",
+        "MATH 10200",
+        "MATH 10400",
+        "MATH 10500",
+        "MATH 12600",
+        "MATH 14000",
+        "MATH 15200",
+        "MATH 15400",
+        "MATH 15600",
+        "MATH 25000",
+        "MATH 25400",
+        "MATH 25500",
+        "MATH 26000",
+        "MATH 27500",
+        "MATH 30100",
+        "MATH 31100",
+        "MATH 33100",
+        "MATH 35100",
+        "MATH 37200",
+        "MATH 38500",
+        "MATH 39100",
+        "MATH 39200",
+        "MATH 39300",
+        "STAT 21350",
+        "STAT 21400",
+        "STAT 22000",
+        "STAT 31100",
+        "STAT 31900",
+        "STAT 39100",
+        "STAT 39200",
+        "STAT 39300"
+      ],
+      "stat_21300": {
+        "prerequisites": {
+          "any": [
+            "MATH 12400",
+            "MATH 12500",
+            "MATH 12550"
+          ]
+        },
+        "parsing_status": "parsed",
+        "fall_rule_leaf_offerings": {
+          "MATH 12400": {
+            "catalog_present": true,
+            "sections": 2
+          },
+          "MATH 12500": {
+            "catalog_present": false,
+            "sections": 0
+          },
+          "MATH 12550": {
+            "catalog_present": true,
+            "sections": 60
+          }
+        }
+      },
+      "structured_dependencies_beyond_retained_catalog": [
+        {
+          "course_id": "CSCI 13500",
+          "outside_retained_catalog": [
+            "MATH 12500",
+            "MATH 15200"
+          ]
+        },
+        {
+          "course_id": "CSCI 26000",
+          "outside_retained_catalog": [
+            "CSCI 24500"
+          ]
+        },
+        {
+          "course_id": "CSCI 26500",
+          "outside_retained_catalog": [
+            "CSCI 14500"
+          ]
+        },
+        {
+          "course_id": "CSCI 26700",
+          "outside_retained_catalog": [
+            "CSCI 13300"
+          ]
+        },
+        {
+          "course_id": "CSCI 34000",
+          "outside_retained_catalog": [
+            "CSCI 24500"
+          ]
+        },
+        {
+          "course_id": "CSCI 36000",
+          "outside_retained_catalog": [
+            "CSCI 24500"
+          ]
+        },
+        {
+          "course_id": "CSCI 37200",
+          "outside_retained_catalog": [
+            "MATH 27500",
+            "PHILO 27500"
+          ]
+        },
+        {
+          "course_id": "CSCI 39579",
+          "outside_retained_catalog": [
+            "MATH 26000"
+          ]
+        },
+        {
+          "course_id": "MATH 15500",
+          "outside_retained_catalog": [
+            "MATH 15100"
+          ]
+        },
+        {
+          "course_id": "MATH 16000",
+          "outside_retained_catalog": [
+            "MATH 12500"
+          ]
+        },
+        {
+          "course_id": "STAT 21200",
+          "outside_retained_catalog": [
+            "MATH 12500"
+          ]
+        },
+        {
+          "course_id": "STAT 21300",
+          "outside_retained_catalog": [
+            "MATH 12500"
+          ]
+        }
+      ],
+      "unknown_meeting_time_sections": [
+        "HTR01-1269-58362",
+        "HTR01-1269-59004",
+        "HTR01-1269-6015",
+        "HTR01-1269-6895",
+        "HTR01-1269-6909",
+        "HTR01-1269-8567",
+        "HTR01-1269-8568",
+        "HTR01-1269-8569",
+        "HTR01-1269-8570",
+        "HTR01-1269-8571",
+        "HTR01-1269-8572",
+        "HTR01-1269-8573",
+        "HTR01-1269-8574",
+        "HTR01-1269-8575",
+        "HTR01-1269-8579",
+        "HTR01-1269-8580",
+        "HTR01-1269-8581",
+        "HTR01-1269-8582",
+        "HTR01-1269-8583",
+        "HTR01-1269-8584",
+        "HTR01-1269-8585",
+        "HTR01-1269-8586",
+        "HTR01-1269-8592",
+        "HTR01-1269-8594",
+        "HTR01-1269-8595",
+        "HTR01-1269-8597",
+        "HTR01-1269-8598"
+      ]
+    },
+    "2027-spring": {
+      "raw_tables": {
+        "courses": "2027-spring/courses.json",
+        "sections": "2027-spring/sections.json",
+        "meetings": "2027-spring/meetings.json",
+        "terms": "2027-spring/terms.json"
+      },
+      "structured_prerequisites": "2027-spring/prerequisites.json",
+      "empty_source_assumed_no_prerequisites": [
+        "CSCI 12100",
+        "CSCI 12700",
+        "CSCI 13200",
+        "CSCI 15000",
+        "CSCI 18100",
+        "CSCI 18200",
+        "CSCI 18300",
+        "CSCI 22700",
+        "CSCI 27500",
+        "CSCI 39100",
+        "CSCI 39200",
+        "CSCI 39300",
+        "CSCI 39528",
+        "CSCI 39530",
+        "CSCI 39534",
+        "CSCI 49311",
+        "CSCI 49394",
+        "CSCI 49600",
+        "CSCI 49700",
+        "CSCI 49800",
+        "MATH 10100",
+        "MATH 12550",
+        "MATH 15000",
+        "MATH 15500",
+        "STAT 21300"
+      ],
+      "counts_by_subject": {
+        "CSCI": {
+          "source": {
+            "courses": 51,
+            "sections": 89,
+            "meetings": 92
+          },
+          "retained": {
+            "courses": 51,
+            "sections": 89,
+            "meetings": 92
+          },
+          "removed": {
+            "courses": 0,
+            "sections": 0,
+            "meetings": 0
+          }
+        },
+        "MATH": {
+          "source": {
+            "courses": 31,
+            "sections": 133,
+            "meetings": 133
+          },
+          "retained": {
+            "courses": 6,
+            "sections": 79,
+            "meetings": 79
+          },
+          "removed": {
+            "courses": 25,
+            "sections": 54,
+            "meetings": 54
+          }
+        },
+        "STAT": {
+          "source": {
+            "courses": 13,
+            "sections": 58,
+            "meetings": 58
+          },
+          "retained": {
+            "courses": 3,
+            "sections": 44,
+            "meetings": 44
+          },
+          "removed": {
+            "courses": 10,
+            "sections": 14,
+            "meetings": 14
+          }
+        }
+      },
+      "removed_course_ids": [
+        "MATH 10000",
+        "MATH 10150",
+        "MATH 10200",
+        "MATH 10400",
+        "MATH 10500",
+        "MATH 12600",
+        "MATH 14000",
+        "MATH 15200",
+        "MATH 15400",
+        "MATH 15600",
+        "MATH 25000",
+        "MATH 25400",
+        "MATH 25500",
+        "MATH 26000",
+        "MATH 27500",
+        "MATH 31100",
+        "MATH 31300",
+        "MATH 35200",
+        "MATH 37000",
+        "MATH 38500",
+        "MATH 39100",
+        "MATH 39200",
+        "MATH 39300",
+        "MATH 45400",
+        "MATH 49000",
+        "STAT 21350",
+        "STAT 21400",
+        "STAT 22000",
+        "STAT 29556",
+        "STAT 31100",
+        "STAT 31200",
+        "STAT 31300",
+        "STAT 39100",
+        "STAT 39200",
+        "STAT 39300"
+      ],
+      "stat_21300": {
+        "prerequisites": {
+          "all": []
+        },
+        "parsing_status": "no_course_requirement",
+        "fall_rule_leaf_offerings": {
+          "MATH 12400": {
+            "catalog_present": true,
+            "sections": 2
+          },
+          "MATH 12500": {
+            "catalog_present": false,
+            "sections": 0
+          },
+          "MATH 12550": {
+            "catalog_present": true,
+            "sections": 28
+          }
+        }
+      },
+      "structured_dependencies_beyond_retained_catalog": [
+        {
+          "course_id": "CSCI 13500",
+          "outside_retained_catalog": [
+            "MATH 12500",
+            "MATH 15200"
+          ]
+        },
+        {
+          "course_id": "CSCI 26000",
+          "outside_retained_catalog": [
+            "CSCI 24500"
+          ]
+        },
+        {
+          "course_id": "CSCI 26500",
+          "outside_retained_catalog": [
+            "CSCI 14500"
+          ]
+        },
+        {
+          "course_id": "CSCI 34000",
+          "outside_retained_catalog": [
+            "CSCI 24500"
+          ]
+        },
+        {
+          "course_id": "CSCI 37100",
+          "outside_retained_catalog": [
+            "MATH 27500",
+            "PHILO 27500"
+          ]
+        },
+        {
+          "course_id": "CSCI 39579",
+          "outside_retained_catalog": [
+            "MATH 26000"
+          ]
+        },
+        {
+          "course_id": "MATH 16000",
+          "outside_retained_catalog": [
+            "MATH 12500"
+          ]
+        },
+        {
+          "course_id": "STAT 21200",
+          "outside_retained_catalog": [
+            "MATH 12500"
+          ]
+        }
+      ],
+      "unknown_meeting_time_sections": [
+        "HTR01-1272-1276",
+        "HTR01-1272-1277",
+        "HTR01-1272-1278",
+        "HTR01-1272-1279",
+        "HTR01-1272-2078",
+        "HTR01-1272-3300",
+        "HTR01-1272-3302",
+        "HTR01-1272-3306",
+        "HTR01-1272-3307",
+        "HTR01-1272-6258",
+        "HTR01-1272-6434",
+        "HTR01-1272-6518",
+        "HTR01-1272-6731",
+        "HTR01-1272-6739"
+      ]
+    }
+  },
+  "files": {
+    "2026-fall/courses.json": {
+      "bytes": 19424,
+      "sha256": "fd712440d6d77b7acc895503b99aed9e53d211ff2a7f546afa9781531a1874ab"
+    },
+    "2026-fall/sections.json": {
+      "bytes": 66899,
+      "sha256": "e4babab4d90e763b03f046f832be5839606261324e506b0a211dd1aed6dc146f"
+    },
+    "2026-fall/meetings.json": {
+      "bytes": 80764,
+      "sha256": "73cd1d0e596227d1c4e0fa0b21ba13712ea78d07324bd72be16ba052725aa3d9"
+    },
+    "2026-fall/terms.json": {
+      "bytes": 75,
+      "sha256": "ef90f12bf223d33d8a7c44a52867cef08892fb3e7f832445478073a852f2c97e"
+    },
+    "2026-fall/prerequisites.json": {
+      "bytes": 14096,
+      "sha256": "91e00807b8bc827a8e3d4e51c6ecdfc5d280bd3fbc087a649c3b4a4e854b5658"
+    },
+    "2027-spring/courses.json": {
+      "bytes": 19373,
+      "sha256": "f91b013df714493bcd0e9e7342c622c3677223294e24bae894d2f422056c7192"
+    },
+    "2027-spring/sections.json": {
+      "bytes": 50209,
+      "sha256": "c799656e0e4de6d4faaccd7dfa00d6d85be69beb7c9075164a339b8294273799"
+    },
+    "2027-spring/meetings.json": {
+      "bytes": 61421,
+      "sha256": "21eff182ef119e3437999f3450201fde09eb0b0d1f039999893e307cfef04648"
+    },
+    "2027-spring/terms.json": {
+      "bytes": 77,
+      "sha256": "9cf85bc4be13281d21a2231b6ce7733e965d94ed9b1b647aaecf4bdf0cc8d60c"
+    },
+    "2027-spring/prerequisites.json": {
+      "bytes": 13986,
+      "sha256": "fde843cf50c7e89773aa42e4ee359ecbf09b28a19266a7231ce5898abb1531fb"
+    }
+  }
+}
