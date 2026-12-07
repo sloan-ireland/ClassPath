@@ -1,10 +1,13 @@
 
+import os
+from pathlib import Path
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
 from app.schemas import PlanningRequest
 from app.llm.constraint_extractor import extract_constraints
 from app.scheduler import build_schedules
+from app.comparison import compare_planners
 
 
 app = FastAPI(
@@ -51,3 +54,28 @@ def generate_schedule(request: ScheduleRequest):
             status_code=422,
             detail=str(error),
         ) from error
+
+
+def prepare_comparison_catalog():
+    from app.rl_live_catalog import CLASSPATH_URL, ClassPathConfig
+    config = ClassPathConfig.from_env(Path(__file__).resolve().parent.parent / ".env")
+    if os.environ.get("SUPABASE_URL", CLASSPATH_URL).rstrip("/") != CLASSPATH_URL:
+        raise ValueError("SUPABASE_URL must identify the ClassPath project.")
+    os.environ["SUPABASE_URL"] = CLASSPATH_URL
+    os.environ["SUPABASE_KEY"] = config.api_key
+    index = Path(__file__).resolve().parent / "rag" / "course_embeddings.json"
+    if not index.exists():
+        from app.rag.embedding_index import build_embedding_index
+        build_embedding_index()
+
+
+@app.post("/compare")
+def compare_schedule(request: ScheduleRequest):
+    try:
+        prepare_comparison_catalog()
+        constraints = extract_constraints(request.message)
+        return {"constraints": constraints.model_dump(), **compare_planners(constraints)}
+    except ValueError as error:
+        raise HTTPException(status_code=422, detail=str(error)) from error
+    except RuntimeError as error:
+        raise HTTPException(status_code=503, detail=str(error)) from error

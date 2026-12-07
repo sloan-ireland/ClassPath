@@ -1,0 +1,6 @@
+-r final/requirements.txt
+fastapi==0.165.2
+uvicorn==0.40.0
+requests==2.34.2
+python-dotenv==1.2.4
+supabase==2.34.1

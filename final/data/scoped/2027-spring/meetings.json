@@ -1,0 +1,2878 @@
+[
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1272-1276",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1272-1277",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1272-1278",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1272-1279",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-12867",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-12868",
+    "start_date": "2027-01-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "21:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-12869",
+    "start_date": "2027-01-28",
+    "start_time": "20:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-12872",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "15:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-12873",
+    "start_date": "2027-01-28",
+    "start_time": "14:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-14469",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-14471",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:30:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-14472",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-14474",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-1481",
+    "start_date": "2027-01-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-1495",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-15817",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "09:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-15818",
+    "start_date": "2027-01-28",
+    "start_time": "08:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "15:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-15819",
+    "start_date": "2027-01-28",
+    "start_time": "14:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "15:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-15820",
+    "start_date": "2027-01-28",
+    "start_time": "14:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "13:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-1818",
+    "start_date": "2027-01-28",
+    "start_time": "12:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-1819",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "15:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-1821",
+    "start_date": "2027-01-28",
+    "start_time": "14:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-1822",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-1963",
+    "start_date": "2027-01-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-1966",
+    "start_date": "2027-01-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-1967",
+    "start_date": "2027-01-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "16:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-1968",
+    "start_date": "2027-01-28",
+    "start_time": "15:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-1969",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-1970",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-1972",
+    "start_date": "2027-01-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1272-1973",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1272-2078",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2158",
+    "start_date": "2027-01-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "17:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2251",
+    "start_date": "2027-01-28",
+    "start_time": "16:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-22548",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "09:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-22551",
+    "start_date": "2027-01-28",
+    "start_time": "08:00:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2259",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "09:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2337",
+    "start_date": "2027-01-28",
+    "start_time": "08:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2339",
+    "start_date": "2027-01-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "09:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2340",
+    "start_date": "2027-01-28",
+    "start_time": "08:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2341",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2342",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2343",
+    "start_date": "2027-01-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2344",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "17:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2345",
+    "start_date": "2027-01-28",
+    "start_time": "16:00:00"
+  },
+  {
+    "days": [
+      "Sat"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2346",
+    "start_date": "2027-01-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Sat"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2347",
+    "start_date": "2027-01-28",
+    "start_time": "12:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2348",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1272-2349",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2350",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1272-2352",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1272-2353",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1272-2354",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1272-2355",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1272-2356",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "09:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2359",
+    "start_date": "2027-01-28",
+    "start_time": "08:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2360",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2361",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2362",
+    "start_date": "2027-01-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2363",
+    "start_date": "2027-01-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2365",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "09:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2368",
+    "start_date": "2027-01-28",
+    "start_time": "08:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "16:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2369",
+    "start_date": "2027-01-28",
+    "start_time": "15:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "09:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2370",
+    "start_date": "2027-01-28",
+    "start_time": "08:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2371",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "09:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2372",
+    "start_date": "2027-01-28",
+    "start_time": "08:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "16:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2373",
+    "start_date": "2027-01-28",
+    "start_time": "15:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2374",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "17:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2375",
+    "start_date": "2027-01-28",
+    "start_time": "16:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2376",
+    "start_date": "2027-01-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "21:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2377",
+    "start_date": "2027-01-28",
+    "start_time": "19:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2378",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "21:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2379",
+    "start_date": "2027-01-28",
+    "start_time": "19:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2380",
+    "start_date": "2027-01-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2381",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "09:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2382",
+    "start_date": "2027-01-28",
+    "start_time": "08:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2383",
+    "start_date": "2027-01-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2384",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2385",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "09:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2462",
+    "start_date": "2027-01-28",
+    "start_time": "08:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2463",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Sat"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2464",
+    "start_date": "2027-01-28",
+    "start_time": "12:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2465",
+    "start_date": "2027-01-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1272-2466",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2467",
+    "start_date": "2027-01-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "17:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2469",
+    "start_date": "2027-01-28",
+    "start_time": "16:00:00"
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1272-2470",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "15:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2471",
+    "start_date": "2027-01-28",
+    "start_time": "14:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2472",
+    "start_date": "2027-01-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2473",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2474",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2475",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2476",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "15:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2477",
+    "start_date": "2027-01-28",
+    "start_time": "14:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "09:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2478",
+    "start_date": "2027-01-28",
+    "start_time": "08:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "17:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2479",
+    "start_date": "2027-01-28",
+    "start_time": "16:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2480",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2481",
+    "start_date": "2027-01-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2693",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2694",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "13:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2695",
+    "start_date": "2027-01-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Fri"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "15:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2696",
+    "start_date": "2027-01-28",
+    "start_time": "14:00:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2697",
+    "start_date": "2027-01-28",
+    "start_time": "09:30:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2699",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2700",
+    "start_date": "2027-01-28",
+    "start_time": "09:30:00"
+  },
+  {
+    "days": [
+      "Fri"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2701",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2733",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2757",
+    "start_date": "2027-01-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "15:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2765",
+    "start_date": "2027-01-28",
+    "start_time": "14:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2766",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2767",
+    "start_date": "2027-01-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2768",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2769",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-2770",
+    "start_date": "2027-01-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-3199",
+    "start_date": "2027-01-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "15:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-3251",
+    "start_date": "2027-01-28",
+    "start_time": "14:30:00"
+  },
+  {
+    "days": [
+      "Fri"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-3252",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "10:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-3253",
+    "start_date": "2027-01-28",
+    "start_time": "09:30:00"
+  },
+  {
+    "days": [
+      "Fri"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-3254",
+    "start_date": "2027-01-28",
+    "start_time": "14:00:00"
+  },
+  {
+    "days": [
+      "Fri"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-3256",
+    "start_date": "2027-01-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-3257",
+    "start_date": "2027-01-28",
+    "start_time": "10:30:00"
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1272-3300",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-3301",
+    "start_date": "2027-01-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "15:15:00",
+    "meeting_index": 1,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-3301",
+    "start_date": "2027-01-28",
+    "start_time": "14:00:00"
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1272-3302",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Sat"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:30:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-3303",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-3304",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-3305",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1272-3306",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1272-3307",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-3522",
+    "start_date": "2027-01-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-3567",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-3568",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Sat"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "15:00:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-3613",
+    "start_date": "2027-01-28",
+    "start_time": "12:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-3615",
+    "start_date": "2027-01-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "15:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-37551",
+    "start_date": "2027-01-28",
+    "start_time": "14:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "17:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-37552",
+    "start_date": "2027-01-28",
+    "start_time": "16:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-37711",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "18:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-3864",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-3936",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1272-4139",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1272-4140",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1272-4141",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1272-4142",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1272-4143",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4148",
+    "start_date": "2027-01-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-42612",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4318",
+    "start_date": "2027-01-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 1,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4318",
+    "start_date": "2027-01-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4329",
+    "start_date": "2027-01-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "21:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4330",
+    "start_date": "2027-01-28",
+    "start_time": "19:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "08:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4331",
+    "start_date": "2027-01-28",
+    "start_time": "07:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4332",
+    "start_date": "2027-01-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4333",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "08:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4334",
+    "start_date": "2027-01-28",
+    "start_time": "07:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4335",
+    "start_date": "2027-01-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4336",
+    "start_date": "2027-01-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4337",
+    "start_date": "2027-01-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4338",
+    "start_date": "2027-01-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4339",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4340",
+    "start_date": "2027-01-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "13:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4341",
+    "start_date": "2027-01-28",
+    "start_time": "12:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4502",
+    "start_date": "2027-01-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4510",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4516",
+    "start_date": "2027-01-28",
+    "start_time": "11:30:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4632",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4680",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 1,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4680",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Fri"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4729",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-4847",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5048",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5049",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5085",
+    "start_date": "2027-01-28",
+    "start_time": "19:00:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5086",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5096",
+    "start_date": "2027-01-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5097",
+    "start_date": "2027-01-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5098",
+    "start_date": "2027-01-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5099",
+    "start_date": "2027-01-28",
+    "start_time": "12:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5100",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "19:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5101",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5103",
+    "start_date": "2027-01-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "10:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5104",
+    "start_date": "2027-01-28",
+    "start_time": "09:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5105",
+    "start_date": "2027-01-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5106",
+    "start_date": "2027-01-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5107",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5108",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5109",
+    "start_date": "2027-01-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5110",
+    "start_date": "2027-01-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5111",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5112",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5113",
+    "start_date": "2027-01-28",
+    "start_time": "19:30:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "15:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5115",
+    "start_date": "2027-01-28",
+    "start_time": "15:00:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:20:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5116",
+    "start_date": "2027-01-28",
+    "start_time": "19:30:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5117",
+    "start_date": "2027-01-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5118",
+    "start_date": "2027-01-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "13:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5119",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "15:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5120",
+    "start_date": "2027-01-28",
+    "start_time": "15:00:00"
+  },
+  {
+    "days": [
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "13:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5121",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5122",
+    "start_date": "2027-01-28",
+    "start_time": "14:00:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5123",
+    "start_date": "2027-01-28",
+    "start_time": "11:00:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5124",
+    "start_date": "2027-01-28",
+    "start_time": "14:00:00"
+  },
+  {
+    "days": [
+      "Tue"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:50:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5125",
+    "start_date": "2027-01-28",
+    "start_time": "12:00:00"
+  },
+  {
+    "days": [
+      "Sat"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "12:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-52564",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Fri"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "19:30:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5322",
+    "start_date": "2027-01-28",
+    "start_time": "17:00:00"
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "15:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-5443",
+    "start_date": "2027-01-28",
+    "start_time": "14:30:00"
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "asynchronous",
+    "section_id": "HTR01-1272-6140",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1272-6258",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "14:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-6356",
+    "start_date": "2027-01-28",
+    "start_time": "13:00:00"
+  },
+  {
+    "days": [
+      "Mon",
+      "Wed"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "15:45:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-6359",
+    "start_date": "2027-01-28",
+    "start_time": "14:30:00"
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1272-6434",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1272-6518",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1272-6731",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": null,
+    "meeting_index": 0,
+    "schedule_type": "unknown",
+    "section_id": "HTR01-1272-6739",
+    "start_date": "2027-01-28",
+    "start_time": null
+  },
+  {
+    "days": [
+      "Tue",
+      "Thu"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "11:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-6778",
+    "start_date": "2027-01-28",
+    "start_time": "10:00:00"
+  },
+  {
+    "days": [
+      "Mon"
+    ],
+    "end_date": "2027-05-27",
+    "end_day_offset": 0,
+    "end_time": "20:15:00",
+    "meeting_index": 0,
+    "schedule_type": "scheduled",
+    "section_id": "HTR01-1272-6903",
+    "start_date": "2027-01-28",
+    "start_time": "17:30:00"
+  }
+]

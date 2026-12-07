@@ -1,0 +1,17 @@
+{
+  "seed": 20261206,
+  "counts": {"train": 1000, "validation": 100, "held_out": 200},
+  "terms": ["2026-fall", "2027-spring"],
+  "term_balance": "equal within each split",
+  "catalog": "course_data/rl/scoped",
+  "schema_revision": "f6042aa",
+  "generator": "scripts/generate_rl_requests.py",
+  "generator_sha256": "859d74cb8042057f1f8cd62d1e3d29d3d5edffe54329a0ff7a70aa8e3ac02dfc",
+  "rebuild_command": ".venv/Scripts/python.exe scripts/generate_rl_requests.py --seed 20261206",
+  "request_fields": ["term", "required", "optional", "completed", "min_credits", "max_credits", "prefs"],
+  "family_exclusion": "required UNION optional, ignoring term/history/preferences; Jaccard >= 0.8 or one insertion/deletion/substitution",
+  "witness_method": "random topological history and one forward randomized compatible-bundle pass; rejection without backtracking",
+  "difficulty": "structural score documented in audit/report.json; not measured learning difficulty",
+  "witness_location": "audit/witnesses.json",
+  "witnesses_exposed_to_ppo": false
+}
