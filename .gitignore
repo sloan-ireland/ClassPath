@@ -1,10 +1,8 @@
-node_modules/
-.env
-.env.*
-!.env.example
-supabase/import/
-*.json.tmp
+.venv/
 __pycache__/
 *.py[cod]
-.venv/
 .pytest_cache/
+.env
+.env.*
+runs/
+# Keep models/*.zip and their metadata: the saved policy is part of this package.

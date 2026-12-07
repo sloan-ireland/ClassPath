@@ -1,0 +1,30 @@
+{
+  "capacity": 2048,
+  "data_dir": "../data/scoped",
+  "encoder": {
+    "factory": "app.rl.encoders:SchedulingEncoder",
+    "kwargs": {}
+  },
+  "manifests": {
+    "held_out": "../data/requests/held_out.json",
+    "train": "../data/requests/train.json",
+    "validation": "../data/requests/validation.json"
+  },
+  "preference_weights": {
+    "avoid": 10.0,
+    "campus": 3.0,
+    "early": 2.0,
+    "gap": 1.0,
+    "late": 2.0
+  },
+  "reward_hook": null,
+  "training": {
+    "batch_size": 64,
+    "device": "cpu",
+    "n_epochs": 10,
+    "n_steps": 512,
+    "output_dir": "../runs/rl_initial20000",
+    "seed": 7,
+    "total_timesteps": 20000
+  }
+}

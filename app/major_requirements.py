@@ -1,0 +1,17 @@
+REQUIRED_COURSES = {
+    "CSCI 12700": 3, "CSCI 13500": 4, "CSCI 15000": 4,
+    "CSCI 16000": 3, "CSCI 23500": 3, "CSCI 26000": 3,
+    "CSCI 26500": 3, "CSCI 33500": 3, "CSCI 34000": 3,
+    "CSCI 49900": 4, "MATH 15000": 4, "MATH 15500": 4,
+    "MATH 16000": 3, "STAT 21300": 3,
+}
+ELECTIVE_CREDITS = 12
+ELECTIVE_SUBJECT = "CSCI"
+ELECTIVE_NUMBER_EXCLUSIVE = 13600
+ELECTIVE_EXCLUSIONS = frozenset(f"CSCI {n}00" for n in
+    (120, 121, 132, 133, 181, 182, 183, 227, 232, 233))
+ELECTIVE_CAPS = (
+    (frozenset(f"CSCI {n}00" for n in (391, 392, 393)), 3),
+    (frozenset(f"CSCI {n}00" for n in (496, 497, 498)), 9),
+)
+CHECKLIST_STATUS = "user_confirmed_major_only"

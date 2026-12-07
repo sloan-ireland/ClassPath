@@ -1,0 +1,23 @@
+{
+  "files": {
+    "held_out.json": {
+      "count": 200,
+      "sha256": "e6c2c22aef42075158df4decbf527a0093f0916a6a287457765055df7b3e38f9"
+    },
+    "train.json": {
+      "count": 1000,
+      "sha256": "d0b2a334c464868a394e796109b9f44dd89c9a71a8e759b65eed902b33c9e27b"
+    },
+    "validation.json": {
+      "count": 100,
+      "sha256": "18e8ebbb6c466f25ea47b36e83f6348aab0b4d6adf40e78b54e284d82106a74a"
+    }
+  },
+  "generator_seed": 20261206,
+  "manifests": {
+    "held_out": "held_out.json",
+    "train": "train.json",
+    "validation": "validation.json"
+  },
+  "schema_revision": "f6042aa"
+}
