@@ -52,6 +52,19 @@ def _evaluate(schedule, request, catalog):
     return {"validation": report, "preference_penalty": penalty}
 
 
+def _meeting_details(schedule, catalog):
+    details = []
+    for selection in schedule["selections"]:
+        sections = {section["id"]: section for section in catalog[selection["course_id"]]["sections"]}
+        for section_id in selection["section_ids"]:
+            section = sections[section_id]
+            details.append({"course_id": selection["course_id"], "section_id": section_id,
+                            "component": section.get("type"),
+                            "schedule_type": section.get("schedule_type", "unknown"),
+                            "meetings": deepcopy(section.get("meetings") or [])})
+    return details
+
+
 def compare_planners(request, *, reader=None, top_k=1):
     planning = PlanningInput.from_request(request)
     if reader is None:
@@ -75,9 +88,12 @@ def compare_planners(request, *, reader=None, top_k=1):
         checkpoint=ROOT / "final" / "models" / "best_model.zip", seed=7))
     rl_seconds = perf_counter() - start
     for row in csp_schedules:
-        row["evaluation"] = _evaluate(_csp_selection(row, planning.term, catalog), planning, catalog)
+        selection = _csp_selection(row, planning.term, catalog)
+        row["evaluation"] = _evaluate(selection, planning, catalog)
+        row["meeting_details"] = _meeting_details(selection, catalog)
     for row in rl["schedules"]:
         row["evaluation"] = _evaluate(row, planning, catalog)
+        row["meeting_details"] = _meeting_details(row, catalog)
     return {"data": source, "timing_seconds": {"retrieval": retrieval, "csp": csp_seconds, "rl": rl_seconds},
             "csp": {"schedules": csp_schedules, "report": csp_report},
             "rl": rl}

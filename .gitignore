@@ -1,6 +1,7 @@
 node_modules/
 .env
 .env.*
+.webui_secret_key
 !.env.example
 supabase/import/
 *.json.tmp

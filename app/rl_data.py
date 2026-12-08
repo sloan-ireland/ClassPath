@@ -210,8 +210,11 @@ class CourseDataStore:
                 raise ValueError(f"Table path outside data directory: {name}")
             raw = path.read_bytes()
             expected = manifest.get("files", {}).get(name, {})
-            if ("sha256" in expected and hashlib.sha256(raw).hexdigest() != expected["sha256"]
-                    or "bytes" in expected and len(raw) != expected["bytes"]):
+            def matches(data):
+                return (("sha256" not in expected or hashlib.sha256(data).hexdigest() == expected["sha256"])
+                        and ("bytes" not in expected or len(data) == expected["bytes"]))
+
+            if not matches(raw) and not (b"\r\n" in raw and matches(raw.replace(b"\r\n", b"\n"))):
                 raise ValueError(f"Manifest file mismatch: {name}")
             rows = json.loads(raw)
             documents[name] = rows
